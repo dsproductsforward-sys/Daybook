@@ -1,0 +1,92 @@
+name,kind,scheme,id,label_at_source,match,source_url,status
+"Enjuvia (estrogens, conjugated synthetic B)",drug,RxNorm,618365,"synthetic conjugated estrogens, b",exact,https://raw.githubusercontent.com/ufbmi/dron/7477e15f5479b6ec2f773ec87eff8beac6f254a7/src/templates/ingredient.tsv,VERIFIED
+"Enjuvia (estrogens, conjugated synthetic B)",drug,ChEBI,CHEBI:749558,"synthetic conjugated estrogens, b",exact,https://raw.githubusercontent.com/ufbmi/dron/7477e15f5479b6ec2f773ec87eff8beac6f254a7/src/ontology/imports/chebi_import.owl,VERIFIED
+"Enjuvia (estrogens, conjugated synthetic B)",drug,MeSH,C509657,"estrogens, conjugated synthetic B",exact,https://www.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=mesh&term=C509657,VERIFIED
+"Enjuvia (estrogens, conjugated synthetic B)",drug,UNII,8L6LAK9BTR,"ESTROGENS, CONJUGATED SYNTHETIC B",exact,https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/c0625060-29c7-4cda-b6f9-cfa15e59775e.xml,VERIFIED
+Minivelle (estradiol),drug,RxNorm,4083,estradiol,exact,https://raw.githubusercontent.com/ufbmi/dron/7477e15f5479b6ec2f773ec87eff8beac6f254a7/src/templates/ingredient.tsv,VERIFIED
+Minivelle (estradiol),drug,ChEBI,CHEBI:16469,17beta-estradiol,exact,https://raw.githubusercontent.com/ufbmi/dron/7477e15f5479b6ec2f773ec87eff8beac6f254a7/src/ontology/imports/chebi_import.owl,VERIFIED
+Minivelle (estradiol),drug,MeSH,D004958,Estradiol,exact,https://www.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=mesh&term=D004958,VERIFIED
+Minivelle (estradiol),drug,UNII,4TI98Z838E,ESTRADIOL,exact,https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/6c5c47ab-28ee-11e1-bfc2-0800200c9a66.xml,VERIFIED
+Minivelle (estradiol),drug,ChEBI,CHEBI:23965,estradiol (stereochemistry-unspecified class; the id DrON maps to RxNorm 4083),close,https://raw.githubusercontent.com/ufbmi/dron/7477e15f5479b6ec2f773ec87eff8beac6f254a7/src/templates/ingredient.tsv,VERIFIED
+Vivelle (estradiol),drug,RxNorm,4083,estradiol,exact,https://raw.githubusercontent.com/ufbmi/dron/7477e15f5479b6ec2f773ec87eff8beac6f254a7/src/templates/ingredient.tsv,VERIFIED
+Vivelle (estradiol),drug,ChEBI,CHEBI:16469,17beta-estradiol,exact,https://raw.githubusercontent.com/ufbmi/dron/7477e15f5479b6ec2f773ec87eff8beac6f254a7/src/ontology/imports/chebi_import.owl,VERIFIED
+Vivelle (estradiol),drug,MeSH,D004958,Estradiol,exact,https://www.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=mesh&term=D004958,VERIFIED
+Vivelle (estradiol),drug,UNII,4TI98Z838E,ESTRADIOL,exact,https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/03ab0226-b494-4607-8e8b-7381082fa780.xml,VERIFIED
+Vivelle (estradiol),drug,ChEBI,CHEBI:23965,estradiol (stereochemistry-unspecified class; the id DrON maps to RxNorm 4083),close,https://raw.githubusercontent.com/ufbmi/dron/7477e15f5479b6ec2f773ec87eff8beac6f254a7/src/templates/ingredient.tsv,VERIFIED
+Vivelle-Dot (estradiol),drug,RxNorm,4083,estradiol,exact,https://raw.githubusercontent.com/ufbmi/dron/7477e15f5479b6ec2f773ec87eff8beac6f254a7/src/templates/ingredient.tsv,VERIFIED
+Vivelle-Dot (estradiol),drug,ChEBI,CHEBI:16469,17beta-estradiol,exact,https://raw.githubusercontent.com/ufbmi/dron/7477e15f5479b6ec2f773ec87eff8beac6f254a7/src/ontology/imports/chebi_import.owl,VERIFIED
+Vivelle-Dot (estradiol),drug,MeSH,D004958,Estradiol,exact,https://www.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=mesh&term=D004958,VERIFIED
+Vivelle-Dot (estradiol),drug,UNII,4TI98Z838E,ESTRADIOL,exact,https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/5ccb77f9-d47b-4381-ad5c-5b92524e1c4a.xml,VERIFIED
+Vivelle-Dot (estradiol),drug,ChEBI,CHEBI:23965,estradiol (stereochemistry-unspecified class; the id DrON maps to RxNorm 4083),close,https://raw.githubusercontent.com/ufbmi/dron/7477e15f5479b6ec2f773ec87eff8beac6f254a7/src/templates/ingredient.tsv,VERIFIED
+Olumiant (baricitinib),drug,RxNorm,2047232,baricitinib,exact,https://raw.githubusercontent.com/ufbmi/dron/7477e15f5479b6ec2f773ec87eff8beac6f254a7/src/templates/ingredient.tsv,VERIFIED
+Olumiant (baricitinib),drug,ChEBI,CHEBI:95341,baricitinib,exact,https://raw.githubusercontent.com/ufbmi/dron/7477e15f5479b6ec2f773ec87eff8beac6f254a7/src/ontology/imports/chebi_import.owl,VERIFIED
+Olumiant (baricitinib),drug,MeSH,C000596027,baricitinib,exact,https://www.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=mesh&term=C000596027,VERIFIED
+Olumiant (baricitinib),drug,UNII,ISP4442I3Y,baricitinib,exact,https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/866e9f35-9035-4581-a4b1-75a621ab55cf.xml,VERIFIED
+Rybelsus (semaglutide),drug,RxNorm,1991302,semaglutide,exact,https://raw.githubusercontent.com/ufbmi/dron/7477e15f5479b6ec2f773ec87eff8beac6f254a7/src/templates/ingredient.tsv,VERIFIED
+Rybelsus (semaglutide),drug,ChEBI,CHEBI:167574,semaglutide,exact,https://raw.githubusercontent.com/ufbmi/dron/7477e15f5479b6ec2f773ec87eff8beac6f254a7/src/ontology/imports/chebi_import.owl,VERIFIED
+Rybelsus (semaglutide),drug,MeSH,D000099194,Semaglutide,exact,https://www.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=mesh&term=D000099194,VERIFIED
+Rybelsus (semaglutide),drug,UNII,53AXN4NNHX,SEMAGLUTIDE,exact,https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/27f15fac-7d98-4114-a2ec-92494a91da98.xml,VERIFIED
+Gavreto (pralsetinib),drug,RxNorm,2394936,pralsetinib,exact,https://raw.githubusercontent.com/ufbmi/dron/7477e15f5479b6ec2f773ec87eff8beac6f254a7/src/templates/ingredient.tsv,VERIFIED
+Gavreto (pralsetinib),drug,ChEBI,CHEBI:757728,pralsetinib,exact,https://raw.githubusercontent.com/ufbmi/dron/7477e15f5479b6ec2f773ec87eff8beac6f254a7/src/ontology/imports/chebi_import.owl,VERIFIED
+Gavreto (pralsetinib),drug,MeSH,C000655704,pralsetinib,exact,https://www.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=mesh&term=C000655704,VERIFIED
+Gavreto (pralsetinib),drug,UNII,1WPE73O1WV,PRALSETINIB,exact,https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/16edd46e-28b8-f06d-e063-6394a90ae31b.xml,VERIFIED
+Erzofri (paliperidone palmitate),drug,RxNorm,679314,paliperidone (base),close,https://raw.githubusercontent.com/ufbmi/dron/7477e15f5479b6ec2f773ec87eff8beac6f254a7/src/templates/ingredient.tsv,VERIFIED
+Erzofri (paliperidone palmitate),drug,ChEBI,CHEBI:82978,paliperidone (base),close,https://raw.githubusercontent.com/ufbmi/dron/7477e15f5479b6ec2f773ec87eff8beac6f254a7/src/ontology/imports/chebi_import.owl,VERIFIED
+Erzofri (paliperidone palmitate),drug,MeSH,D000068882,Paliperidone Palmitate (entry terms include Paliperidone),exact,https://www.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=mesh&term=D000068882,VERIFIED
+Erzofri (paliperidone palmitate),drug,UNII,R8P8USM8FR,PALIPERIDONE PALMITATE (ester),exact,https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/492bf9dd-868e-421a-92db-8cca8973aac1.xml,VERIFIED
+Erzofri (paliperidone palmitate),drug,UNII,838F01T721,PALIPERIDONE (active moiety),close,https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/492bf9dd-868e-421a-92db-8cca8973aac1.xml,VERIFIED
+Erzofri (paliperidone palmitate) palmitate form,drug,RxNorm,,none found: ester-specific PIN not checked (RxNav unreachable),n/a,,NOT VERIFIED
+Erzofri (paliperidone palmitate) palmitate form,drug,ChEBI,,none found: not in DrON ChEBI import; ChEBI site unreachable,n/a,,NOT VERIFIED
+Litfulo (ritlecitinib tosylate),drug,RxNorm,2641595,ritlecitinib (base),close,https://raw.githubusercontent.com/ufbmi/dron/7477e15f5479b6ec2f773ec87eff8beac6f254a7/src/templates/ingredient.tsv,VERIFIED
+Litfulo (ritlecitinib tosylate),drug,ChEBI,CHEBI:229233,ritlecitinib (base),close,https://raw.githubusercontent.com/ufbmi/dron/7477e15f5479b6ec2f773ec87eff8beac6f254a7/src/ontology/imports/chebi_import.owl,VERIFIED
+Litfulo (ritlecitinib tosylate),drug,MeSH,C000614924,"PF-06651600 (entry terms: ritlecitinib, ritlecitinib tosylate, Litfulo)",exact,https://www.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=mesh&term=C000614924,VERIFIED
+Litfulo (ritlecitinib tosylate),drug,UNII,EAG4T1459K,RITLECITINIB TOSYLATE (salt),exact,https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/6b2f9446-fb23-4741-b73a-5a2f993733c3.xml,VERIFIED
+Litfulo (ritlecitinib tosylate),drug,UNII,2OYE00PC25,RITLECITINIB (base),close,https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/6b2f9446-fb23-4741-b73a-5a2f993733c3.xml,VERIFIED
+Litfulo (ritlecitinib tosylate) salt,drug,RxNorm,,none found: salt PIN not checked (RxNav unreachable),n/a,,NOT VERIFIED
+Litfulo (ritlecitinib tosylate) salt,drug,ChEBI,,none found: not in DrON ChEBI import; ChEBI site unreachable,n/a,,NOT VERIFIED
+Jynarque (tolvaptan),drug,RxNorm,358257,tolvaptan,exact,https://raw.githubusercontent.com/ufbmi/dron/7477e15f5479b6ec2f773ec87eff8beac6f254a7/src/templates/ingredient.tsv,VERIFIED
+Jynarque (tolvaptan),drug,ChEBI,CHEBI:32246,tolvaptan,exact,https://raw.githubusercontent.com/ufbmi/dron/7477e15f5479b6ec2f773ec87eff8beac6f254a7/src/ontology/imports/chebi_import.owl,VERIFIED
+Jynarque (tolvaptan),drug,MeSH,D000077602,Tolvaptan,exact,https://www.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=mesh&term=D000077602,VERIFIED
+Jynarque (tolvaptan),drug,UNII,21G72T1950,TOLVAPTAN,exact,https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/3febc0a1-9e5a-4ce0-843d-210f21d862c4.xml,VERIFIED
+Tukysa (tucatinib),drug,RxNorm,2361285,tucatinib,exact,https://raw.githubusercontent.com/ufbmi/dron/7477e15f5479b6ec2f773ec87eff8beac6f254a7/src/templates/ingredient.tsv,VERIFIED
+Tukysa (tucatinib),drug,ChEBI,CHEBI:756373,tucatinib,exact,https://raw.githubusercontent.com/ufbmi/dron/7477e15f5479b6ec2f773ec87eff8beac6f254a7/src/ontology/imports/chebi_import.owl,VERIFIED
+Tukysa (tucatinib),drug,MeSH,C000705452,tucatinib,exact,https://www.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=mesh&term=C000705452,VERIFIED
+Tukysa (tucatinib),drug,UNII,234248D0HH,Tucatinib,exact,https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/f27eb1b9-b7fc-424e-988f-84dd7bb195a3.xml,VERIFIED
+Mezofy (aripiprazole),drug,RxNorm,89013,aripiprazole,exact,https://raw.githubusercontent.com/ufbmi/dron/7477e15f5479b6ec2f773ec87eff8beac6f254a7/src/templates/ingredient.tsv,VERIFIED
+Mezofy (aripiprazole),drug,ChEBI,CHEBI:31236,aripiprazole,exact,https://raw.githubusercontent.com/ufbmi/dron/7477e15f5479b6ec2f773ec87eff8beac6f254a7/src/ontology/imports/chebi_import.owl,VERIFIED
+Mezofy (aripiprazole),drug,MeSH,D000068180,Aripiprazole,exact,https://www.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=mesh&term=D000068180,VERIFIED
+Mezofy (aripiprazole),drug,UNII,82VFR53I78,ARIPIPRAZOLE (read from OPIPZA aripiprazole film label; no Mezofy label on DailyMed),exact,https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/b47ede68-8942-4432-af7e-57afc14b2ba4.xml,VERIFIED
+Lisraya (brepocitinib tosylate),drug,RxNorm,2751486,brepocitinib (base),close,https://raw.githubusercontent.com/ufbmi/dron/7477e15f5479b6ec2f773ec87eff8beac6f254a7/src/templates/ingredient.tsv,VERIFIED
+Lisraya (brepocitinib tosylate),drug,ChEBI,CHEBI:756963,brepocitinib (base),close,https://raw.githubusercontent.com/ufbmi/dron/7477e15f5479b6ec2f773ec87eff8beac6f254a7/src/ontology/imports/chebi_import.owl,VERIFIED
+Lisraya (brepocitinib tosylate),drug,MeSH,C000630838,PF-06700841 (ChEBI lists PF-06700841 as a synonym of brepocitinib),close,https://www.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=mesh&term=C000630838,VERIFIED
+Lisraya (brepocitinib tosylate),drug,UNII,C960DPP15O,brepocitinib tosylate (salt),exact,https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/5023a17b-e96a-67d4-e063-6394a90a14a7.xml,VERIFIED
+Lisraya (brepocitinib tosylate),drug,UNII,3X8387Q25N,brepocitinib (base),close,https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/5023a17b-e96a-67d4-e063-6394a90a14a7.xml,VERIFIED
+Lisraya (brepocitinib tosylate) salt,drug,RxNorm,,none found: salt PIN not checked (RxNav unreachable),n/a,,NOT VERIFIED
+Lisraya (brepocitinib tosylate) salt,drug,ChEBI,,none found: not in DrON ChEBI import; ChEBI site unreachable,n/a,,NOT VERIFIED
+Rosiglitazone,drug,RxNorm,84108,rosiglitazone,exact,https://raw.githubusercontent.com/ufbmi/dron/7477e15f5479b6ec2f773ec87eff8beac6f254a7/src/templates/ingredient.tsv,VERIFIED
+Rosiglitazone,drug,ChEBI,CHEBI:50122,rosiglitazone,exact,https://raw.githubusercontent.com/ufbmi/dron/7477e15f5479b6ec2f773ec87eff8beac6f254a7/src/ontology/imports/chebi_import.owl,VERIFIED
+Rosiglitazone,drug,MeSH,D000077154,Rosiglitazone,exact,https://www.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=mesh&term=D000077154,VERIFIED
+Rosiglitazone,drug,UNII,05V02F2KDG,ROSIGLITAZONE (base),exact,https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/ef14122b-7fff-45fa-b13b-0ea9e48bd57d.xml,VERIFIED
+Rosiglitazone,drug,UNII,KX2339DP44,ROSIGLITAZONE MALEATE (salt),close,https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/ef14122b-7fff-45fa-b13b-0ea9e48bd57d.xml,VERIFIED
+Canagliflozin,drug,RxNorm,1373458,canagliflozin,exact,https://raw.githubusercontent.com/ufbmi/dron/7477e15f5479b6ec2f773ec87eff8beac6f254a7/src/templates/ingredient.tsv,VERIFIED
+Canagliflozin,drug,ChEBI,CHEBI:73274,canagliflozin,exact,https://raw.githubusercontent.com/ufbmi/dron/7477e15f5479b6ec2f773ec87eff8beac6f254a7/src/ontology/imports/chebi_import.owl,VERIFIED
+Canagliflozin,drug,MeSH,D000068896,Canagliflozin,exact,https://www.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=mesh&term=D000068896,VERIFIED
+Canagliflozin,drug,UNII,0SAC974Z85,CANAGLIFLOZIN (label ingredient substance),exact,https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/5f76e16f-0c24-454a-81af-4080b312c940.xml,VERIFIED
+Canagliflozin,drug,UNII,6S49DGR869,CANAGLIFLOZIN ANHYDROUS (active moiety),close,https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/5f76e16f-0c24-454a-81af-4080b312c940.xml,VERIFIED
+myocardial infarction,outcome,MeSH,D009203,Myocardial Infarction,exact,https://www.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=mesh&term=D009203,VERIFIED
+myocardial infarction,outcome,HPO,HP:0001658,Myocardial infarction,exact,https://raw.githubusercontent.com/obophenotype/human-phenotype-ontology/master/hp.obo,VERIFIED
+congestive heart failure (heart failure),outcome,MeSH,D006333,Heart Failure,exact,https://www.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=mesh&term=D006333,VERIFIED
+congestive heart failure (heart failure),outcome,HPO,HP:0001635,Congestive heart failure,exact,https://raw.githubusercontent.com/obophenotype/human-phenotype-ontology/master/hp.obo,VERIFIED
+myocardial ischemia,outcome,MeSH,D017202,Myocardial Ischemia,exact,https://www.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=mesh&term=D017202,VERIFIED
+myocardial ischemia,outcome,HPO,,none found: no HPO term of that name or synonym,n/a,https://raw.githubusercontent.com/obophenotype/human-phenotype-ontology/master/hp.obo,NOT VERIFIED
+lower limb amputation,outcome,MeSH,D000671,"Amputation, Surgical (names the procedure; not limb-specific)",close,https://www.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=mesh&term=D000671,VERIFIED
+lower limb amputation,outcome,HPO,,none found: no outcome term for acquired lower limb amputation,n/a,https://raw.githubusercontent.com/obophenotype/human-phenotype-ontology/master/hp.obo,NOT VERIFIED
+RECORD (Home 2009 Lancet),trial,PMID,19501900,Rosiglitazone evaluated for cardiovascular outcomes ... (RECORD),exact,https://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&retmode=xml&id=19501900,VERIFIED
+RECORD (Home 2009 Lancet),trial,NCT,NCT00379769,ClinicalTrials.gov accession in PubMed record 19501900,exact,https://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&retmode=xml&id=19501900,VERIFIED
+CANVAS Program (Neal 2017 NEJM),trial,PMID,28605608,Canagliflozin and Cardiovascular and Renal Events in Type 2 Diabetes,exact,https://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&retmode=xml&id=28605608,VERIFIED
+CANVAS Program (Neal 2017 NEJM),trial,NCT,NCT01032629,ClinicalTrials.gov accession in PubMed record 28605608,exact,https://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&retmode=xml&id=28605608,VERIFIED
+CANVAS Program (Neal 2017 NEJM),trial,NCT,NCT01989754,ClinicalTrials.gov accession in PubMed record 28605608 (second of the two listed),exact,https://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&retmode=xml&id=28605608,VERIFIED
+CREDENCE (Perkovic 2019 NEJM),trial,PMID,30990260,Canagliflozin and Renal Outcomes in Type 2 Diabetes and Nephropathy,exact,https://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&retmode=xml&id=30990260,VERIFIED
+CREDENCE (Perkovic 2019 NEJM),trial,NCT,NCT02065791,ClinicalTrials.gov accession in PubMed record 30990260,exact,https://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&retmode=xml&id=30990260,VERIFIED
+WHI estrogen plus progestin (Rossouw 2002 JAMA),trial,PMID,12117397,Risks and benefits of estrogen plus progestin in healthy postmenopausal women,exact,https://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&retmode=xml&id=12117397,VERIFIED
+WHI estrogen plus progestin (Rossouw 2002 JAMA),trial,NCT,NCT00000611,Not in the 2002 record; read from PMID 18319414 (JAMA 2008 follow-up of the same trial). Registry number is used for the WHI as a whole,close,https://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&retmode=xml&id=18319414,VERIFIED

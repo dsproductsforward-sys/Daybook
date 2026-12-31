@@ -1,0 +1,34 @@
+drug_name_id,drug_name,active_ingredient,application,group,status,bw_supplement_date_after,database_updated,days_announcement_to_supplement,days_supplement_to_update,bw_supplement_numbers,bw_subsection_headings,all_bw_change_dates,latest_any_change,srlc_csv_bw_code_on_post_date
+1327,ALORA,ESTRADIOL,020655,estrogen-alone,no BW change listed,,,,,,,,2025-05-05,no
+1329,CENESTIN,"ESTROGENS, CONJUGATED SYNTHETIC A",020992,estrogen-alone,BW change on/after 2025-11-10,2026-02-12,2026-02-12,94,0,SUPPL-43,(blank),2020-11-30; 2026-02-12,2026-02-12,yes
+1331,CLIMARA,ESTRADIOL,020375,estrogen-alone,no BW change listed,,,,,,,,2024-02-15,no
+1333,DELESTROGEN,ESTRADIOL VALERATE,009402,estrogen-alone,no BW change listed,,,,,,,,2024-02-15,no
+1335,DIVIGEL,ESTRADIOL,022038,estrogen-alone,latest BW change before 2025-11-10,,,,,,,2019-12-12,2026-02-12,yes
+1337,ELESTRIN,ESTRADIOL,021813,estrogen-alone,latest BW change before 2025-11-10,,,,,,,2020-10-27,2024-02-15,no
+1338,ENJUVIA,"ESTROGENS, CONJUGATED SYNTHETIC B",021443,estrogen-alone,BW change on/after 2025-11-10,2025-11-14,2026-02-12,4,90,SUPPL-14,(blank),2020-11-30; 2025-11-14,2025-11-14,yes
+1339,ESTRADERM,ESTRADIOL,019081,estrogen-alone,no BW change listed,,,,,,,,2017-11-01,no
+1340,ESTRASORB,ESTRADIOL HEMIHYDRATE,021371,estrogen-alone,latest BW change before 2025-11-10,,,,,,,2024-09-10,2024-09-10,no
+1341,ESTRING,ESTRADIOL,020472,estrogen-alone,no BW change listed,,,,,,,,2026-02-12,no
+1342,ESTROGEL,ESTRADIOL,021166,estrogen-alone,latest BW change before 2025-11-10,,,,,,,2021-11-30,2024-02-15,no
+1343,EVAMIST,ESTRADIOL,022014,estrogen-alone,latest BW change before 2025-11-10,,,,,,,2023-08-03,2024-02-15,no
+1179,FEMRING,ESTRADIOL ACETATE,021367,estrogen-alone,no BW change listed,,,,,,,,2024-02-15,no
+1353,FEMTRACE,ESTRADIOL ACETATE,021633,estrogen-alone,no BW change listed,,,,,,,,2017-11-01,no
+2123,IMVEXXY,ESTRADIOL,208564,estrogen-alone,no BW change listed,,,,,,,,2024-02-15,no
+1357,MENOSTAR,ESTRADIOL,020375,estrogen-alone,latest BW change before 2025-11-10,,,,,,,2021-09-30,2024-02-15,no
+1345,MINIVELLE,ESTRADIOL,203752,estrogen-alone,BW change on/after 2025-11-10,2026-10-30,2026-11-03,354,4,SUPPL-24,(blank),2026-10-30,2026-10-30,yes
+1359,PREMARIN,"ESTROGENS, CONJUGATED",004782,estrogen-alone,no BW change listed,,,,,,,,2025-04-22,no
+1348,PREMARIN,"ESTROGENS, CONJUGATED",020216,estrogen-alone,no BW change listed,,,,,,,,2025-04-22,no
+880,VAGIFEM,ESTRADIOL,020908,estrogen-alone,latest BW change before 2025-11-10,,,,,,,2022-09-29,2024-02-15,no
+1351,VIVELLE,ESTRADIOL,020323,estrogen-alone,BW change on/after 2025-11-10,2026-10-30,2026-11-06,354,7,SUPPL-40,(blank),2026-10-30,2026-10-30,yes
+1352,VIVELLE-DOT,ESTRADIOL,020538,estrogen-alone,BW change on/after 2025-11-10,2026-10-30,2026-11-03,354,4,SUPPL-47,(blank),2021-10-04; 2026-10-30,2026-10-30,yes
+1355,ACTIVELLA,ESTRADIOL; NORETHINDRONE ACETATE,020907,combination,no BW change listed,,,,,,,,2024-02-15,no
+1328,ANGELIQ,DROSPIRENONE; ESTRADIOL,021355,combination,latest BW change before 2025-11-10,,,,,,,2023-10-02,2024-02-15,no
+2498,BIJUVA,ESTRADIOL; PROGESTERONE,210132,combination,latest BW change before 2025-11-10,,,,,,,2021-06-22,2026-02-12,yes
+1330,CLIMARA PRO,ESTRADIOL; LEVONORGESTREL,021258,combination,no BW change listed,,,,,,,,2024-02-15,no
+1332,COMBIPATCH,ESTRADIOL; NORETHINDRONE ACETATE,020870,combination,no BW change listed,,,,,,,,2024-02-15,no
+1336,DUAVEE,"BAZEDOXIFENE ACETATE; ESTROGENS, CONJUGATED",022247,combination,latest BW change before 2025-11-10,,,,,,,2022-12-06,2024-03-04,no
+1344,FEMHRT,ETHINYL ESTRADIOL; NORETHINDRONE ACETATE,021065,combination,latest BW change before 2025-11-10,,,,,,,2023-05-18,2023-05-18,no
+1346,PREFEST,ESTRADIOL; NORGESTIMATE,021040,combination,no BW change listed,,,,,,,,2024-02-15,no
+1349,PREMPHASE 14/14,"ESTROGENS, CONJUGATED; MEDROXYPROGESTERONE ACETATE",020527,combination,no BW change listed,,,,,,,,2025-04-22,no
+1350,PREMPRO,"ESTROGENS, CONJUGATED; MEDROXYPROGESTERONE ACETATE",020527,combination,no BW change listed,,,,,,,,2025-04-22,no
+1347,PREMARIN,"ESTROGENS, CONJUGATED",010402,cannot tell,no BW change listed,,,,,,,,2024-02-15,no

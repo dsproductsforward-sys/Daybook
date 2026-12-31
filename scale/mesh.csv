@@ -1,0 +1,1742 @@
+ingredient,matched_by,mesh_ui,mesh_name,tree_numbers,pharmacological_actions
+ABACAVIR SULFATE,name,D000099227,Abacavir,D02.455.426.392.368.533.001|D03.633.100.759.590.138.325.001|D13.570.230.229.001|D13.570.583.138.325.001,Reverse Transcriptase Inhibitors|Anti-HIV Agents
+ABALOPARATIDE,substance,C000596789,abaloparatide,@226057,Bone Density Conservation Agents
+ABATACEPT,name,D000069594,Abatacept,D12.776.124.790.651.114.580.225|D12.776.377.715.548.114.580.225,Immunosuppressive Agents|Antirheumatic Agents|Immune Checkpoint Inhibitors
+ABCIXIMAB,name,D000077284,Abciximab,D12.644.541.500.650.125|D12.776.124.486.485.114.224.060.125|D12.776.124.486.485.680.650.125|D12.776.124.790.651.114.224.060.125|D12.776.124.790.651.680.650.125|D12.776.377.715.548.114.224.200.125|D12.776.377.715.548.680.650.125,Anticoagulants|Platelet Aggregation Inhibitors
+ABEMACICLIB,substance,C000590451,abemaciclib,@221945,
+ABIRATERONE ACETATE,name,D000069501,Abiraterone Acetate,D04.210.500.054.079.065,Antineoplastic Agents|Steroid Synthesis Inhibitors|Cytochrome P-450 Enzyme Inhibitors
+ABOBOTULINUMTOXINA,substance,C542869,abobotulinumtoxinA,@185538,Acetylcholine Release Inhibitors
+ACALABRUTINIB,substance,C000604908,acalabrutinib,@231341,Antineoplastic Agents|Tyrosine Kinase Inhibitors
+ACALABRUTINIB MALEATE,substance base,C000604908,acalabrutinib,@231341,Antineoplastic Agents|Tyrosine Kinase Inhibitors
+ACETAMINOPHEN,name,D000082,Acetaminophen,D02.065.199.092.040|D02.092.146.113.092.040,"Analgesics, Non-Narcotic|Antipyretics"
+ACETYLCYSTEINE,name,D000111,Acetylcysteine,D02.886.030.230.259|D12.125.166.230.259,Antiviral Agents|Expectorants|Free Radical Scavengers
+ACITRETIN,name,D017255,Acitretin,D02.455.326.271.665.202.495.050|D02.455.849.131.495.050|D23.767.261.700.050,Keratolytic Agents
+ACLIDINIUM BROMIDE,substance,C542859,aclidinium bromide,@185530,
+ACORAMIDIS HYDROCHLORIDE,substance base,C000731204,acoramidis,@323329,
+ACRIVASTINE,substance,C043648,acrivastine,@34017,"Histamine H1 Antagonists, Non-Sedating"
+ACYCLOVIR,name,D000212,Acyclovir,D03.633.100.759.758.399.454.250,Antiviral Agents
+ACYCLOVIR SODIUM,name,D000212,Acyclovir,D03.633.100.759.758.399.454.250,Antiviral Agents
+ADALIMUMAB,name,D000068879,Adalimumab,D12.776.124.486.485.114.224.060.250|D12.776.124.790.651.114.224.060.250|D12.776.377.715.548.114.224.200.250,Antirheumatic Agents|Tumor Necrosis Factor Inhibitors
+ADALIMUMAB-AACF,not found,,,,
+ADALIMUMAB-AATY,not found,,,,
+ADALIMUMAB-ADAZ,not found,,,,
+ADALIMUMAB-ADBM,name,D000068879,Adalimumab,D12.776.124.486.485.114.224.060.250|D12.776.124.790.651.114.224.060.250|D12.776.377.715.548.114.224.200.250,Antirheumatic Agents|Tumor Necrosis Factor Inhibitors
+ADALIMUMAB-AFZB,not found,,,,
+ADALIMUMAB-AQVH,not found,,,,
+ADALIMUMAB-ATTO,name,D000068879,Adalimumab,D12.776.124.486.485.114.224.060.250|D12.776.124.790.651.114.224.060.250|D12.776.377.715.548.114.224.200.250,Antirheumatic Agents|Tumor Necrosis Factor Inhibitors
+ADALIMUMAB-BWWD,not found,,,,
+ADALIMUMAB-FKJP,not found,,,,
+ADALIMUMAB-RYVK,not found,,,,
+ADAPALENE,name,D000068816,Adapalene,D02.455.326.271.665.202.495.150|D02.455.426.392.368.367.379.249.700.001|D02.455.426.559.847.638.090|D02.455.849.131.495.150|D04.615.638.090|D23.767.261.700.150,"Anti-Inflammatory Agents, Non-Steroidal|Dermatologic Agents"
+ADEFOVIR DIPIVOXIL,substance,C106812,adefovir dipivoxil,@89160,Antiviral Agents|Reverse Transcriptase Inhibitors
+ADO-TRASTUZUMAB EMTANSINE,name,D000080044,Ado-Trastuzumab Emtansine,D02.540.505.495.500|D04.345.295.500.500|D12.776.124.486.485.114.224.060.875.500|D12.776.124.790.651.114.224.060.875.500|D12.776.377.715.548.114.224.200.875.500,"Immunotoxins|Tubulin Modulators|Antineoplastic Agents, Immunological"
+ADUCANUMAB-AVWA,substance,C000600266,aducanumab,@228329,
+AFAMELANOTIDE,substance,C534526,afamelanotide,@178615,Dermatologic Agents
+AFATINIB DIMALEATE,name,D000077716,Afatinib,D02.065.132|D03.633.100.786.188,Antineoplastic Agents|Tyrosine Kinase Inhibitors
+AFICAMTEN,substance,C000731669,aficamten,@323739,
+AFLIBERCEPT,substance,C533178,aflibercept,@177430,Angiogenesis Inhibitors
+AFLIBERCEPT-ABZV,not found,,,,
+AFLIBERCEPT-AYYH,not found,,,,
+AFLIBERCEPT-BOAV,not found,,,,
+AFLIBERCEPT-JBVF,not found,,,,
+AFLIBERCEPT-YSZY,not found,,,,
+AGALSIDASE BETA,substance,C459420,agalsidase beta,@122409,
+ALBENDAZOLE,name,D015766,Albendazole,D02.241.081.251.022|D03.633.100.103.070,Anthelmintics|Anticestodal Agents|Antiprotozoal Agents|Tubulin Modulators
+ALBIGLUTIDE,substance,C534611,rGLP-1 protein,@178694,Glucagon-Like Peptide-1 Receptor Agonists
+ALBUMIN HUMAN,name,D000075462,"Serum Albumin, Human",D12.776.034.841.603|D12.776.124.727.906,
+ALBUMIN IODINATED I-125 SERUM,not found,,,,
+ALBUTEROL SULFATE,name,D000420,Albuterol,D02.033.100.291.057|D02.092.063.291.057|D02.092.471.683.061,Bronchodilator Agents|Tocolytic Agents|Adrenergic beta-2 Receptor Agonists
+ALCAFTADINE,substance,C557708,alcaftadine,@197240,Histamine H1 Antagonists
+ALCOHOL,not found,,,,
+ALECTINIB HYDROCHLORIDE,not found,,,,
+ALEMTUZUMAB,name,D000074323,Alemtuzumab,D12.776.124.486.485.114.224.060.313|D12.776.124.790.651.114.224.060.375|D12.776.377.715.548.114.224.200.375,"Antineoplastic Agents, Immunological"
+ALENDRONATE SODIUM,name,D019386,Alendronate,D02.705.429.500.100,Bone Density Conservation Agents
+ALFENTANIL HYDROCHLORIDE,name,D015760,Alfentanil,D03.383.621.265.100,"Analgesics, Opioid|Narcotics|Anesthetics, Intravenous"
+ALFUZOSIN HYDROCHLORIDE,substance,C047638,alfuzosin,@37514,Adrenergic alpha-1 Receptor Antagonists|Urological Agents
+ALGLUCOSIDASE ALFA,substance,C000731976,alglucosidase alfa,@323961,
+ALIROCUMAB,substance,C571059,alirocumab,@206735,PCSK9 Inhibitors
+ALISKIREN HEMIFUMARATE,not found,,,,
+ALITRETINOIN,name,D000077556,Alitretinoin,D02.455.326.271.665.202.495.818.500.500|D02.455.426.392.368.367.379.249.700.860.500.500|D02.455.849.131.495.818.800.500|D02.455.849.291.925.500.500|D23.767.261.700.780.500,Antineoplastic Agents|Dermatologic Agents
+ALLOPURINOL,name,D000493,Allopurinol,D03.633.100.759.160,Antimetabolites|Enzyme Inhibitors|Gout Suppressants|Free Radical Scavengers
+ALLOPURINOL SODIUM,base,D000493,Allopurinol,D03.633.100.759.160,Antimetabolites|Enzyme Inhibitors|Gout Suppressants|Free Radical Scavengers
+ALMOTRIPTAN MALATE,substance,C409045,almotriptan,@106314,Serotonin Receptor Agonists
+ALOGLIPTIN BENZOATE,not found,,,,
+ALOSETRON HYDROCHLORIDE,substance,C090840,alosetron,@75043,Gastrointestinal Agents|Serotonin Antagonists
+ALPELISIB,substance,C585539,Alpelisib,@218120,
+ALPHA-TOCOPHEROL ACETATE,name,D024502,alpha-Tocopherol,D03.383.663.283.909.750.249|D03.633.100.150.909.750.249,Antioxidants|Vitamins
+ALPRAZOLAM,name,D000525,Alprazolam,D03.633.100.079.080.030,Hypnotics and Sedatives|Anti-Anxiety Agents|GABA Modulators
+ALPROSTADIL,name,D000527,Alprostadil,D10.251.355.255.550.250.100|D10.251.355.325.050|D23.469.050.175.725.250.100,Platelet Aggregation Inhibitors|Vasodilator Agents|Urological Agents
+ALTEPLASE,name,D010959,Tissue Plasminogen Activator,D08.811.277.656.300.760.875|D08.811.277.656.959.350.875|D12.776.124.125.662.768|D23.119.970,Fibrinolytic Agents
+ALVIMOPAN,not found,,,,
+AMANTADINE HYDROCHLORIDE,name,D000547,Amantadine,D02.455.426.100.050.035,"Antiparkinson Agents|Antiviral Agents|Dopamine Agents|Analgesics, Non-Narcotic"
+AMBRISENTAN,not found,,,,
+AMIFAMPRIDINE PHOSPHATE,name,D000077770,Amifampridine,D02.092.080.060.500|D03.383.725.050.060.500,Neuromuscular Agents|Potassium Channel Blockers
+AMIFOSTINE,name,D004999,Amifostine,D02.705.400.625.050|D02.705.539.345.050|D02.886.300.692.050,Radiation-Protective Agents
+AMIKACIN SULFATE,name,D000583,Amikacin,D09.408.051.476.060,Anti-Bacterial Agents
+AMINO ACIDS,name,D000596,Amino Acids,D12.125,
+AMINOLEVULINIC ACID HYDROCHLORIDE,name,D000622,Aminolevulinic Acid,D02.241.755.547.276|D12.125.262,Photosensitizing Agents
+AMIODARONE HYDROCHLORIDE,name,D000638,Amiodarone,D03.633.100.127.075,Anti-Arrhythmia Agents|Vasodilator Agents|Potassium Channel Blockers|Sodium Channel Blockers|Cytochrome P-450 CYP1A2 Inhibitors|Cytochrome P-450 CYP2C9 Inhibitors|Cytochrome P-450 CYP2D6 Inhibitors|Cytochrome P-450 CYP3A Inhibitors
+AMITRIPTYLINE HYDROCHLORIDE,name,D000639,Amitriptyline,D02.455.426.559.847.181.384.100|D04.615.181.384.100,"Antidepressive Agents, Tricyclic|Analgesics, Non-Narcotic|Adrenergic Uptake Inhibitors"
+AMIVANTAMAB-VMJW,substance,C000718215,amivantamab,@316387,"Antineoplastic Agents, Immunological"
+AMLODIPINE BESYLATE,name,D017311,Amlodipine,D03.383.725.203.065,Antihypertensive Agents|Calcium Channel Blockers|Vasodilator Agents
+AMOXICILLIN,name,D000658,Amoxicillin,D02.065.589.099.750.750.050.050|D02.886.108.750.750.050.050|D03.633.100.300.750.750.050.050,Anti-Bacterial Agents
+AMPHETAMINE,name,D000661,Amphetamine,D02.092.471.683.152.110,Central Nervous System Stimulants|Sympathomimetics|Dopamine Agents|Adrenergic Agents|Adrenergic Uptake Inhibitors|Dopamine Uptake Inhibitors
+AMPHETAMINE ASPARTATE,not found,,,,
+AMPHETAMINE ASPARTATE/DEXTROAMPHETAMINE SULFATE,not found,,,,
+AMPHETAMINE SULFATE,name,D000661,Amphetamine,D02.092.471.683.152.110,Central Nervous System Stimulants|Sympathomimetics|Dopamine Agents|Adrenergic Agents|Adrenergic Uptake Inhibitors|Dopamine Uptake Inhibitors
+AMPICILLIN SODIUM,name,D000667,Ampicillin,D02.065.589.099.750.750.050|D02.886.108.750.750.050|D03.633.100.300.750.750.050,Anti-Bacterial Agents
+ANACAULASE-BCDB,substance,C000731930,anacaulase,@323927,
+ANAGRELIDE HYDROCHLORIDE,substance,C021139,anagrelide,@14768,Fibrinolytic Agents|Platelet Aggregation Inhibitors
+ANAKINRA,name,D053590,Interleukin 1 Receptor Antagonist Protein,D12.644.276.374.460|D12.776.467.374.460|D23.529.374.460,Antirheumatic Agents
+ANASTROZOLE,name,D000077384,Anastrozole,D02.626.218|D03.383.129.799.275,"Antineoplastic Agents, Hormonal|Aromatase Inhibitors"
+ANIDULAFUNGIN,name,D000077612,Anidulafungin,D12.644.641.311.250,Antifungal Agents
+ANIFROLUMAB-FNIA,substance,C582345,anifrolumab,@215427,
+APALUTAMIDE,substance,C572045,apalutamide,@207581,
+APIXABAN,substance,C522181,apixaban,@167387,Factor Xa Inhibitors
+APOMORPHINE HYDROCHLORIDE,name,D001058,Apomorphine,D03.132.098.038.290|D03.633.100.531.085.030.290|D03.633.400.095.290,Emetics|Dopamine Agonists
+APRACLONIDINE HYDROCHLORIDE,substance,C016986,apraclonidine,@11680,Adrenergic alpha-2 Receptor Agonists
+APREMILAST,substance,C505730,apremilast,@151986,"Anti-Inflammatory Agents, Non-Steroidal|Phosphodiesterase 4 Inhibitors"
+APREPITANT,name,D000077608,Aprepitant,D03.383.533.640.125,Antiemetics|Neurokinin-1 Receptor Antagonists
+APROCITENTAN,substance,C572762,aprocitentan,@208150,
+ARFORMOTEROL TARTRATE,base,D000068759,Formoterol Fumarate,D02.033.100.291.425|D02.092.063.291.425,Bronchodilator Agents|Adrenergic beta-2 Receptor Agonists
+ARGATROBAN,substance,C031942,argatroban,@23422,Antithrombins|Platelet Aggregation Inhibitors
+ARIPIPRAZOLE,name,D000068180,Aripiprazole,D03.383.606.170|D03.633.100.810.835.122,Antidepressive Agents|Antipsychotic Agents|Dopamine Agonists|Serotonin 5-HT1 Receptor Agonists|Serotonin 5-HT2 Receptor Antagonists|Dopamine D2 Receptor Antagonists
+ARIPIPRAZOLE LAUROXIL,substance,C000603935,aripiprazole lauroxil,@230646,Antipsychotic Agents
+ARMODAFINIL,name,D000077408,Modafinil,D02.455.426.559.389.115.550,Central Nervous System Stimulants|Wakefulness-Promoting Agents|Cytochrome P-450 CYP3A Inducers
+ARSENIC TRIOXIDE,name,D000077237,Arsenic Trioxide,D01.075.038|D01.650.550.125,Antineoplastic Agents
+ARTEMETHER,name,D000077549,Artemether,D01.339.431.125.250|D02.389.593.187.250|D02.455.849.765.211.250,Antimalarials
+ARTESUNATE,name,D000077332,Artesunate,D01.339.431.125.500|D02.389.593.187.500|D02.455.849.765.211.500,Antimalarials|Antineoplastic Agents|Antiviral Agents|Schistosomicides
+ARTICAINE HYDROCHLORIDE,base,D002355,Carticaine,D02.886.778.150|D03.383.903.150,"Anesthetics, Local"
+ASCIMINIB HYDROCHLORIDE,substance,C000621806,asciminib,@241076,Tyrosine Kinase Inhibitors
+ASCORBIC ACID,name,D001205,Ascorbic Acid,D02.241.081.844.107|D02.241.511.902.107|D09.811.100,Antioxidants|Vitamins
+ASENAPINE,substance,C522667,asenapine,@167850,Antipsychotic Agents
+ASENAPINE MALEATE,substance,C522667,asenapine,@167850,Antipsychotic Agents
+ASFOTASE ALFA,substance,C570710,asfotase alfa,@206412,
+ASPARAGINASE ERWINIA CHRYSANTHEMI (RECOMBINANT)-RYWN,not found,,,,
+ASPIRIN,name,D001241,Aspirin,D02.455.426.559.389.657.410.595.176,"Anti-Inflammatory Agents, Non-Steroidal|Fibrinolytic Agents|Platelet Aggregation Inhibitors|Cyclooxygenase Inhibitors|Antipyretics"
+ATAZANAVIR SULFATE,name,D000069446,Atazanavir Sulfate,D03.383.725.068|D12.644.456.157,HIV Protease Inhibitors
+ATENOLOL,name,D001262,Atenolol,D02.033.100.624.698.070|D02.033.755.624.698.070|D02.092.063.624.698.070,Anti-Arrhythmia Agents|Antihypertensive Agents|Sympatholytics|Adrenergic beta-1 Receptor Antagonists
+ATEZOLIZUMAB,substance,C000594389,atezolizumab,@224560,Antineoplastic Agents|Immune Checkpoint Inhibitors
+ATEZOLIZUMAB AND HYALURONIDASE-TQJS,not found,,,,
+ATOGEPANT,substance,C000718987,atogepant,@316600,
+ATOMOXETINE HYDROCHLORIDE,name,D000069445,Atomoxetine Hydrochloride,D02.092.831.085,Adrenergic Uptake Inhibitors
+ATORVASTATIN CALCIUM,name,D000069059,Atorvastatin,D03.383.129.578.075|D10.251.450.200,Anticholesteremic Agents|Hydroxymethylglutaryl-CoA Reductase Inhibitors
+ATOVAQUONE,name,D053626,Atovaquone,D02.806.550.312|D04.615.638.721.186,Anti-Infective Agents|Antimalarials|Enzyme Inhibitors
+ATROPINE,name,D001285,Atropine,D02.145.074.722.229.199|D03.132.760.180.572.199|D03.132.889.180.648.199|D03.605.084.500.722.229.199|D03.605.869.229.199,"Adjuvants, Anesthesia|Anti-Arrhythmia Agents|Bronchodilator Agents|Mydriatics|Parasympatholytics|Muscarinic Antagonists"
+ATROPINE SULFATE,name,D001285,Atropine,D02.145.074.722.229.199|D03.132.760.180.572.199|D03.132.889.180.648.199|D03.605.084.500.722.229.199|D03.605.869.229.199,"Adjuvants, Anesthesia|Anti-Arrhythmia Agents|Bronchodilator Agents|Mydriatics|Parasympatholytics|Muscarinic Antagonists"
+AVACINCAPTAD PEGOL SODIUM,substance base,C000731678,avacincaptad pegol,@323748,Complement Inactivating Agents
+AVACOPAN,substance,C000620232,avacopan,@239938,
+AVALGLUCOSIDASE ALFA-NGPT,not found,,,,
+AVANAFIL,substance,C553414,avanafil,@194368,
+AVAPRITINIB,name,D000099289,Avapritinib,D03.383.129.539.140|D03.383.129.578.113|D03.383.931.284,Antineoplastic Agents
+AVATROMBOPAG MALEATE,substance base,C533238,avatrombopag,@177475,
+AVELUMAB,substance,C000609138,avelumab,@234238,"Antineoplastic Agents, Immunological"
+AVIBACTAM SODIUM,not found,,,,
+AVUTOMETINIB POTASSIUM,not found,,,,
+AXITINIB,name,D000077784,Axitinib,D02.065.277.051|D02.241.223.100.100.115|D02.455.426.559.389.127.085.093|D03.383.129.539.487.065|D03.633.100.449.065,Antineoplastic Agents|Protein Kinase Inhibitors
+AZACITIDINE,name,D001374,Azacitidine,D02.145.150|D03.383.742.680.245.217|D13.570.685.245.217|D13.570.800.286.300,"Antimetabolites, Antineoplastic|Enzyme Inhibitors"
+AZATHIOPRINE,name,D001379,Azathioprine,D02.886.759.111|D03.633.100.759.570.090|D13.570.900.111,"Antimetabolites|Antimetabolites, Antineoplastic|Immunosuppressive Agents|Antirheumatic Agents"
+AZATHIOPRINE SODIUM,name,D001379,Azathioprine,D02.886.759.111|D03.633.100.759.570.090|D13.570.900.111,"Antimetabolites|Antimetabolites, Antineoplastic|Immunosuppressive Agents|Antirheumatic Agents"
+AZELAIC ACID,not found,,,,
+AZELASTINE HYDROCHLORIDE,substance,C020976,azelastine,@14654,"Bronchodilator Agents|Lipoxygenase Inhibitors|Anti-Allergic Agents|Histamine H1 Antagonists, Non-Sedating"
+AZILSARTAN KAMEDOXOMIL,not found,,,,
+AZITHROMYCIN,name,D017963,Azithromycin,D02.540.576.500.992.050,Anti-Bacterial Agents
+AZTREONAM,name,D001398,Aztreonam,D02.065.589.099.500.044|D02.886.108.500.044|D03.383.411.350.044|D03.633.100.300.500.044,Anti-Bacterial Agents
+BACITRACIN ZINC,name,D001414,Bacitracin,D04.345.566.075|D12.644.641.075,"Anti-Infective Agents, Local|Anti-Bacterial Agents"
+BACLOFEN,name,D001418,Baclofen,D02.241.081.114.500.350.100,"Muscle Relaxants, Central|GABA-B Receptor Agonists"
+BALOXAVIR MARBOXIL,substance,C000628402,baloxavir,@245793,Antiviral Agents|Enzyme Inhibitors
+BALSALAZIDE DISODIUM,substance,C038637,balsalazide,@29440,"Anti-Inflammatory Agents, Non-Steroidal|Gastrointestinal Agents"
+BARICITINIB,substance,C000596027,baricitinib,@225685,
+BARIUM SULFATE,name,D001466,Barium Sulfate,D01.103.075|D01.875.800.800.850.075,Contrast Media
+BAZEDOXIFENE ACETATE,substance,C447119,bazedoxifene,@119550,Selective Estrogen Receptor Modulators|Bone Density Conservation Agents
+BECAPLERMIN,name,D000077214,Becaplermin,D12.644.276.910.650.500|D12.776.260.690.500|D12.776.467.910.650.500|D23.529.910.650.500,Anticoagulants|Angiogenesis Inducing Agents
+BECLOMETHASONE DIPROPIONATE,name,D001507,Beclomethasone,D04.210.500.745.432.769.125|D04.210.500.883.154,Anti-Inflammatory Agents|Glucocorticoids|Anti-Asthmatic Agents
+BECLOMETHASONE DIPROPIONATE MONOHYDRATE,base,D001507,Beclomethasone,D04.210.500.745.432.769.125|D04.210.500.883.154,Anti-Inflammatory Agents|Glucocorticoids|Anti-Asthmatic Agents
+BEDAQUILINE FUMARATE,substance,C493870,bedaquiline,@142124,Antitubercular Agents
+BELATACEPT,name,D000069594,Abatacept,D12.776.124.790.651.114.580.225|D12.776.377.715.548.114.580.225,Immunosuppressive Agents|Antirheumatic Agents|Immune Checkpoint Inhibitors
+BELIMUMAB,substance,C511911,belimumab,@157708,Immunosuppressive Agents
+BELINOSTAT,substance,C487081,belinostat,@136517,Antineoplastic Agents|Histone Deacetylase Inhibitors
+BELUMOSUDIL MESYLATE,substance base,C000718240,belumosudil,@316406,Protein Kinase Inhibitors
+BELZUTIFAN,substance,C000720612,belzutifan,@317101,Antineoplastic Agents
+BEMPEDOIC ACID,substance,C581236,"8-hydroxy-2,2,14,14-tetramethylpentadecanedioic acid",@214551,Hypolipidemic Agents|Enzyme Inhibitors|Hypoglycemic Agents
+BENAZEPRIL HYDROCHLORIDE,substance,C044946,benazepril,@35028,Angiotensin-Converting Enzyme Inhibitors|Antihypertensive Agents
+BENDAMUSTINE HYDROCHLORIDE,name,D000069461,Bendamustine Hydrochloride,D02.241.081.114.625|D02.455.526.728.650.103|D03.633.100.103.123,"Antineoplastic Agents, Alkylating"
+BENDROFLUMETHIAZIDE,name,D001539,Bendroflumethiazide,D02.886.590.700.135.138|D02.886.655.500.138|D03.633.100.174.138,Antihypertensive Agents|Diuretics|Sodium Chloride Symporter Inhibitors
+BENOXINATE HYDROCHLORIDE,substance,C005298,benoxinate,@2769,"Anesthetics, Local"
+BENRALIZUMAB,substance,C571386,benralizumab,@207048,Anti-Asthmatic Agents
+BENZHYDROCODONE HYDROCHLORIDE,not found,,,,
+BENZNIDAZOLE,not found,,,,
+BENZOYL PEROXIDE,name,D001585,Benzoyl Peroxide,D02.241.223.100.133|D02.455.426.559.389.127.133,Dermatologic Agents
+BENZPHETAMINE HYDROCHLORIDE,base,D001589,Benzphetamine,D02.092.471.683.152.619.307,Central Nervous System Stimulants|Sympathomimetics|Dopamine Agents|Adrenergic Agents|Adrenergic Uptake Inhibitors|Dopamine Uptake Inhibitors
+BENZYL ALCOHOL,name,D019905,Benzyl Alcohol,D02.033.160.100|D02.455.426.559.389.140.200.100,"Anesthetics, Local"
+BEPOTASTINE BESILATE,substance,C511534,bepotastine besilate,@157342,Anti-Allergic Agents
+BERAHYALURONIDASE ALFA-PMPH,not found,,,,
+BEROTRALSTAT HYDROCHLORIDE,substance base,C000706836,berotralstat,@313778,Serine Proteinase Inhibitors
+BESIFLOXACIN HYDROCHLORIDE,substance,C522124,besifloxacin,@167332,Anti-Bacterial Agents|Topoisomerase II Inhibitors
+BETAINE,name,D001622,Betaine,D02.092.877.883.077|D02.675.276.125,Gastrointestinal Agents|Lipotropic Agents
+BETAMETHASONE ACETATE,base,D001623,Betamethasone,D04.210.500.745.432.769.199|D04.210.500.908.093,Anti-Inflammatory Agents|Glucocorticoids|Anti-Asthmatic Agents
+BETAMETHASONE DIPROPIONATE,base,D001623,Betamethasone,D04.210.500.745.432.769.199|D04.210.500.908.093,Anti-Inflammatory Agents|Glucocorticoids|Anti-Asthmatic Agents
+BETAMETHASONE SODIUM PHOSPHATE,base,D001623,Betamethasone,D04.210.500.745.432.769.199|D04.210.500.908.093,Anti-Inflammatory Agents|Glucocorticoids|Anti-Asthmatic Agents
+BETAXOLOL HYDROCHLORIDE,name,D015784,Betaxolol,D02.033.100.624.698.077|D02.033.755.624.698.077|D02.092.063.624.698.077,Antihypertensive Agents|Sympatholytics|Adrenergic beta-1 Receptor Antagonists
+BETRIXABAN,substance,C543086,betrixaban,@185690,Factor Xa Inhibitors
+BEVACIZUMAB,name,D000068258,Bevacizumab,D12.776.124.486.485.114.224.060.375|D12.776.124.790.651.114.224.060.438|D12.776.377.715.548.114.224.200.438,"Angiogenesis Inhibitors|Antineoplastic Agents, Immunological"
+BEVACIZUMAB-AWWB,name,D000068258,Bevacizumab,D12.776.124.486.485.114.224.060.375|D12.776.124.790.651.114.224.060.438|D12.776.377.715.548.114.224.200.438,"Angiogenesis Inhibitors|Antineoplastic Agents, Immunological"
+BEVACIZUMAB-BVZR,not found,,,,
+BEXAGLIFLOZIN,substance,C000705992,Bexagliflozin,@313572,Hypoglycemic Agents
+BEZLOTOXUMAB,substance,C000613978,bezlotoxumab,@237162,
+BICALUTAMIDE,substance,C053541,bicalutamide,@42847,Androgen Antagonists|Antineoplastic Agents
+BICTEGRAVIR SODIUM,substance,C000620396,bictegravir,@239993,
+BIMATOPROST,name,D000069580,Bimatoprost,D02.065.141|D10.251.355.255.550.775.500.175.250|D23.469.050.175.725.775.500.175.250|D23.469.700.670.175.250,Antihypertensive Agents
+BIMEKIZUMAB-BKZX,not found,,,,
+BINIMETINIB,substance,C581313,binimetinib,@214627,
+BIOTIN,name,D001710,Biotin,D03.383.129.308.080|D08.211.096,Vitamin B Complex
+BISMUTH SUBCITRATE POTASSIUM,not found,,,,
+BISMUTH SUBSALICYLATE,substance,C015715,bismuth subsalicylate,@10743,Antidiarrheals
+BISOPROLOL FUMARATE,name,D017298,Bisoprolol,D02.033.100.624.698.085|D02.033.755.624.698.085|D02.092.063.624.698.085,Antihypertensive Agents|Sympatholytics|Adrenergic beta-1 Receptor Antagonists
+BIVALIRUDIN,substance,C074619,bivalirudin,@61126,Antithrombins
+BLINATUMOMAB,substance,C510808,blinatumomab,@156651,Antineoplastic Agents
+BOCEPREVIR,substance,C512204,"N-(3-amino-1-(cyclobutylmethyl)-2,3-dioxopropyl)-3-(2-((((1,1-dimethylethyl)amino)carbonyl)amino)-3,3-dimethyl-1-oxobutyl)-6,6-dimethyl-3-azabicyclo(3.1.0)hexan-2-carboxamide",@157991,
+BORTEZOMIB,name,D000069286,Bortezomib,D01.029.260.110.500|D01.132.285.500|D02.203.200.500|D03.383.679.450,Antineoplastic Agents
+BOSENTAN,name,D000077300,Bosentan,D02.065.884.060.005|D02.455.426.559.389.085.005|D02.886.590.700.090.005|D02.886.590.700.143|D03.383.742.060,Antihypertensive Agents|Endothelin Receptor Antagonists
+BOSUTINIB MONOHYDRATE,substance base,C471992,bosutinib,@126995,Tyrosine Kinase Inhibitors
+BOTULINUM TOXIN TYPE B,not found,,,,
+BREMELANOTIDE ACETATE,substance base,C476721,bremelanotide,@129997,
+BRENTUXIMAB VEDOTIN,name,D000079963,Brentuximab Vedotin,D12.644.456.217|D12.776.124.486.485.114.224.060.438|D12.776.124.790.651.114.224.060.469|D12.776.377.715.548.114.224.200.469,"Immunotoxins|Antineoplastic Agents, Immunological"
+BREPOCITINIB TOSYLATE,not found,,,,
+BREXANOLONE,substance,C000625635,brexanolone,@243803,GABA Modulators|Neurosteroids
+BREXPIPRAZOLE,substance,C000591922,brexpiprazole,@222890,Serotonin Agents|Dopamine Agonists
+BRIGATINIB,substance,C000598580,brigatinib,@227217,
+BRIMONIDINE TARTRATE,name,D000068438,Brimonidine Tartrate,D03.633.100.857.070,Antihypertensive Agents|Adrenergic alpha-2 Receptor Agonists
+BRINZOLAMIDE,not found,,,,
+BRIVARACETAM,substance,C482793,brivaracetam,@133449,Anticonvulsants
+BROLUCIZUMAB-DBLL,not found,,,,
+BROMFENAC SODIUM,substance,C053083,bromfenac,@42440,"Anti-Inflammatory Agents, Non-Steroidal"
+BROMOCRIPTINE MESYLATE,name,D001971,Bromocriptine,D03.132.327.412.100|D03.633.400.439.131|D03.633.400.562.100,Antiparkinson Agents|Hormone Antagonists|Dopamine Agonists
+BUDESONIDE,name,D019819,Budesonide,D04.210.500.745.745.654.105,Anti-Inflammatory Agents|Bronchodilator Agents|Glucocorticoids
+BUPIVACAINE,name,D002045,Bupivacaine,D02.065.199.239|D02.092.146.113.239,"Anesthetics, Local"
+BUPIVACAINE HYDROCHLORIDE,name,D002045,Bupivacaine,D02.065.199.239|D02.092.146.113.239,"Anesthetics, Local"
+BUPRENORPHINE,name,D002047,Buprenorphine,D03.132.577.249.150|D03.605.497.150|D03.633.400.686.150|D04.615.723.795.150,"Analgesics, Opioid|Narcotic Antagonists|Narcotics"
+BUPRENORPHINE HYDROCHLORIDE,name,D002047,Buprenorphine,D03.132.577.249.150|D03.605.497.150|D03.633.400.686.150|D04.615.723.795.150,"Analgesics, Opioid|Narcotic Antagonists|Narcotics"
+BUPROPION HYDROBROMIDE,base,D016642,Bupropion,D02.522.818.110,"Antidepressive Agents, Second-Generation|Dopamine Uptake Inhibitors|Cytochrome P-450 CYP2D6 Inhibitors|Smoking Cessation Agents"
+BUPROPION HYDROCHLORIDE,name,D016642,Bupropion,D02.522.818.110,"Antidepressive Agents, Second-Generation|Dopamine Uptake Inhibitors|Cytochrome P-450 CYP2D6 Inhibitors|Smoking Cessation Agents"
+BUROSUMAB-TWZA,substance,C000601956,burosumab,@229325,
+BUSULFAN,name,D002066,Busulfan,D02.033.455.125.125|D02.455.326.146.100.050.500.100|D02.886.645.600.055.050.510.100,"Alkylating Agents|Immunosuppressive Agents|Antineoplastic Agents, Alkylating|Myeloablative Agonists"
+BUTABARBITAL SODIUM,substance,C084833,secbutabarbital,@69850,Hypnotics and Sedatives
+BUTALBITAL,not found,,,,
+CABAZITAXEL,substance,C552428,cabazitaxel,@193624,
+CABERGOLINE,name,D000077465,Cabergoline,D03.132.327.287.131|D03.633.400.439.197,Antiparkinson Agents|Dopamine Agonists
+CABOTEGRAVIR,not found,,,,
+CABOTEGRAVIR SODIUM,substance,C584914,cabotegravir,@217678,HIV Integrase Inhibitors
+CABOZANTINIB LAURYLSULFATE,not found,,,,
+CABOZANTINIB S-MALATE,not found,,,,
+CAFFEINE,name,D002110,Caffeine,D03.132.960.175|D03.633.100.759.758.824.175,Central Nervous System Stimulants|Phosphodiesterase Inhibitors|Purinergic P1 Receptor Antagonists
+CAFFEINE CITRATE,base,D002110,Caffeine,D03.132.960.175|D03.633.100.759.758.824.175,Central Nervous System Stimulants|Phosphodiesterase Inhibitors|Purinergic P1 Receptor Antagonists
+CALASPARGASE PEGOL-MKNL,substance,C000595188,calaspargase pegol,@225069,
+CALCIFEDIOL,name,D002112,Calcifediol,D04.210.500.247.222.159.478.250|D04.210.500.247.808.146.478.250|D04.210.500.812.768.196.478.250|D10.570.938.146.478.250,Vitamins|Bone Density Conservation Agents
+CALCIPOTRIENE,not found,,,,
+CALCIPOTRIENE HYDRATE,not found,,,,
+CALCITONIN SALMON,substance,C028815,salmon calcitonin,@20799,Bone Density Conservation Agents|Calcium-Regulating Hormones and Agents
+CALCITRIOL,name,D002117,Calcitriol,D04.210.500.247.222.159.478.387.300|D04.210.500.247.808.146.478.387.300|D04.210.500.812.768.196.478.387.300|D10.570.938.146.478.387.300,Calcium Channel Agonists|Vitamins|Bone Density Conservation Agents|Calcium-Regulating Hormones and Agents
+CALCIUM ACETATE,substance,C120662,calcium acetate,@101360,Chelating Agents
+CALCIUM CARBONATE,name,D002119,Calcium Carbonate,D01.146.275|D01.200.275.150.150|D01.578.200,Antacids
+CALCIUM CHLORIDE,name,D002122,Calcium Chloride,D01.146.300|D01.210.450.150.150,
+CALCIUM GLUCONATE,name,D002125,Calcium Gluconate,D02.241.081.844.322.200|D02.241.511.902.322.200|D09.811.308.200,
+CALCIUM OXYBATE,not found,,,,
+CANAGLIFLOZIN,name,D000068896,Canagliflozin,D02.886.778.075|D03.383.903.075|D09.408.348.113,Sodium-Glucose Transporter 2 Inhibitors
+CANAKINUMAB,substance,C541220,canakinumab,@184245,
+CANDESARTAN CILEXETIL,substance,C077793,candesartan cilexetil,@63816,Antihypertensive Agents|Angiotensin II Type 1 Receptor Blockers
+CANGRELOR,substance,C117446,cangrelor,@98528,Platelet Aggregation Inhibitors|Purinergic P2Y Receptor Antagonists
+CANNABIDIOL,name,D002185,Cannabidiol,D02.455.849.090.100,Anticonvulsants
+CAPECITABINE,name,D000069287,Capecitabine,D03.383.742.680.245.500.425|D03.383.742.698.875.404.425|D13.570.230.329.313|D13.570.685.245.500.425,"Antimetabolites, Antineoplastic"
+CAPIVASERTIB,substance,C575618,capivasertib,@210245,Antineoplastic Agents|Protein Kinase Inhibitors
+CAPLACIZUMAB-YHDP,substance,C585343,caplacizumab,@217969,
+CAPMATINIB HYDROCHLORIDE,substance,C000613976,capmatinib,@237160,
+CAPREOMYCIN SULFATE,name,D002207,Capreomycin,D04.345.566.142|D12.644.641.142,"Anti-Bacterial Agents|Antibiotics, Antitubercular|Protein Synthesis Inhibitors"
+CAPSAICIN,name,D002211,Capsaicin,D02.065.690.500|D02.455.326.271.690.222|D02.455.426.559.389.657.166.099|D03.132.760.200|D10.251.355.325.190,Antipruritics|Sensory System Agents
+CAPTOPRIL,name,D002216,Captopril,D12.125.072.401.623.270,Angiotensin-Converting Enzyme Inhibitors|Antihypertensive Agents
+CARBACHOL,name,D002217,Carbachol,D02.092.877.883.333.115|D02.675.276.232.115,"Cardiotonic Agents|Miotics|Cholinergic Agonists|Analgesics, Non-Narcotic"
+CARBAMAZEPINE,name,D002220,Carbamazepine,D03.633.300.240.127,"Anticonvulsants|Antimanic Agents|Analgesics, Non-Narcotic|Sodium Channel Blockers|Cytochrome P-450 CYP3A Inducers"
+CARBIDOPA,name,D002230,Carbidopa,D02.092.311.200.538.200|D02.442.200|D02.455.426.559.389.657.166.175.200.538.200,Antiparkinson Agents|Dopamine Agents|Aromatic Amino Acid Decarboxylase Inhibitors
+CARBINOXAMINE MALEATE,substance,C004649,carbinoxamine,@2398,Histamine H1 Antagonists
+CARFILZOMIB,substance,C524865,carfilzomib,@169928,
+CARGLUMIC ACID,substance,C528449,carglumic acid,@173240,
+CARIPRAZINE HYDROCHLORIDE,substance,C533287,cariprazine,@177523,Antipsychotic Agents
+CARISOPRODOL,name,D002328,Carisoprodol,D02.241.081.251.165,"Muscle Relaxants, Central"
+CARMUSTINE,name,D002330,Carmustine,D02.065.950.594.247|D02.654.692.247,"Antineoplastic Agents, Alkylating"
+CARVEDILOL,name,D000077261,Carvedilol,D02.033.100.624.151|D02.033.755.624.151|D02.092.063.624.151|D03.633.100.473.144.125|D03.633.300.148.125,Adrenergic beta-Antagonists|Antihypertensive Agents|Antioxidants|Calcium Channel Blockers|Vasodilator Agents|Adrenergic alpha-1 Receptor Antagonists
+CARVEDILOL PHOSPHATE,base,D000077261,Carvedilol,D02.033.100.624.151|D02.033.755.624.151|D02.092.063.624.151|D03.633.100.473.144.125|D03.633.300.148.125,Adrenergic beta-Antagonists|Antihypertensive Agents|Antioxidants|Calcium Channel Blockers|Vasodilator Agents|Adrenergic alpha-1 Receptor Antagonists
+CASIMERSEN,substance,C000718147,casimersen,@316350,"Oligonucleotides, Antisense"
+CASPOFUNGIN ACETATE,name,D000077336,Caspofungin,D10.477.250|D12.644.365.250|D12.644.641.311.500,Antifungal Agents|Enzyme Inhibitors
+CEDAZURIDINE,not found,,,,
+CEFAZOLIN SODIUM,name,D002437,Cefazolin,D02.065.589.099.249.160|D02.886.665.074.160|D03.633.100.300.249.160,Anti-Bacterial Agents
+CEFEPIME HYDROCHLORIDE,name,D000077723,Cefepime,D02.065.589.099.249.173|D02.886.665.074.173|D03.633.100.300.249.173,Anti-Bacterial Agents
+CEFIDEROCOL SULFATE TOSYLATE,name,D000097602,Cefiderocol,D02.065.589.099.249.175|D02.886.665.074.175|D03.633.100.300.249.175,Siderophores|beta Lactam Antibiotics
+CEFIXIME,name,D020682,Cefixime,D02.065.589.099.249.190.190.115|D02.886.665.074.190.190.115|D03.633.100.300.249.190.190.115,Third Generation Cephalosporins
+CEFOPERAZONE SODIUM,name,D002438,Cefoperazone,D02.065.589.099.249.150.160|D02.886.665.074.150.160|D03.633.100.300.249.150.160,Anti-Bacterial Agents
+CEFOTETAN DISODIUM,name,D015313,Cefotetan,D02.065.589.099.249.250.199|D02.886.665.074.250.199|D03.383.129.617.235|D03.633.100.300.249.250.199,Anti-Bacterial Agents
+CEFOXITIN SODIUM,name,D002440,Cefoxitin,D02.065.589.099.249.250.222|D02.886.665.074.250.222|D03.633.100.300.249.250.222,Anti-Bacterial Agents
+CEFTAROLINE FOSAMIL,name,D000097583,Ceftaroline,D02.065.589.099.249.186|D02.886.665.074.186|D03.633.100.300.249.186,beta Lactam Antibiotics
+CEFTAZIDIME,name,D002442,Ceftazidime,D02.065.589.099.249.210.150|D02.886.665.074.210.150|D03.633.100.300.249.210.150,Third Generation Cephalosporins
+CEFTAZIDIME SODIUM,base,D002442,Ceftazidime,D02.065.589.099.249.210.150|D02.886.665.074.210.150|D03.633.100.300.249.210.150,Third Generation Cephalosporins
+CEFTOLOZANE SULFATE,not found,,,,
+CEFTRIAXONE SODIUM,name,D002443,Ceftriaxone,D02.065.589.099.249.190.190.155|D02.886.665.074.190.190.155|D03.633.100.300.249.190.190.155,Third Generation Cephalosporins
+CEFUROXIME AXETIL,base,D002444,Cefuroxime,D02.065.589.099.249.188|D02.886.665.074.188|D03.633.100.300.249.188,Anti-Bacterial Agents
+CEFUROXIME SODIUM,base,D002444,Cefuroxime,D02.065.589.099.249.188|D02.886.665.074.188|D03.633.100.300.249.188,Anti-Bacterial Agents
+CELECOXIB,name,D000068579,Celecoxib,D02.065.884.060.020|D02.455.426.559.389.085.020|D02.886.590.700.090.020|D02.886.590.700.247|D03.383.129.539.160,"Anti-Inflammatory Agents, Non-Steroidal|Cyclooxygenase 2 Inhibitors"
+CEMIPLIMAB-RWLC,not found,,,,
+CENEGERMIN-BKBJ,substance,C000647429,cenegermin,@260076,
+CENOBAMATE,substance,C000654784,Cenobamate,@266881,Anticonvulsants
+CEPHALEXIN,name,D002506,Cephalexin,D02.065.589.099.249.200|D02.886.665.074.200|D03.633.100.300.249.200,Anti-Bacterial Agents
+CERITINIB,not found,,,,
+CERLIPONASE ALFA,substance,C000621431,cerliponase alfa,@240733,
+CERTOLIZUMAB PEGOL,name,D000068582,Certolizumab Pegol,D05.750.741.125|D12.644.541.500.650.250|D12.776.124.486.485.114.224.060.500|D12.776.124.486.485.680.650.250|D12.776.124.790.651.114.224.060.500|D12.776.124.790.651.680.650.250|D12.776.377.715.548.114.224.200.500|D12.776.377.715.548.680.650.250,Immunosuppressive Agents|Antirheumatic Agents|Tumor Necrosis Factor Inhibitors
+CETIRIZINE HYDROCHLORIDE,base,D017332,Cetirizine,D03.383.606.515.200,"Anti-Allergic Agents|Histamine H1 Antagonists, Non-Sedating"
+CETRORELIX ACETATE,substance,C062876,cetrorelix,@50969,"Fertility Agents, Female|Hormone Antagonists"
+CETUXIMAB,name,D000068818,Cetuximab,D12.776.124.486.485.114.224.060.750|D12.776.124.790.651.114.224.060.750|D12.776.377.715.548.114.224.200.750,"Antineoplastic Agents, Immunological"
+CHLORDIAZEPOXIDE,name,D002707,Chlordiazepoxide,D03.633.100.079.080.150,"Adjuvants, Anesthesia|Hypnotics and Sedatives|Anti-Anxiety Agents|GABA Modulators"
+CHLORDIAZEPOXIDE HYDROCHLORIDE,name,D002707,Chlordiazepoxide,D03.633.100.079.080.150,"Adjuvants, Anesthesia|Hypnotics and Sedatives|Anti-Anxiety Agents|GABA Modulators"
+CHLORHEXIDINE GLUCONATE,not found,,,,
+CHLOROPROCAINE HYDROCHLORIDE,substance,C004616,chloroprocaine,@2382,"Anesthetics, Local"
+CHLOROQUINE PHOSPHATE,base,D002738,Chloroquine,D03.633.100.810.050.180,Amebicides|Antimalarials|Antirheumatic Agents
+CHLORPHENIRAMINE MALEATE,name,D002744,Chlorpheniramine,D03.383.725.620.150,Antipruritics|Histamine H1 Antagonists|Anti-Allergic Agents
+CHLORPHENIRAMINE POLISTIREX,not found,,,,
+CHLORTHALIDONE,name,D002752,Chlorthalidone,D02.065.884.060.050|D02.455.426.559.389.085.050|D02.455.426.559.389.134.500|D02.478.600.500|D02.522.223.500|D02.886.590.700.090.050|D02.886.590.700.365|D03.633.100.513.750.500,Antihypertensive Agents|Diuretics|Sodium Chloride Symporter Inhibitors
+CHOLECALCIFEROL,name,D002762,Cholecalciferol,D04.210.500.247.222.159|D04.210.500.247.808.146|D04.210.500.812.768.196|D10.570.938.146,Vitamins|Bone Density Conservation Agents|Calcium-Regulating Hormones and Agents
+CHOLIC ACID,name,D019826,Cholic Acid,D04.210.500.105.225.130|D04.210.500.221.430.130,
+CHOLINE C-11,not found,,,,
+CHOLINE FENOFIBRATE,not found,,,,
+CICLESONIDE,not found,,,,
+CILASTATIN SODIUM,name,D015377,Cilastatin,D02.455.426.392.368.533.200|D10.251.355.325.200,Protease Inhibitors
+CILOSTAZOL,name,D000077407,Cilostazol,D03.383.129.617.293|D03.633.100.810.069,Bronchodilator Agents|Fibrinolytic Agents|Platelet Aggregation Inhibitors|Vasodilator Agents|Neuroprotective Agents|Phosphodiesterase 3 Inhibitors
+CIMETIDINE,name,D002927,Cimetidine,D02.078.370.200|D03.383.129.308.130,Anti-Ulcer Agents|Histamine H2 Antagonists|Cytochrome P-450 CYP1A2 Inhibitors
+CINACALCET HYDROCHLORIDE,name,D000069449,Cinacalcet,D02.455.426.559.847.638.183|D04.615.638.183,Calcimimetic Agents|Calcium-Regulating Hormones and Agents
+CIPAGLUCOSIDASE ALFA-ATGA,substance,C000731755,cipaglucosidase alfa,@323820,
+CIPROFLOXACIN,name,D002939,Ciprofloxacin,D03.633.100.810.835.830.250.186,Anti-Bacterial Agents|Topoisomerase II Inhibitors|Cytochrome P-450 CYP1A2 Inhibitors
+CIPROFLOXACIN HYDROCHLORIDE,name,D002939,Ciprofloxacin,D03.633.100.810.835.830.250.186,Anti-Bacterial Agents|Topoisomerase II Inhibitors|Cytochrome P-450 CYP1A2 Inhibitors
+CISATRACURIUM BESYLATE,substance,C101584,cisatracurium,@84589,Neuromuscular Blocking Agents
+CISPLATIN,name,D002945,Cisplatin,D01.210.375|D01.625.125|D01.710.100,Antineoplastic Agents|Cross-Linking Reagents|Radiation-Sensitizing Agents
+CITALOPRAM HYDROBROMIDE,name,D015283,Citalopram,D02.092.831.170|D02.626.320|D03.633.100.127.187,"Selective Serotonin Reuptake Inhibitors|Antidepressive Agents, Second-Generation"
+CITRIC ACID,name,D019343,Citric Acid,D02.241.081.901.434.249,Anticoagulants|Calcium Chelating Agents
+CLADRIBINE,name,D017338,Cladribine,D03.633.100.759.590.138.300.200|D03.633.100.759.590.138.325.075|D13.570.230.229.075|D13.570.583.138.300.200|D13.570.583.138.325.075|D13.570.800.096.300.200,Antineoplastic Agents|Immunosuppressive Agents
+CLARITHROMYCIN,name,D017291,Clarithromycin,D02.540.576.500.992.100,Anti-Bacterial Agents|Protein Synthesis Inhibitors|Cytochrome P-450 CYP3A Inhibitors
+CLAVULANATE POTASSIUM,name,D019818,Clavulanic Acid,D02.065.589.099.374.160|D03.633.100.300.374.160,beta-Lactamase Inhibitors
+CLESROVIMAB-CFOR,not found,,,,
+CLEVIDIPINE,not found,,,,
+CLIDINIUM BROMIDE,not found,,,,
+CLINDAMYCIN HYDROCHLORIDE,name,D002981,Clindamycin,D03.383.773.532.500.125|D09.408.471.500.125,Anti-Bacterial Agents|Protein Synthesis Inhibitors
+CLINDAMYCIN PHOSPHATE,base,D002981,Clindamycin,D03.383.773.532.500.125|D09.408.471.500.125,Anti-Bacterial Agents|Protein Synthesis Inhibitors
+CLOBAZAM,name,D000078306,Clobazam,D03.633.100.079.080.165,Anticonvulsants|Anti-Anxiety Agents|GABA-A Receptor Agonists
+CLOBETASOL PROPIONATE,name,D002990,Clobetasol,D04.210.500.908.093.250,Anti-Inflammatory Agents|Glucocorticoids
+CLOFARABINE,name,D000077866,Clofarabine,D03.633.100.759.646.138.309|D13.570.065.195|D13.695.667.138.309|D13.695.827.068.309,"Antimetabolites, Antineoplastic"
+CLOFAZIMINE,name,D002991,Clofazimine,D03.633.300.704.353,Anti-Inflammatory Agents|Leprostatic Agents
+CLOMIPHENE CITRATE,name,D002996,Clomiphene,D02.455.426.559.389.150.700.125,"Estrogen Antagonists|Fertility Agents, Female|Selective Estrogen Receptor Modulators"
+CLOMIPRAMINE HYDROCHLORIDE,name,D002997,Clomipramine,D03.633.300.240.194,"Antidepressive Agents, Tricyclic|Selective Serotonin Reuptake Inhibitors"
+CLONAZEPAM,name,D002998,Clonazepam,D03.633.100.079.080.070.150,Anticonvulsants|GABA Modulators
+CLONIDINE HYDROCHLORIDE,name,D003000,Clonidine,D03.383.129.308.436.500,Analgesics|Antihypertensive Agents|Sympatholytics|Adrenergic alpha-2 Receptor Agonists
+CLOPIDOGREL BISULFATE,name,D000077144,Clopidogrel,D02.886.778.823.500.500|D03.383.725.849.500.500|D03.383.903.830.500.500|D03.633.100.928.500.500,Platelet Aggregation Inhibitors|Purinergic P2Y Receptor Antagonists
+CLORAZEPATE DIPOTASSIUM,name,D003009,Clorazepate Dipotassium,D03.633.100.079.080.180,Anticonvulsants|Anti-Anxiety Agents|GABA Modulators
+CLOTRIMAZOLE,name,D003022,Clotrimazole,D03.383.129.308.175,"Anti-Infective Agents, Local|Antifungal Agents|14-alpha Demethylase Inhibitors"
+CLOZAPINE,name,D003024,Clozapine,D03.633.300.240.220,Serotonin Antagonists|Antipsychotic Agents|GABA Antagonists
+COBICISTAT,name,D000069547,Cobicistat,D02.241.081.251.203|D02.886.675.182|D03.383.129.708.189,Anti-HIV Agents|Cytochrome P-450 CYP3A Inhibitors
+COBIMETINIB FUMARATE,substance base,C574276,cobimetinib,@209223,
+COCAINE HYDROCHLORIDE,name,D003042,Cocaine,D02.145.074.722.388|D03.132.889.354|D03.605.084.500.722.388|D03.605.869.388,"Anesthetics, Local|Vasoconstrictor Agents|Dopamine Uptake Inhibitors"
+CODEINE PHOSPHATE,name,D003061,Codeine,D03.132.577.249.562.149|D03.605.497.607.204|D03.633.400.686.607.204|D04.615.723.795.576.149,"Analgesics, Opioid|Antitussive Agents|Narcotics"
+CODEINE POLISTIREX,not found,,,,
+CODEINE SULFATE,base,D003061,Codeine,D03.132.577.249.562.149|D03.605.497.607.204|D03.633.400.686.607.204|D04.615.723.795.576.149,"Analgesics, Opioid|Antitussive Agents|Narcotics"
+COLCHICINE,name,D003078,Colchicine,D03.132.225,Gout Suppressants|Tubulin Modulators
+COLESEVELAM HYDROCHLORIDE,name,D000069472,Colesevelam Hydrochloride,D02.092.050.500|D02.455.326.271.122.100.500,Anticholesteremic Agents
+COLISTIMETHATE SODIUM,not found,,,,
+COLISTIN SULFATE,name,D003091,Colistin,D04.345.566.780.110|D10.477.750.110|D12.644.050.600.110|D12.644.066.500.600.110|D12.644.641.780.110|D12.776.543.695.054.600.110,Anti-Bacterial Agents
+COLLAGENASE CLOSTRIDIUM HISTOLYTICUM,name,D003012,Microbial Collagenase,D08.811.277.656.300.480.205.500|D08.811.277.656.675.374.205.500,
+CONCIZUMAB-MTCI,substance,C574488,concizumab,@209369,
+CONIVAPTAN HYDROCHLORIDE,substance,C106389,conivaptan,@88794,Antidiuretic Hormone Receptor Antagonists
+COPANLISIB DIHYDROCHLORIDE,substance base,C000589253,copanlisib,@221402,
+COPPER,name,D003300,Copper,D01.268.556.195|D01.268.956.170|D01.552.544.195,Trace Elements
+COPPER DOTATATE CU-64,substance,C000718307,copper dotatate CU-64,@316430,
+CORTICOTROPIN,name,D000324,Adrenocorticotropic Hormone,D06.472.699.327.935.531.500|D06.472.699.631.525.600.531.500|D12.644.400.400.935.531.500|D12.644.548.365.935.531.500|D12.644.548.691.525.690.531.500|D12.776.631.650.405.935.531.500,Hormones
+CORTICOTROPIN-ZINC HYDROXIDE,not found,,,,
+COSIBELIMAB-IPDL,substance,C000731154,cosibelimab,@323285,Antineoplastic Agents|Immunologic Factors
+COSYNTROPIN,name,D003366,Cosyntropin,D06.472.699.327.935.531.500.200|D06.472.699.631.525.600.531.500.200|D12.644.400.400.935.531.500.200|D12.644.548.365.935.531.500.200|D12.644.548.691.525.690.531.500.200|D12.776.631.650.405.935.531.500.200,Hormones
+CRISABOROLE,substance,C543085,crisaborole,@185689,
+CRIZANLIZUMAB-TMCA,not found,,,,
+CRIZOTINIB,name,D000077547,Crizotinib,D03.383.621.154|D03.383.725.050.263,Antineoplastic Agents|Tyrosine Kinase Inhibitors
+CROFELEMER,substance,C546704,crofelemer,@188693,
+CUPRIC CHLORIDE,not found,,,,
+CUPRIC SULFATE,name,D019327,Copper Sulfate,D01.875.800.800.850.150,Antidotes|Emetics
+CYANOCOBALAMIN,name,D014805,Vitamin B 12,D03.383.129.578.840.437.777|D03.633.400.909.437.777|D04.345.783.437.777,Vitamin B Complex
+CYCLOBENZAPRINE HYDROCHLORIDE,substance,C004704,cyclobenzaprine,@2427,"Antidepressive Agents, Tricyclic|Muscle Relaxants, Central|Tranquilizing Agents"
+CYCLOPHOSPHAMIDE,name,D003520,Cyclophosphamide,D02.455.526.728.650.730.243|D02.705.672.500.243,"Immunosuppressive Agents|Mutagens|Antirheumatic Agents|Antineoplastic Agents, Alkylating|Myeloablative Agonists"
+CYCLOSPORINE,name,D016572,Cyclosporine,D04.345.566.235.300|D12.644.641.235.300,Antifungal Agents|Dermatologic Agents|Enzyme Inhibitors|Immunosuppressive Agents|Antirheumatic Agents|Calcineurin Inhibitors
+CYSTEAMINE BITARTRATE,name,D003543,Cysteamine,D02.092.471.562.369|D02.886.489.472.369,Cystine Depleting Agents
+CYSTEAMINE HYDROCHLORIDE,name,D003543,Cysteamine,D02.092.471.562.369|D02.886.489.472.369,Cystine Depleting Agents
+CYTARABINE,name,D003561,Cytarabine,D03.383.742.680.245.453|D13.570.065.300|D13.570.685.245.453,"Antimetabolites, Antineoplastic|Antiviral Agents|Immunosuppressive Agents"
+DABIGATRAN ETEXILATE MESYLATE,name,D000069604,Dabigatran,D03.383.725.192|D03.633.100.103.280,Antithrombins
+DABRAFENIB MESYLATE,substance base,C561627,dabrafenib,@200169,Antineoplastic Agents|Protein Kinase Inhibitors
+DACLATASVIR DIHYDROCHLORIDE,substance,C549273,daclatasvir,@190882,
+DACLIZUMAB,name,D000077561,Daclizumab,D12.776.124.486.485.114.224.060.766|D12.776.124.790.651.114.224.060.766|D12.776.377.715.548.114.224.200.766,Immunosuppressive Agents
+DACOMITINIB,substance,C525726,dacomitinib,@170729,Tyrosine Kinase Inhibitors
+DACTINOMYCIN,name,D003609,Dactinomycin,D03.633.300.200|D04.345.566.252|D12.644.641.252,"Anti-Bacterial Agents|Antibiotics, Antineoplastic|Protein Synthesis Inhibitors|Nucleic Acid Synthesis Inhibitors"
+DALBAVANCIN HYDROCHLORIDE,substance base,C469289,dalbavancin,@125277,Anti-Bacterial Agents
+DALFAMPRIDINE,name,D015761,4-Aminopyridine,D02.092.080.060|D03.383.725.050.060,Potassium Channel Blockers
+DALFOPRISTIN,not found,,,,
+DALTEPARIN SODIUM,name,D017985,Dalteparin,D09.698.373.400.300.150,Anticoagulants|Fibrinolytic Agents
+DANTROLENE SODIUM,name,D003620,Dantrolene,D03.383.129.308.432.555.287,"Muscle Relaxants, Central"
+DAPAGLIFLOZIN,substance,C529054,dapagliflozin,@173818,Sodium-Glucose Transporter 2 Inhibitors
+DAPAGLIFLOZIN PROPANEDIOL,not found,,,,
+DAPSONE,name,D003622,Dapsone,D02.886.590.263,Anti-Infective Agents|Antimalarials|Folic Acid Antagonists|Leprostatic Agents
+DAPTOMYCIN,name,D017576,Daptomycin,D04.345.566.270|D10.477.500|D12.644.365.500|D12.644.641.270,Anti-Bacterial Agents
+DARATUMUMAB,substance,C556306,daratumumab,@196396,Antineoplastic Agents
+DARBEPOETIN ALFA,name,D000068256,Darbepoetin alfa,D09.400.430.775.150.500|D12.776.395.240.150.500,Hematinics
+DARIDOREXANT HYDROCHLORIDE,substance base,C000634383,daridorexant,@248447,
+DARIFENACIN HYDROBROMIDE,substance,C101207,darifenacin,@84254,Muscarinic Antagonists|Urological Agents
+DAROLUTAMIDE,substance,C000607739,darolutamide,@233221,
+DARUNAVIR ETHANOLATE,name,D000069454,Darunavir,D02.065.884.438|D02.241.081.251.222|D02.886.590.700.400|D03.383.312.303,HIV Protease Inhibitors
+DASABUVIR SODIUM,not found,,,,
+DASATINIB,name,D000069439,Dasatinib,D02.886.675.184|D03.383.129.708.198|D03.383.742.148,Antineoplastic Agents|Tyrosine Kinase Inhibitors
+DASIGLUCAGON HYDROCHLORIDE,substance,C000710373,dasiglucagon,@314774,
+DATOPOTAMAB DERUXTECAN-DLNK,not found,,,,
+DAUNORUBICIN,name,D003630,Daunorubicin,D02.455.426.559.847.562.050.200|D04.615.562.050.200|D09.408.051.059.200,"Antibiotics, Antineoplastic|Topoisomerase II Inhibitors"
+DAXIBOTULINUMTOXINA-LANM,substance,C000731932,daxibotulinumtoxinA-lanm,@323929,
+DECITABINE,name,D000077209,Decitabine,D02.145.150.500|D03.383.742.680.245.217.500|D13.570.685.245.217.500|D13.570.800.286.300.500,"Antimetabolites, Antineoplastic|Enzyme Inhibitors"
+DEFACTINIB HYDROCHLORIDE,not found,,,,
+DEFERASIROX,name,D000077588,Deferasirox,D02.241.223.100.250|D02.455.426.559.389.127.266|D03.383.129.799.363,Iron Chelating Agents
+DEFERIPRONE,name,D000077543,Deferiprone,D03.383.725.791.298,Iron Chelating Agents
+DEFLAZACORT,not found,,,,
+DEGARELIX ACETATE,substance,C431566,acetyl-2-naphthylalanyl-3-chlorophenylalanyl-1-oxohexadecyl-seryl-4-aminophenylalanyl(hydroorotyl)-4-aminophenylalanyl(carbamoyl)-leucyl-ILys-prolyl-alaninamide,@114204,
+DELAFLOXACIN MEGLUMINE,substance base,C477891,delafloxacin,@130762,Anti-Infective Agents
+DELGOCITINIB,substance,C000621572,delgocitinib,@240868,Dermatologic Agents|Janus Kinase Inhibitors
+DENILEUKIN DIFTITOX,not found,,,,
+DENOSUMAB,name,D000069448,Denosumab,D12.776.124.486.485.114.224.060.782|D12.776.124.790.651.114.224.060.782|D12.776.377.715.548.114.224.200.782,Bone Density Conservation Agents
+DENOSUMAB-ADET,not found,,,,
+DENOSUMAB-BBDZ,not found,,,,
+DENOSUMAB-BMWO,not found,,,,
+DENOSUMAB-BNHT,not found,,,,
+DENOSUMAB-MOBZ,not found,,,,
+DEOXYCHOLIC ACID,name,D003840,Deoxycholic Acid,D04.210.500.105.225.272|D04.210.500.221.430.342,Cholagogues and Choleretics
+DESFLURANE,name,D000077335,Desflurane,D02.355.417.166|D02.355.601.325|D02.455.526.510.213,"Anesthetics, Inhalation"
+DESIPRAMINE HYDROCHLORIDE,name,D003891,Desipramine,D03.633.300.240.281,"Antidepressive Agents, Tricyclic|Enzyme Inhibitors|Adrenergic Uptake Inhibitors"
+DESLORATADINE,substance,C121345,desloratadine,@101984,"Cholinergic Antagonists|Histamine H1 Antagonists, Non-Sedating"
+DESMOPRESSIN ACETATE,name,D003894,Deamino Arginine Vasopressin,D06.472.699.631.692.781.100.250|D12.644.400.900.100.250|D12.644.456.925.100.250|D12.644.548.691.692.781.100.250|D12.776.631.650.937.100.250,Hemostatics|Antidiuretic Agents
+DESOGESTREL,name,D017135,Desogestrel,D04.210.500.668.651.693.175,"Contraceptives, Oral, Hormonal|Contraceptives, Oral, Synthetic|Progestins"
+DESONIDE,name,D003898,Desonide,D04.210.500.745.432.769.325,Anti-Inflammatory Agents
+DESOXIMETASONE,name,D003899,Desoximetasone,D04.210.500.745.432.719.260|D04.210.500.908.238.250,Anti-Inflammatory Agents|Glucocorticoids
+DESVENLAFAXINE,name,D000069468,Desvenlafaxine Succinate,D02.033.415.510.500.303|D02.455.426.392.368.367.318.500|D02.455.426.559.389.657.265|D10.289.510.500.303,Antidepressive Agents|Serotonin and Noradrenaline Reuptake Inhibitors
+DESVENLAFAXINE FUMARATE,base,D000069468,Desvenlafaxine Succinate,D02.033.415.510.500.303|D02.455.426.392.368.367.318.500|D02.455.426.559.389.657.265|D10.289.510.500.303,Antidepressive Agents|Serotonin and Noradrenaline Reuptake Inhibitors
+DESVENLAFAXINE SUCCINATE,name,D000069468,Desvenlafaxine Succinate,D02.033.415.510.500.303|D02.455.426.392.368.367.318.500|D02.455.426.559.389.657.265|D10.289.510.500.303,Antidepressive Agents|Serotonin and Noradrenaline Reuptake Inhibitors
+DEUCRAVACITINIB,substance,C000628674,deucravacitinib,@245989,Dermatologic Agents|Tyrosine Kinase Inhibitors
+DEURUXOLITINIB PHOSPHATE,substance,C000731752,Deuruxolitinib,@323817,
+DEUTETRABENAZINE,substance,C000609690,deutetrabenazine,@234638,
+DEUTIVACAFTOR,not found,,,,
+DEXAMETHASONE,name,D003907,Dexamethasone,D04.210.500.745.432.769.344|D04.210.500.908.238,"Anti-Inflammatory Agents|Antiemetics|Glucocorticoids|Antineoplastic Agents, Hormonal"
+DEXAMETHASONE SODIUM PHOSPHATE,base,D003907,Dexamethasone,D04.210.500.745.432.769.344|D04.210.500.908.238,"Anti-Inflammatory Agents|Antiemetics|Glucocorticoids|Antineoplastic Agents, Hormonal"
+DEXLANSOPRAZOLE,name,D064748,Dexlansoprazole,D02.886.640.074.249.500|D03.383.725.024.249.500|D03.633.100.103.034.249.500,Anti-Ulcer Agents|Proton Pump Inhibitors
+DEXMEDETOMIDINE HYDROCHLORIDE,name,D020927,Dexmedetomidine,D03.383.129.308.245,"Hypnotics and Sedatives|Analgesics, Non-Narcotic|Adrenergic alpha-2 Receptor Agonists"
+DEXMETHYLPHENIDATE HYDROCHLORIDE,name,D064699,Dexmethylphenidate Hydrochloride,D02.241.223.601.600.500|D03.383.621.460.500,Central Nervous System Stimulants|Dopamine Uptake Inhibitors
+DEXPANTHENOL,not found,,,,
+DEXRAZOXANE HYDROCHLORIDE,name,D064730,Dexrazoxane,D03.383.606.385.500.500,Antineoplastic Agents|Cardiotonic Agents|Topoisomerase II Inhibitors
+DEXTROAMPHETAMINE,name,D003913,Dextroamphetamine,D02.092.471.683.152.110.200,Central Nervous System Stimulants|Dopamine Uptake Inhibitors
+DEXTROAMPHETAMINE SACCHARATE,base,D003913,Dextroamphetamine,D02.092.471.683.152.110.200,Central Nervous System Stimulants|Dopamine Uptake Inhibitors
+DEXTROAMPHETAMINE SULFATE,name,D003913,Dextroamphetamine,D02.092.471.683.152.110.200,Central Nervous System Stimulants|Dopamine Uptake Inhibitors
+DEXTROMETHORPHAN HYDROBROMIDE,name,D003915,Dextromethorphan,D03.132.577.249.200|D03.605.497.212|D03.633.400.686.212|D04.615.723.795.200,Antitussive Agents|Excitatory Amino Acid Antagonists
+DEXTROSE,name,D005947,Glucose,D09.947.875.359.448,Sweetening Agents
+DIATRIZOATE MEGLUMINE,name,D003974,Diatrizoate Meglumine,D02.033.800.813.550.500|D02.241.223.100.400.880.270.500|D02.455.426.559.389.127.375.880.270.500|D09.067.342.600.500|D09.853.813.550.500,Contrast Media
+DIATRIZOATE SODIUM,name,D003973,Diatrizoate,D02.241.223.100.400.880.270|D02.455.426.559.389.127.375.880.270,Contrast Media
+DIAZEPAM,name,D003975,Diazepam,D03.633.100.079.080.070.216,"Adjuvants, Anesthesia|Anticonvulsants|Antiemetics|Hypnotics and Sedatives|Muscle Relaxants, Central|Anti-Anxiety Agents|Anesthetics, Intravenous|GABA Modulators"
+DIAZOXIDE,name,D003981,Diazoxide,D02.886.590.700.135.300|D02.886.655.500.300|D03.633.100.174.300,Antihypertensive Agents|Vasodilator Agents
+DICHLORPHENAMIDE,name,D004005,Dichlorphenamide,D02.065.884.485|D02.886.590.700.410,Carbonic Anhydrase Inhibitors
+DICLOFENAC,name,D004008,Diclofenac,D02.241.223.601.210,"Anti-Inflammatory Agents, Non-Steroidal|Cyclooxygenase Inhibitors"
+DICLOFENAC EPOLAMINE,substance,C064142,diclofenac hydroxyethylpyrrolidine,@52064,"Anti-Inflammatory Agents, Non-Steroidal"
+DICLOFENAC POTASSIUM,name,D004008,Diclofenac,D02.241.223.601.210,"Anti-Inflammatory Agents, Non-Steroidal|Cyclooxygenase Inhibitors"
+DICLOFENAC SODIUM,name,D004008,Diclofenac,D02.241.223.601.210,"Anti-Inflammatory Agents, Non-Steroidal|Cyclooxygenase Inhibitors"
+DIDANOSINE,name,D016049,Didanosine,D03.633.100.759.590.616.130|D13.570.230.500.090|D13.570.583.616.130|D13.570.800.573.130,Antimetabolites|Reverse Transcriptase Inhibitors|Anti-HIV Agents
+DIENOGEST,not found,,,,
+DIFLORASONE DIACETATE,substance,C014477,diflorasone,@9777,Anti-Inflammatory Agents|Glucocorticoids
+DIFLUPREDNATE,substance,C015808,difluprednate,@10813,Glucocorticoids
+DIGOXIN,name,D004077,Digoxin,D04.210.500.155.580.130.500.436|D04.210.500.155.580.130.688|D09.408.180.261.436,Anti-Arrhythmia Agents|Cardiotonic Agents|Enzyme Inhibitors
+DIHYDROCODEINE BITARTRATE,substance,C014481,dihydrocodeine,@9780,"Analgesics, Opioid"
+DIHYDROERGOTAMINE MESYLATE,name,D004087,Dihydroergotamine,D03.132.327.412.225|D03.633.400.562.300,"Vasoconstrictor Agents|Dopamine Agonists|Analgesics, Non-Narcotic"
+DILTIAZEM HYDROCHLORIDE,name,D004110,Diltiazem,D03.633.100.079.150,Antihypertensive Agents|Calcium Channel Blockers|Cardiovascular Agents|Vasodilator Agents
+DIMETHYL FUMARATE,name,D000069462,Dimethyl Fumarate,D02.241.081.337.302.500,Dermatologic Agents|Immunosuppressive Agents|Radiation-Sensitizing Agents
+DINOPROSTONE,name,D015232,Dinoprostone,D10.251.355.255.550.250.200|D23.469.050.175.725.250.200,Oxytocics
+DINUTUXIMAB,substance,C112746,dinutuximab,@94358,Antineoplastic Agents
+DIPHENHYDRAMINE CITRATE,name,D004155,Diphenhydramine,D02.092.471.320|D02.455.426.559.389.115.250,"Anesthetics, Local|Antiemetics|Histamine H1 Antagonists|Hypnotics and Sedatives|Anti-Allergic Agents|Sleep Aids, Pharmaceutical"
+DIPHENHYDRAMINE HYDROCHLORIDE,name,D004155,Diphenhydramine,D02.092.471.320|D02.455.426.559.389.115.250,"Anesthetics, Local|Antiemetics|Histamine H1 Antagonists|Hypnotics and Sedatives|Anti-Allergic Agents|Sleep Aids, Pharmaceutical"
+DIPHENOXYLATE HYDROCHLORIDE,name,D004157,Diphenoxylate,D03.066.399.300|D03.383.621.349.300,"Analgesics, Opioid|Antidiarrheals"
+DIPYRIDAMOLE,name,D004176,Dipyridamole,D03.383.742.175,Phosphodiesterase Inhibitors|Platelet Aggregation Inhibitors|Vasodilator Agents
+DIROXIMEL FUMARATE,substance,C000722501,diroximel fumarate,@317687,
+DIVALPROEX SODIUM,name,D014635,Valproic Acid,D02.241.081.944.509.900|D10.251.400.895.593.900,Anticonvulsants|Enzyme Inhibitors|GABA Agents|Antimanic Agents
+DOCETAXEL,name,D000077143,Docetaxel,D02.455.426.392.368.242.888.389|D02.455.849.291.850.389,Antineoplastic Agents|Tubulin Modulators
+DOLUTEGRAVIR SODIUM,name,D000099226,Dolutegravir,D03.383.533.312|D03.383.606.394|D03.383.725.791.397|D03.633.300.445,HIV Integrase Inhibitors
+DONANEMAB-AZBT,substance,C000729112,donanemab,@321847,
+DONEPEZIL HYDROCHLORIDE,name,D000077265,Donepezil,D02.455.426.559.847.486.487.280|D03.383.621.238|D04.615.486.487.280,Cholinesterase Inhibitors|Nootropic Agents
+DORAVIRINE,not found,,,,
+DORNASE ALFA,substance,C568813,dornase alfa,@204895,
+DORZOLAMIDE HYDROCHLORIDE,not found,,,,
+DOSTARLIMAB-GXLY,substance,C000719628,dostarlimab,@316823,Antineoplastic Agents
+DOXAZOSIN MESYLATE,name,D017292,Doxazosin,D03.633.100.786.750.200,Antihypertensive Agents|Adrenergic alpha-1 Receptor Antagonists
+DOXEPIN HYDROCHLORIDE,name,D004316,Doxepin,D02.355.291.852.500|D03.633.300.382.393,"Antidepressive Agents, Tricyclic|Histamine Antagonists|Sleep Aids, Pharmaceutical"
+DOXERCALCIFEROL,substance,C042533,1 alpha-hydroxyergocalciferol,@32995,Vitamins|Bone Density Conservation Agents
+DOXORUBICIN HYDROCHLORIDE,name,D004317,Doxorubicin,D02.455.426.559.847.562.050.200.175|D04.615.562.050.200.175|D09.408.051.059.200.175,"Antibiotics, Antineoplastic|Topoisomerase II Inhibitors"
+DOXYCYCLINE,name,D004318,Doxycycline,D02.455.426.559.847.562.900.200|D04.615.562.900.200,Anti-Bacterial Agents|Antimalarials
+DOXYCYCLINE CALCIUM,name,D004318,Doxycycline,D02.455.426.559.847.562.900.200|D04.615.562.900.200,Anti-Bacterial Agents|Antimalarials
+DOXYCYCLINE HYCLATE,name,D004318,Doxycycline,D02.455.426.559.847.562.900.200|D04.615.562.900.200,Anti-Bacterial Agents|Antimalarials
+DOXYLAMINE SUCCINATE,base,D004319,Doxylamine,D03.383.725.259,Antiemetics|Histamine H1 Antagonists
+DRONABINOL,name,D013759,Dronabinol,D02.455.849.090.810,"Hallucinogens|Psychotropic Drugs|Analgesics, Non-Narcotic|Cannabinoid Receptor Agonists"
+DRONEDARONE HYDROCHLORIDE,base,D000077764,Dronedarone,D03.633.100.127.075.500,Anti-Arrhythmia Agents
+DROSPIRENONE,not found,,,,
+DROXIDOPA,name,D015103,Droxidopa,D02.092.311.830.220|D02.455.426.559.389.657.166.175.830.220|D12.125.154.800.875,Antiparkinson Agents
+DULAGLUTIDE,substance,C555680,dulaglutide,@195905,Glucagon-Like Peptide-1 Receptor Agonists
+DULOXETINE HYDROCHLORIDE,name,D000068736,Duloxetine Hydrochloride,D02.886.778.260|D03.383.903.260,Analgesics|Antidepressive Agents|Dopamine Agents|Serotonin and Noradrenaline Reuptake Inhibitors
+DUPILUMAB,substance,C582203,dupilumab,@215292,
+DURVALUMAB,substance,C000613593,durvalumab,@236871,"Antineoplastic Agents, Immunological"
+DUTASTERIDE,name,D000068538,Dutasteride,D04.210.500.925.100.125,5-alpha Reductase Inhibitors
+DUVELISIB,substance,C586691,duvelisib,@219165,
+ECALLANTIDE,substance,C511194,ecallantide,@157021,"Analgesics|Anti-Inflammatory Agents, Non-Steroidal"
+ECHOTHIOPHATE IODIDE,name,D004456,Echothiophate Iodide,D02.705.400.625.240|D02.705.539.345.240|D02.886.300.692.240,Cholinesterase Inhibitors|Miotics|Parasympathomimetics
+ECONAZOLE NITRATE,name,D004464,Econazole,D03.383.129.308.250,Antifungal Agents|14-alpha Demethylase Inhibitors
+ECULIZUMAB,substance,C481642,eculizumab,@132791,Complement Inactivating Agents
+ECULIZUMAB-AAGH,not found,,,,
+ECULIZUMAB-AEEB,not found,,,,
+EDOXABAN TOSYLATE,substance,C552171,edoxaban,@193394,Factor Xa Inhibitors
+EFAVIRENZ,not found,,,,
+EFGARTIGIMOD ALFA,substance,C000718373,efgartigimod alfa,@316439,
+EFGARTIGIMOD ALFA AND HYALURONIDASE-QVFC,not found,,,,
+EFINACONAZOLE,substance,C431707,efinaconazole,@114287,Antifungal Agents
+EFLAPEGRASTIM-XNST,substance,C583329,eflapegrastim,@216309,
+EFLORNITHINE HYDROCHLORIDE,name,D000518,Eflornithine,D12.125.068.665.340|D12.125.095.765.340,Antineoplastic Agents|Trypanocidal Agents|Ornithine Decarboxylase Inhibitors
+ELAFIBRANOR,substance,C585906,elifibranor,@218450,
+ELAGOLIX SODIUM,substance,C539351,elagolix,@182613,
+"ELAGOLIX SODIUM,ESTRADIOL,NORETHINDRONE ACETATE",not found,,,,
+ELBASVIR,not found,,,,
+ELETRIPTAN HYDROBROMIDE,substance,C115647,eletriptan,@96950,Serotonin Receptor Agonists
+"ELEXACAFTOR, IVACAFTOR, TEZACAFTOR",substance,C000706587,"elexacaftor, ivacaftor, tezacaftor drug combination",@313695,
+ELIGLUSTAT TARTRATE,substance,C522917,eliglustat,@168092,Enzyme Inhibitors
+ELOSULFASE ALFA,substance,C102295,"GALNS protein, human",@85194,
+ELOTUZUMAB,substance,C546027,elotuzumab,@188123,Antineoplastic Agents
+ELRANATAMAB,substance,C000731940,elranatamab,@323934,"Antineoplastic Agents, Immunological"
+ELTROMBOPAG CHOLINE,not found,,,,
+ELTROMBOPAG OLAMINE,not found,,,,
+ELUXADOLINE,substance,C583636,eluxadoline,@216608,Gastrointestinal Agents
+ELVITEGRAVIR,not found,,,,
+EMAPALUMAB-LZSG,substance,C000644327,Emapalumab,@256997,
+EMICIZUMAB,substance,C000608208,emicizumab,@233593,
+EMPAGLIFLOZIN,substance,C570240,empagliflozin,@205998,Sodium-Glucose Transporter 2 Inhibitors
+EMTRICITABINE,name,D000068679,Emtricitabine,D03.383.742.680.245.500.600|D13.570.230.329.525|D13.570.685.245.500.600,Antiviral Agents|Reverse Transcriptase Inhibitors|Anti-HIV Agents
+ENALAPRIL MALEATE,name,D004656,Enalapril,D12.644.456.345.360,Angiotensin-Converting Enzyme Inhibitors|Antihypertensive Agents
+ENASIDENIB MESYLATE,substance base,C000605269,enasidenib,@231538,
+ENCORAFENIB,substance,C000601108,encorafenib,@228826,
+ENFORTUMAB VEDOTIN-EJFV,not found,,,,
+ENFUVIRTIDE,name,D000077560,Enfuvirtide,D12.644.541.250|D12.776.543.512.500.330.500|D12.776.964.350.520.330.500|D12.776.964.775.325.164.200.500|D12.776.964.775.562.500.200.500|D12.776.964.970.880.325.164.200.500|D12.776.964.970.880.910.330.500|D23.050.327.520.330.500,HIV Fusion Inhibitors
+ENOXAPARIN SODIUM,base,D017984,Enoxaparin,D09.698.373.400.300.200,Anticoagulants|Fibrinolytic Agents
+ENTACAPONE,not found,,,,
+ENTECAVIR,not found,,,,
+ENTRECTINIB,substance,C000607349,entrectinib,@232949,Protein Kinase Inhibitors
+ENZALUTAMIDE,not found,,,,
+EPCORITAMAB-BYSP,substance,C000731938,epcoritamab,@323932,"Antineoplastic Agents, Immunological"
+EPHEDRINE SULFATE,name,D004809,Ephedrine,D02.033.100.624.302|D02.033.755.624.302|D02.092.063.624.302|D02.092.471.683.430,Central Nervous System Stimulants|Sympathomimetics|Vasoconstrictor Agents|Adrenergic Agents
+EPINEPHRINE,name,D004837,Epinephrine,D02.033.100.291.310|D02.092.063.291.310|D02.092.211.215.454|D02.092.311.461|D02.455.426.559.389.657.166.175.461,Adrenergic alpha-Agonists|Adrenergic beta-Agonists|Bronchodilator Agents|Mydriatics|Sympathomimetics|Vasoconstrictor Agents
+EPINEPHRINE BITARTRATE,name,D004837,Epinephrine,D02.033.100.291.310|D02.092.063.291.310|D02.092.211.215.454|D02.092.311.461|D02.455.426.559.389.657.166.175.461,Adrenergic alpha-Agonists|Adrenergic beta-Agonists|Bronchodilator Agents|Mydriatics|Sympathomimetics|Vasoconstrictor Agents
+EPINEPHRINE HYDROCHLORIDE,name,D004837,Epinephrine,D02.033.100.291.310|D02.092.063.291.310|D02.092.211.215.454|D02.092.311.461|D02.455.426.559.389.657.166.175.461,Adrenergic alpha-Agonists|Adrenergic beta-Agonists|Bronchodilator Agents|Mydriatics|Sympathomimetics|Vasoconstrictor Agents
+EPIRUBICIN HYDROCHLORIDE,name,D015251,Epirubicin,D02.455.426.559.847.562.050.200.175.200|D04.615.562.050.200.175.200|D09.408.051.059.200.175.200,"Antibiotics, Antineoplastic|Topoisomerase II Inhibitors"
+EPLERENONE,name,D000077545,Eplerenone,D02.540.383|D04.210.500.745.745.329,Mineralocorticoid Receptor Antagonists|Antihypertensive Agents
+EPLONTERSEN SODIUM,substance,C000730926,eplontersen,@323087,
+EPOETIN ALFA,name,D000068817,Epoetin Alfa,D09.400.430.775.150.750|D12.644.276.374.410.240.150.500|D12.776.395.240.150.750|D12.776.467.374.410.240.150.500|D23.529.374.410.240.150.750,Hematinics
+EPOETIN ALFA-EPBX,not found,,,,
+EPOPROSTENOL SODIUM,name,D011464,Epoprostenol,D10.251.355.255.550.550.500|D23.469.050.175.725.550.500,Antihypertensive Agents|Platelet Aggregation Inhibitors
+EPTIFIBATIDE,name,D000077542,Eptifibatide,D12.644.641.366,Platelet Aggregation Inhibitors
+EPTINEZUMAB-JJMR,not found,,,,
+ERAVACYCLINE DIHYDROCHLORIDE,substance,C571179,eravacycline,@206853,
+ERDAFITINIB,substance,C000604580,erdafitinib,@231119,
+ERENUMAB-AOOE,substance,C000605816,erenumab,@231877,Calcitonin Gene-Related Peptide Receptor Antagonists
+ERGOCALCIFEROL,name,D004872,Ergocalciferols,D04.210.500.247.222.474|D04.210.500.247.808.412|D04.210.500.812.768.462|D10.570.938.439,Vitamins|Bone Density Conservation Agents|Calcium-Regulating Hormones and Agents
+ERIBULIN MESYLATE,substance,C490954,eribulin,@139664,
+ERLOTINIB HYDROCHLORIDE,name,D000069347,Erlotinib Hydrochloride,D03.633.100.786.375,Antineoplastic Agents|Tyrosine Kinase Inhibitors
+ERTAPENEM SODIUM,name,D000077727,Ertapenem,D02.065.589.099.124.225|D03.633.100.300.124.225,Anti-Bacterial Agents
+ERTUGLIFLOZIN,substance,C570288,ertugliflozin,@206023,Sodium-Glucose Transporter 2 Inhibitors
+ERYTHROMYCIN,name,D004917,Erythromycin,D02.540.576.500.992,Anti-Bacterial Agents|Gastrointestinal Agents|Protein Synthesis Inhibitors
+ERYTHROMYCIN ETHYLSUCCINATE,name,D015643,Erythromycin Ethylsuccinate,D02.540.576.500.992.260,Anti-Bacterial Agents|Enzyme Inhibitors|Gastrointestinal Agents|Protein Synthesis Inhibitors
+ERYTHROMYCIN LACTOBIONATE,not found,,,,
+ESCITALOPRAM OXALATE,name,D000089983,Escitalopram,D02.092.831.230|D02.626.295|D03.633.100.127.203,Selective Serotonin Reuptake Inhibitors
+ESKETAMINE,substance,C000629870,Esketamine,@246788,Antidepressive Agents
+ESLICARBAZEPINE ACETATE,substance,C416835,eslicarbazepine acetate,@109632,Anticonvulsants|Voltage-Gated Sodium Channel Blockers
+ESMOLOL HYDROCHLORIDE,substance,C036604,esmolol,@27614,Adrenergic beta-1 Receptor Antagonists
+ESOMEPRAZOLE MAGNESIUM,name,D064098,Esomeprazole,D02.886.640.074.500.500|D03.383.725.024.500.500|D03.633.100.103.034.500.500,Anti-Ulcer Agents|Proton Pump Inhibitors
+ESOMEPRAZOLE SODIUM,name,D064098,Esomeprazole,D02.886.640.074.500.500|D03.383.725.024.500.500|D03.633.100.103.034.500.500,Anti-Ulcer Agents|Proton Pump Inhibitors
+ESOMEPRAZOLE STRONTIUM,name,D064098,Esomeprazole,D02.886.640.074.500.500|D03.383.725.024.500.500|D03.633.100.103.034.500.500,Anti-Ulcer Agents|Proton Pump Inhibitors
+ESTETROL,name,D004953,Estetrol,D04.210.500.365.415.331.320|D06.472.334.851.437.750.320,
+ESTRADIOL,name,D004958,Estradiol,D04.210.500.365.415.248|D06.472.334.851.437.500,Estrogens
+ESTRADIOL ACETATE,base,D004958,Estradiol,D04.210.500.365.415.248|D06.472.334.851.437.500,Estrogens
+ESTRADIOL HEMIHYDRATE,name,D004958,Estradiol,D04.210.500.365.415.248|D06.472.334.851.437.500,Estrogens
+ESTRADIOL VALERATE,name,D004958,Estradiol,D04.210.500.365.415.248|D06.472.334.851.437.500,Estrogens
+"ESTROGENS, CONJUGATED",name,D004966,"Estrogens, Conjugated (USP)",D06.472.334.851.437.988,Estrogens
+"ESTROGENS, CONJUGATED SYNTHETIC A",substance,C509653,"estrogens, conjugated synthetic A",@155566,Estrogens
+"ESTROGENS, CONJUGATED SYNTHETIC B",substance,C509657,"estrogens, conjugated synthetic B",@155570,Estrogens
+ESZOPICLONE,name,D000069582,Eszopiclone,D03.383.606.398|D03.383.679.600|D03.383.725.322,Hypnotics and Sedatives
+ETANERCEPT,name,D000068800,Etanercept,D12.644.541.500.697.624|D12.776.124.486.485.538.500.624|D12.776.124.486.485.680.697.624|D12.776.124.790.651.538.500.624|D12.776.124.790.651.680.660.624|D12.776.377.715.548.538.500.624|D12.776.377.715.548.680.660.624|D12.776.543.750.705.852.760.232,"Anti-Inflammatory Agents, Non-Steroidal|Gastrointestinal Agents|Immunosuppressive Agents|Antirheumatic Agents"
+ETANERCEPT-SZZS,name,D000068800,Etanercept,D12.644.541.500.697.624|D12.776.124.486.485.538.500.624|D12.776.124.486.485.680.697.624|D12.776.124.790.651.538.500.624|D12.776.124.790.651.680.660.624|D12.776.377.715.548.538.500.624|D12.776.377.715.548.680.660.624|D12.776.543.750.705.852.760.232,"Anti-Inflammatory Agents, Non-Steroidal|Gastrointestinal Agents|Immunosuppressive Agents|Antirheumatic Agents"
+ETANERCEPT-YKRO,not found,,,,
+ETELCALCETIDE,substance,C583569,etelcalcetide hydrochloride,@216544,
+ETEPLIRSEN,substance,C000611335,eteplirsen,@235633,"Oligonucleotides, Antisense"
+ETHINYL ESTRADIOL,name,D004997,Ethinyl Estradiol,D04.210.500.668.651.568.291|D06.472.334.851.437.968.500,"Contraceptives, Oral, Hormonal|Estrogens"
+ETHIODIZED OIL,name,D004998,Ethiodized Oil,D10.627.700.550.300|D20.215.784.750.550.300,Antineoplastic Agents|Contrast Media
+ETHIONAMIDE,name,D005000,Ethionamide,D03.066.349.220|D03.383.725.394.220,Antitubercular Agents|Fatty Acid Synthesis Inhibitors
+ETHOSUXIMIDE,name,D005013,Ethosuximide,D02.478.770.333|D03.383.773.812.852.333,Anticonvulsants
+ETOMIDATE,name,D005045,Etomidate,D03.383.129.308.265,"Hypnotics and Sedatives|Anesthetics, Intravenous"
+ETONOGESTREL,substance,C044815,etonogestrel,@34911,"Contraceptive Agents, Female|Contraceptive Agents, Hormonal"
+ETOPOSIDE PHOSPHATE,base,D005047,Etoposide,D02.455.426.559.847.638.960.675.250|D04.615.638.960.675.250|D09.408.348.275,"Antineoplastic Agents, Phytogenic|Topoisomerase II Inhibitors"
+ETRASIMOD ARGININE,substance,C000656249,etrasimod,@267166,Immunomodulating Agents
+ETRAVIRINE,substance,C451734,etravirine,@120713,Reverse Transcriptase Inhibitors
+EVEROLIMUS,name,D000068338,Everolimus,D02.540.505.760.500,Immunosuppressive Agents|MTOR Inhibitors
+EVINACUMAB-DGNB,substance,C000621590,evinacumab,@240886,Anticholesteremic Agents
+EVOLOCUMAB,substance,C577155,evolocumab,@211601,Anticholesteremic Agents|PCSK9 Inhibitors
+EXEMESTANE,not found,,,,
+EXENATIDE,name,D000077270,Exenatide,D12.644.187|D20.888.300|D23.946.833.300,Anti-Obesity Agents|Incretins|Glucagon-Like Peptide-1 Receptor Agonists
+EXENATIDE SYNTHETIC,not found,,,,
+EZETIMIBE,name,D000069438,Ezetimibe,D03.383.082.301.550,Anticholesteremic Agents
+EZOGABINE,substance,C101866,ezogabine,@84833,Anticonvulsants|Membrane Transport Modulators
+FAM-TRASTUZUMAB DERUXTECAN-NXKI,not found,,,,
+FAMCICLOVIR,name,D000077595,Famciclovir,D03.633.100.759.138.703,Antiviral Agents|Nucleic Acid Synthesis Inhibitors
+FAMOTIDINE,name,D015738,Famotidine,D02.886.675.215|D03.383.129.708.215,Anti-Ulcer Agents|Histamine H2 Antagonists
+FARICIMAB-SVOA,substance,C000723200,faricimab,@318131,Angiogenesis Inhibitors
+FEBUXOSTAT,name,D000069465,Febuxostat,D02.886.675.274|D03.383.129.708.274,Gout Suppressants
+FEDRATINIB HYDROCHLORIDE,substance,C528327,fedratinib,@173123,
+FENFLURAMINE HYDROCHLORIDE,name,D005277,Fenfluramine,D02.092.471.683.467,Selective Serotonin Reuptake Inhibitors|Serotonin Agents
+FENOFIBRATE,name,D011345,Fenofibrate,D02.241.081.114.968.500.625|D02.355.726.305.625|D02.455.426.559.389.134.750|D02.455.426.559.389.657.654.305.625|D02.522.223.750,Hypolipidemic Agents
+FENOFIBRIC ACID,not found,,,,
+FENOLDOPAM MESYLATE,name,D018818,Fenoldopam,D03.633.100.079.300,Antihypertensive Agents|Vasodilator Agents|Dopamine Agonists
+FENOPROFEN CALCIUM,name,D005279,Fenoprofen,D02.241.223.701.350,"Anti-Inflammatory Agents, Non-Steroidal|Cyclooxygenase Inhibitors"
+FENTANYL,name,D005283,Fentanyl,D03.383.621.265,"Analgesics, Opioid|Adjuvants, Anesthesia|Narcotics|Anesthetics, Intravenous"
+FENTANYL CITRATE,name,D005283,Fentanyl,D03.383.621.265,"Analgesics, Opioid|Adjuvants, Anesthesia|Narcotics|Anesthetics, Intravenous"
+FENTANYL HYDROCHLORIDE,base,D005283,Fentanyl,D03.383.621.265,"Analgesics, Opioid|Adjuvants, Anesthesia|Narcotics|Anesthetics, Intravenous"
+FERRIC CARBOXYMALTOSE,substance,C522335,ferric carboxymaltose,@167529,
+FERRIC CITRATE,not found,,,,
+FERRIC DERISOMALTOSE,substance,C000718030,ferric derisomaltose,@316314,
+FERRIC MALTOL,substance,C062088,ferric maltol,@50257,Hematinics
+FERRIC PYROPHOSPHATE CITRATE,not found,,,,
+FERROUS FUMARATE,not found,,,,
+FERUMOXYTOL,name,D052203,Ferrosoferric Oxide,D01.490.100.375|D01.490.200.350|D01.578.285,Hematinics|Parenteral Nutrition Solutions
+FESOTERODINE FUMARATE,substance,C526675,fesoterodine,@171594,Muscarinic Antagonists|Urological Agents
+FEXINIDAZOLE,substance,C038307,fexinidazole,@29146,Trypanocidal Agents
+FEXOFENADINE HYDROCHLORIDE,substance,C093230,fexofenadine,@77169,"Anti-Allergic Agents|Histamine H1 Antagonists, Non-Sedating"
+FEZOLINETANT,substance,C000608808,fezolinetant,@234008,
+FIDAXOMICIN,name,D000077732,Fidaxomicin,D02.540.505.225|D02.540.576.500.994|D04.345.674.500.500,Anti-Bacterial Agents
+FILGRASTIM,name,D000069585,Filgrastim,D09.400.430.775.200.500|D12.644.276.374.410.240.350.500|D12.776.395.240.200.500|D12.776.467.374.410.240.350.500|D23.529.374.410.240.350.500,Hematologic Agents
+FILGRASTIM-AAFI,not found,,,,
+FILGRASTIM-AYOW,not found,,,,
+FILGRASTIM-SNDZ,name,D000069585,Filgrastim,D09.400.430.775.200.500|D12.644.276.374.410.240.350.500|D12.776.395.240.200.500|D12.776.467.374.410.240.350.500|D23.529.374.410.240.350.500,Hematologic Agents
+FINAFLOXACIN,substance,C560572,finafloxacin,@199345,"Anti-Infective Agents, Urinary|Anti-Bacterial Agents|Topoisomerase II Inhibitors"
+FINASTERIDE,name,D018120,Finasteride,D04.210.500.054.079.500|D04.210.500.925.100.250,5-alpha Reductase Inhibitors|Urological Agents
+FINERENONE,substance,C576501,finerenone,@210992,
+FINGOLIMOD,name,D000068876,Fingolimod Hydrochloride,D02.033.100.700.350|D02.033.455.706.431|D02.092.063.700.350,Immunosuppressive Agents|Sphingosine 1 Phosphate Receptor Modulators
+FINGOLIMOD LAURYL SULFATE,not found,,,,
+FISH OIL TRIGLYCERIDES,substance,C568345,fish oil triglycerides,@204508,
+FLIBANSERIN,substance,C098107,flibanserin,@81529,
+FLORBETABEN F-18,not found,,,,
+FLORBETAPIR F-18,substance,C545186,florbetapir,@187412,
+FLORTAUCIPIR F-18,substance,C000591008,"7-(6-fluoropyridin-3-yl)-5H-pyrido(4,3-b)indole",@222238,Contrast Media
+FLUCICLOVINE F-18,substance,C117460,fluciclovine F-18,@98542,
+FLUCONAZOLE,name,D015725,Fluconazole,D03.383.129.799.450,Antifungal Agents|14-alpha Demethylase Inhibitors|Cytochrome P-450 CYP2C9 Inhibitors|Cytochrome P-450 CYP2C19 Inhibitors
+FLUCYTOSINE,name,D005437,Flucytosine,D03.383.742.698.421.431,Antifungal Agents|Antimetabolites
+FLUDARABINE PHOSPHATE,not found,,,,
+FLUDEOXYGLUCOSE F-18,name,D019788,Fluorodeoxyglucose F18,D09.254.229.500,Radiopharmaceuticals
+FLUNISOLIDE,substance,C007734,flunisolide,@4540,Anti-Inflammatory Agents|Anti-Asthmatic Agents
+FLUOCINOLONE ACETONIDE,name,D005446,Fluocinolone Acetonide,D04.210.500.745.432.370|D04.210.500.908.394,Anti-Inflammatory Agents|Glucocorticoids
+FLUORESCEIN SODIUM,name,D019793,Fluorescein,D02.455.426.779.347.390|D03.633.300.953.275.390|D04.711.347.390,Contrast Media|Fluorescent Dyes
+FLUOROESTRADIOL F-18,not found,,,,
+FLUOROMETHOLONE ACETATE,base,D005469,Fluorometholone,D04.210.500.745.432.719.349|D04.210.500.908.431,Anti-Inflammatory Agents|Glucocorticoids|Anti-Allergic Agents
+FLUOROURACIL,name,D005472,Fluorouracil,D03.383.742.698.875.404,"Antimetabolites|Antimetabolites, Antineoplastic|Immunosuppressive Agents"
+FLUOXETINE HYDROCHLORIDE,name,D005473,Fluoxetine,D02.092.831.280,"Selective Serotonin Reuptake Inhibitors|Antidepressive Agents, Second-Generation|Cytochrome P-450 CYP2D6 Inhibitors"
+FLURBIPROFEN,name,D005480,Flurbiprofen,D02.241.081.751.161|D02.455.426.559.389.185.350,"Analgesics|Anti-Inflammatory Agents, Non-Steroidal|Cyclooxygenase Inhibitors"
+FLUTEMETAMOL F-18,substance,C581552,flutemetamol,@214780,Contrast Media|Radiopharmaceuticals
+FLUTICASONE FUROATE,base,D000068298,Fluticasone,D04.210.500.054.079.129.114,Anti-Inflammatory Agents|Bronchodilator Agents|Dermatologic Agents|Anti-Allergic Agents
+FLUTICASONE PROPIONATE,name,D000068298,Fluticasone,D04.210.500.054.079.129.114,Anti-Inflammatory Agents|Bronchodilator Agents|Dermatologic Agents|Anti-Allergic Agents
+FLUVASTATIN SODIUM,name,D000077340,Fluvastatin,D03.633.100.473.305|D10.251.450.300,
+FLUVOXAMINE MALEATE,name,D016666,Fluvoxamine,D02.092.570.665.250,"Anti-Anxiety Agents|Selective Serotonin Reuptake Inhibitors|Antidepressive Agents, Second-Generation|Cytochrome P-450 CYP1A2 Inhibitors|Cytochrome P-450 CYP2C19 Inhibitors"
+FOLIC ACID,name,D005492,Folic Acid,D03.633.100.733.631.400,Hematinics|Vitamin B Complex
+FOLLITROPIN ALFA/BETA,not found,,,,
+FOMEPIZOLE,name,D000077604,Fomepizole,D03.383.129.539.344,Antidotes|Enzyme Inhibitors
+FONDAPARINUX SODIUM,name,D000077425,Fondaparinux,D09.698.629.429,Factor Xa Inhibitors
+FORMOTEROL FUMARATE,name,D000068759,Formoterol Fumarate,D02.033.100.291.425|D02.092.063.291.425,Bronchodilator Agents|Adrenergic beta-2 Receptor Agonists
+FORMOTEROL FUMARATE DIHYDRATE,base,D000068759,Formoterol Fumarate,D02.033.100.291.425|D02.092.063.291.425,Bronchodilator Agents|Adrenergic beta-2 Receptor Agonists
+FOSAMPRENAVIR CALCIUM,substance,C426859,fosamprenavir,@112856,HIV Protease Inhibitors|Anti-HIV Agents
+FOSAPREPITANT DIMEGLUMINE,substance,C579707,fosaprepitant,@213727,Antiemetics|Neurokinin-1 Receptor Antagonists
+FOSCARBIDOPA,not found,,,,
+FOSCARNET SODIUM,name,D017245,Foscarnet,D02.241.081.018.677.250|D02.705.429.875.500,Antiviral Agents|Reverse Transcriptase Inhibitors
+FOSDENOPTERIN HYDROBROMIDE,substance,C549445,fosdenopterin,@191040,
+FOSLEVODOPA,not found,,,,
+FOSNETUPITANT CHLORIDE HYDROCHLORIDE,substance base,C000595957,"netupitant, palosentron drug combination",@225636,
+FOSPHENYTOIN SODIUM,substance,C043114,fosphenytoin,@33538,Anticonvulsants|Sodium Channel Blockers
+FOSTEMSAVIR TROMETHAMINE,substance base,C576364,fostemsavir,@210865,Anti-HIV Agents|HIV Fusion Inhibitors
+FREMANEZUMAB-VFRM,substance,C000605816,erenumab,@231877,Calcitonin Gene-Related Peptide Receptor Antagonists
+FROVATRIPTAN SUCCINATE,substance,C108128,frovatriptan,@90318,Serotonin Receptor Agonists
+FRUQUINTINIB,substance,C000591844,HMPL-013,@222822,Antineoplastic Agents|Tyrosine Kinase Inhibitors
+FULVESTRANT,name,D000077267,Fulvestrant,D04.210.500.365.415.248.660|D06.472.334.851.437.500.500,"Antineoplastic Agents, Hormonal|Estrogen Receptor Antagonists"
+FUROSEMIDE,name,D005665,Furosemide,D02.065.884.725.300|D02.092.146.807.300|D02.886.590.700.725.300,Diuretics|Sodium Potassium Chloride Symporter Inhibitors
+FUTIBATINIB,substance,C000713257,futibatinib,@315432,Antineoplastic Agents
+GABAPENTIN,name,D000077206,Gabapentin,D02.092.521|D02.241.081.114.500.350.300|D02.241.223.268.469|D02.455.426.392.368.367.218.500|D12.125.190.350.225,Analgesics|Anticonvulsants|Anti-Anxiety Agents|Excitatory Amino Acid Antagonists|Antimanic Agents
+GABAPENTIN ENACARBIL,substance,C493250,1-(((alpha-isobutanoyloxyethoxy)carbonyl)aminomethyl)-1-cyclohexaneacetic acid,@141644,
+GADOBENATE DIMEGLUMINE,substance,C064572,gadobenic acid,@52444,Contrast Media
+GADOBUTROL,substance,C090600,gadobutrol,@74826,Contrast Media
+GADODIAMIDE,substance,C064925,gadodiamide,@52761,Contrast Media
+GADOPENTETATE DIMEGLUMINE,name,D019786,Gadolinium DTPA,D02.092.782.590.401|D02.241.081.018.639.400|D02.257.141,Contrast Media
+GADOPICLENOL,substance,C000656634,gadopiclenol,@267348,
+GADOTERATE MEGLUMINE,substance,C072417,gadoterate meglumine,@59234,Contrast Media
+GADOTERIDOL,substance,C062402,gadoteridol,@50531,Contrast Media
+GADOVERSETAMIDE,substance,C112666,gadoversetamide,@94281,Contrast Media
+GADOXETATE DISODIUM,substance,C073590,gadolinium ethoxybenzyl DTPA,@60233,Contrast Media
+GALANTAMINE HYDROBROMIDE,base,D005702,Galantamine,D03.132.052.500|D03.633.100.079.525,Cholinesterase Inhibitors|Parasympathomimetics|Nootropic Agents
+GALCANEZUMAB-GNLM,substance,C000605816,erenumab,@231877,Calcitonin Gene-Related Peptide Receptor Antagonists
+GALLIUM DOTATATE GA-68,not found,,,,
+GALLIUM DOTATOC GA-68,not found,,,,
+GALLIUM GA-68 DOTATOC,substance,C513399,gallium Ga 68 dotatate,@159110,
+GALLIUM GA-68 GOZETOTIDE,substance,C000718244,gallium 68 PSMA-11,@316410,Radiopharmaceuticals
+GALSULFASE,substance,C508864,galsulfase,@154842,
+GANAXOLONE,substance,C105051,ganaxolone,@87643,GABA Modulators|Neurosteroids
+GANCICLOVIR,name,D015774,Ganciclovir,D03.633.100.759.758.399.454.250.300,Antiviral Agents
+GANCICLOVIR SODIUM,name,D015774,Ganciclovir,D03.633.100.759.758.399.454.250.300,Antiviral Agents
+GANIRELIX ACETATE,substance,C061018,ganirelix,@49308,Hormone Antagonists
+GATIFLOXACIN,name,D000077734,Gatifloxacin,D03.633.100.810.835.830.250.316,Anti-Bacterial Agents|Ophthalmic Solutions|Topoisomerase II Inhibitors
+GEFITINIB,name,D000077156,Gefitinib,D03.633.100.786.469,Antineoplastic Agents|Tyrosine Kinase Inhibitors
+GEMCITABINE HYDROCHLORIDE,name,D000093542,Gemcitabine,D03.258|D03.383.742.680.245.500.775,"Antimetabolites, Antineoplastic"
+GEMFIBROZIL,name,D015248,Gemfibrozil,D02.241.081.114.968.500.750|D02.241.081.944.509.350|D02.355.726.305.750|D02.455.426.559.389.657.654.305.750|D10.251.400.895.593.350,Hypolipidemic Agents|Cytochrome P-450 CYP2C8 Inhibitors
+GEMIFLOXACIN MESYLATE,name,D000077735,Gemifloxacin,D03.633.100.612.250|D03.633.100.810.835.830.250.322,Anti-Bacterial Agents|Topoisomerase II Inhibitors
+GEMTUZUMAB OZOGAMICIN,name,D000079982,Gemtuzumab,D09.408.051.247.500|D12.776.124.486.485.114.224.060.790|D12.776.124.790.651.114.224.060.790|D12.776.377.715.548.114.224.200.790,"Immunotoxins|Antineoplastic Agents, Immunological"
+GENTAMICIN SULFATE,name,D005839,Gentamicins,D09.408.051.374,Anti-Bacterial Agents|Protein Synthesis Inhibitors
+GEPOTIDACIN MESYLATE,substance,C000612856,gepotidacin,@236399,Topoisomerase Inhibitors
+GILTERITINIB FUMARATE,substance base,C000609080,gilteritinib,@234184,Tyrosine Kinase Inhibitors
+GIVOSIRAN SODIUM,substance base,C000630124,givosiran,@246925,
+GLASDEGIB MALEATE,substance base,C000592580,glasdegib,@223333,
+GLATIRAMER ACETATE,name,D000068717,Glatiramer Acetate,D12.644.219,"Adjuvants, Immunologic|Immunosuppressive Agents|Antirheumatic Agents"
+GLECAPREVIR,not found,,,,
+GLIMEPIRIDE,not found,,,,
+GLIPIZIDE,name,D005913,Glipizide,D02.886.590.795.500,Hypoglycemic Agents
+GLOFITAMAB-GXBM,substance,C000720108,glofitamab,@316954,
+GLUCAGON,name,D005934,Glucagon,D06.472.699.587.730.500|D12.644.548.586.730.500,Gastrointestinal Agents|Hormones
+GLUCAGON HYDROCHLORIDE,base,D005934,Glucagon,D06.472.699.587.730.500|D12.644.548.586.730.500,Gastrointestinal Agents|Hormones
+GLUCAGON RECOMBINANT,not found,,,,
+GLUCARPIDASE,substance,C000629556,glucarpidase,@246535,
+GLYBURIDE,name,D005905,Glyburide,D02.065.950.828.575|D02.886.590.795.575,Hypoglycemic Agents
+GLYCEROL PHENYLBUTYRATE,substance,C570223,glycerol phenylbutyrate,@205981,
+GLYCOPYRROLATE,name,D006024,Glycopyrrolate,D02.092.877.425|D02.675.276.425|D03.383.773.342,"Adjuvants, Anesthesia|Muscarinic Antagonists"
+GLYCOPYRRONIUM TOSYLATE,base,D006024,Glycopyrrolate,D02.092.877.425|D02.675.276.425|D03.383.773.342,"Adjuvants, Anesthesia|Muscarinic Antagonists"
+GOLIMUMAB,substance,C529000,golimumab,@173764,Anti-Inflammatory Agents|Immunosuppressive Agents|Tumor Necrosis Factor Inhibitors
+GOLODIRSEN,substance,C000710673,golodirsen,@314826,"Oligonucleotides, Antisense"
+"GONADOTROPIN, CHORIONIC",name,D006063,Chorionic Gonadotropin,D06.472.699.322.326|D06.472.699.649.367|D12.644.548.726.367|D12.776.780.400,Reproductive Control Agents
+GOSERELIN,name,D017273,Goserelin,D06.472.699.327.740.320.340|D12.644.400.400.740.320.340|D12.644.456.460.315|D12.644.548.365.740.320.340|D12.776.631.650.405.740.320.340,"Antineoplastic Agents, Hormonal"
+GOSERELIN ACETATE,name,D017273,Goserelin,D06.472.699.327.740.320.340|D12.644.400.400.740.320.340|D12.644.456.460.315|D12.644.548.365.740.320.340|D12.776.631.650.405.740.320.340,"Antineoplastic Agents, Hormonal"
+GRANISETRON,name,D017829,Granisetron,D02.145.074.444|D03.383.129.539.487.350|D03.605.084.500.444|D03.633.100.449.350,Antiemetics|Serotonin 5-HT3 Receptor Antagonists
+GRAZOPREVIR,not found,,,,
+GUAIFENESIN,name,D006140,Guaifenesin,D02.355.601.536.400|D02.355.726.453.400|D02.455.426.559.389.657.166.453.400|D02.455.426.559.389.657.654.453.400,Expectorants
+GUANFACINE HYDROCHLORIDE,name,D016316,Guanfacine,D02.078.370.465|D02.241.223.601.329,Antihypertensive Agents|Adrenergic alpha-2 Receptor Agonists
+GUSELKUMAB,substance,C000588857,guselkumab,@221083,
+HALOBETASOL PROPIONATE,substance,C064466,halobetasol,@52358,Vasoconstrictor Agents
+HALOPERIDOL DECANOATE,base,D006220,Haloperidol,D02.522.352.506,Antiemetics|Antipsychotic Agents|Dopamine Antagonists|Anti-Dyskinesia Agents
+HALOPERIDOL LACTATE,base,D006220,Haloperidol,D02.522.352.506,Antiemetics|Antipsychotic Agents|Dopamine Antagonists|Anti-Dyskinesia Agents
+HEPARIN SODIUM,name,D006493,Heparin,D09.698.373.400,Anticoagulants|Fibrinolytic Agents
+HEXAMINOLEVULINATE HYDROCHLORIDE,substance,C419924,5-aminolevulinic acid hexyl ester,@110849,
+HISTRELIN ACETATE,substance base,C029256,histrelin,@21145,
+HOMATROPINE METHYLBROMIDE,substance,C056244,homatropine methylbromide,@45138,
+HYALURONIDASE,name,D006821,Hyaluronoglucosaminidase,D08.811.277.450.529|D08.811.520.241.700.675,
+HYALURONIDASE (HUMAN RECOMBINANT),not found,,,,
+HYALURONIDASE RECOMBINANT HUMAN,not found,,,,
+HYALURONIDASE-FIHJ,not found,,,,
+HYALURONIDASE-NVHY,not found,,,,
+HYALURONIDASE-OYSK,not found,,,,
+HYDRALAZINE HYDROCHLORIDE,name,D006830,Hydralazine,D03.383.710.605.500,Antihypertensive Agents|Vasodilator Agents
+HYDROCHLOROTHIAZIDE,name,D006852,Hydrochlorothiazide,D02.886.590.700.135.261.476|D02.886.655.500.261.476|D03.633.100.174.261.476,Antihypertensive Agents|Diuretics|Sodium Chloride Symporter Inhibitors
+HYDROCODONE BITARTRATE,name,D006853,Hydrocodone,D03.132.577.249.562.149.287|D03.605.497.607.204.540|D03.633.400.686.607.204.540|D04.615.723.795.576.149.287,"Analgesics, Opioid|Antitussive Agents|Narcotics"
+HYDROCODONE POLISTIREX,not found,,,,
+HYDROCORTISONE,name,D006854,Hydrocortisone,D04.210.500.745.745.654.600|D06.472.040.585.353.476|D06.472.040.585.478.392,Anti-Inflammatory Agents
+HYDROCORTISONE ACETATE,base,D006854,Hydrocortisone,D04.210.500.745.745.654.600|D06.472.040.585.353.476|D06.472.040.585.478.392,Anti-Inflammatory Agents
+HYDROCORTISONE BUTYRATE,substance,C007975,hydrocortisone-17-butyrate,@4731,Dermatologic Agents
+HYDROCORTISONE PROBUTATE,not found,,,,
+HYDROCORTISONE SODIUM SUCCINATE,base,D006854,Hydrocortisone,D04.210.500.745.745.654.600|D06.472.040.585.353.476|D06.472.040.585.478.392,Anti-Inflammatory Agents
+HYDROGEN PEROXIDE,name,D006861,Hydrogen Peroxide,D01.248.497.158.685.750.424|D01.339.431.374.424|D01.650.550.750.400|D02.389.593.374.424,"Anti-Infective Agents, Local|Oxidants"
+HYDROMORPHONE HYDROCHLORIDE,name,D004091,Hydromorphone,D03.132.577.249.562.450|D03.605.497.607.500|D03.633.400.686.607.500|D04.615.723.795.576.450,"Analgesics, Opioid|Narcotics"
+HYDROXOCOBALAMIN,name,D006879,Hydroxocobalamin,D03.383.129.578.840.437.777.560|D03.633.400.909.437.777.560|D04.345.783.437.777.560,Hematinics|Vitamin B Complex
+HYDROXYCHLOROQUINE SULFATE,name,D006886,Hydroxychloroquine,D03.633.100.810.050.180.350,Antimalarials|Enzyme Inhibitors|Antirheumatic Agents
+HYDROXYUREA,name,D006918,Hydroxyurea,D02.065.950.395,Antineoplastic Agents|Antisickling Agents|Enzyme Inhibitors|Nucleic Acid Synthesis Inhibitors
+HYDROXYZINE PAMOATE,name,D006919,Hydroxyzine,D03.383.606.515,Antipruritics|Histamine H1 Antagonists
+IBALIZUMAB-UIYK,substance,C481504,ibalizumab,@132745,Anti-HIV Agents
+IBANDRONATE SODIUM,name,D000077557,Ibandronic Acid,D02.705.429.500.844,Bone Density Conservation Agents
+IBREXAFUNGERP CITRATE,substance,C569338,ibrexafungerp,@205324,Antifungal Agents
+IBRITUMOMAB TIUXETAN,not found,,,,
+IBRUTINIB,not found,,,,
+IBUPROFEN,name,D007052,Ibuprofen,D02.241.223.701.430,"Anti-Inflammatory Agents, Non-Steroidal|Cyclooxygenase Inhibitors|Analgesics, Non-Narcotic"
+IBUPROFEN LYSINE,not found,,,,
+IBUPROFEN SODIUM,base,D007052,Ibuprofen,D02.241.223.701.430,"Anti-Inflammatory Agents, Non-Steroidal|Cyclooxygenase Inhibitors|Analgesics, Non-Narcotic"
+ICATIBANT ACETATE,substance,C065679,icatibant,@53411,"Anti-Inflammatory Agents, Non-Steroidal|Bradykinin B2 Receptor Antagonists"
+ICODEXTRIN,name,D000077607,Icodextrin,D05.750.078.562.622|D09.698.365.399,Dialysis Solutions
+ICOSAPENT ETHYL,substance,C035276,eicosapentaenoic acid ethyl ester,@26412,Platelet Aggregation Inhibitors|Lipid Regulating Agents
+IDARUBICIN HYDROCHLORIDE,name,D015255,Idarubicin,D02.455.426.559.847.562.050.200.300|D04.615.562.050.200.300|D09.408.051.059.200.300,"Antibiotics, Antineoplastic|Topoisomerase II Inhibitors"
+IDARUCIZUMAB,substance,C000594745,idarucizumab,@224783,
+IDELALISIB,substance,C552946,idelalisib,@193985,Antineoplastic Agents|Enzyme Inhibitors
+IDURSULFASE,not found,,,,
+IFOSFAMIDE,name,D007069,Ifosfamide,D02.455.526.728.650.730.243.250|D02.705.672.500.243.250|D03.383.533.500,"Antineoplastic Agents, Alkylating"
+ILOPERIDONE,substance,C081732,iloperidone,@67179,Antipsychotic Agents
+ILOPROST,name,D016285,Iloprost,D10.251.355.255.550.775.125|D23.469.050.175.725.775.125|D23.469.700.275,Platelet Aggregation Inhibitors|Vasodilator Agents
+IMATINIB MESYLATE,name,D000068877,Imatinib Mesylate,D02.065.277.456|D02.241.223.100.100.435|D02.455.426.559.389.127.085.465|D03.383.606.405|D03.383.742.349,Antineoplastic Agents|Tyrosine Kinase Inhibitors
+IMIGLUCERASE,substance,C090568,imiglucerase,@74800,
+IMIPENEM,name,D015378,Imipenem,D02.065.589.099.124.300.500|D03.633.100.300.124.300.500,Anti-Bacterial Agents
+IMIQUIMOD,name,D000077271,Imiquimod,D03.633.100.810.050.545,"Adjuvants, Immunologic|Antineoplastic Agents|Interferon Inducers|Toll-Like Receptor Agonists"
+IMLUNESTRANT TOSYLATE,substance,C000719756,Imlunestrant,@316863,"Antineoplastic Agents, Hormonal|Estrogen Receptor Antagonists"
+INAVOLISIB,substance,C000723546,inavolisib,@318329,Antineoplastic Agents|Phosphoinositide-3 Kinase Inhibitors
+INCLISIRAN SODIUM,substance base,C585830,ALN-PCS,@218383,
+INCOBOTULINUMTOXINA,substance,C545476,incobotulinumtoxinA,@187664,Neuromuscular Agents|Neurotoxins|Acetylcholine Release Inhibitors
+INDACATEROL MALEATE,substance,C000600413,QMF149,@228420,
+INDAPAMIDE,name,D007190,Indapamide,D02.065.884.540|D02.886.590.700.540|D03.633.100.473.391,Antihypertensive Agents|Diuretics|Sodium Chloride Symporter Inhibitors
+INDINAVIR SULFATE,name,D019469,Indinavir,D03.383.725.385,HIV Protease Inhibitors
+INDIUM IN-111 PENTETREOTIDE KIT,not found,,,,
+INDOCYANINE GREEN,name,D007208,Indocyanine Green,D03.633.100.473.400,Coloring Agents
+INDOMETHACIN,name,D007213,Indomethacin,D03.633.100.473.420,"Anti-Inflammatory Agents, Non-Steroidal|Cardiovascular Agents|Gout Suppressants|Tocolytic Agents|Cyclooxygenase Inhibitors"
+INDOMETHACIN SODIUM,base,D007213,Indomethacin,D03.633.100.473.420,"Anti-Inflammatory Agents, Non-Steroidal|Cardiovascular Agents|Gout Suppressants|Tocolytic Agents|Cyclooxygenase Inhibitors"
+INEBILIZUMAB-CDON,substance,C000609745,inebilizumab,@234692,
+INFLIXIMAB,name,D000069285,Infliximab,D12.776.124.486.485.114.224.608|D12.776.124.790.651.114.224.537|D12.776.377.715.548.114.224.642,Dermatologic Agents|Gastrointestinal Agents|Antirheumatic Agents|Tumor Necrosis Factor Inhibitors
+INFLIXIMAB-ABDA,name,D000069285,Infliximab,D12.776.124.486.485.114.224.608|D12.776.124.790.651.114.224.537|D12.776.377.715.548.114.224.642,Dermatologic Agents|Gastrointestinal Agents|Antirheumatic Agents|Tumor Necrosis Factor Inhibitors
+INFLIXIMAB-AXXQ,not found,,,,
+INFLIXIMAB-DYYB,name,D000069285,Infliximab,D12.776.124.486.485.114.224.608|D12.776.124.790.651.114.224.537|D12.776.377.715.548.114.224.642,Dermatologic Agents|Gastrointestinal Agents|Antirheumatic Agents|Tumor Necrosis Factor Inhibitors
+INFLIXIMAB-QBTX,not found,,,,
+INGENOL MEBUTATE,substance,C486592,3-ingenyl angelate,@136201,
+INOTERSEN SODIUM,substance base,C000629536,Inotersen,@246522,"Oligodeoxyribonucleotides, Antisense"
+INOTUZUMAB OZOGAMICIN,name,D000080045,Inotuzumab Ozogamicin,D09.408.051.247.750|D12.776.124.486.485.114.224.060.794|D12.776.124.790.651.114.224.060.794|D12.776.377.715.548.114.224.200.794,"Antibiotics, Antineoplastic|Immunotoxins|Antineoplastic Agents, Immunological"
+INSULIN ASPART,name,D061267,Insulin Aspart,D06.472.699.587.200.400.100|D12.644.548.586.200.400.100,Hypoglycemic Agents
+INSULIN ASPART PROTAMINE RECOMBINANT,not found,,,,
+INSULIN ASPART RECOMBINANT,not found,,,,
+INSULIN DEGLUDEC,not found,,,,
+INSULIN DETEMIR RECOMBINANT,not found,,,,
+INSULIN GLARGINE,name,D000069036,Insulin Glargine,D06.472.699.587.200.300.100|D12.644.548.586.200.300.100,Hypoglycemic Agents
+INSULIN GLARGINE RECOMBINANT,not found,,,,
+INSULIN GLARGINE-AGLR,name,D000069036,Insulin Glargine,D06.472.699.587.200.300.100|D12.644.548.586.200.300.100,Hypoglycemic Agents
+INSULIN GLARGINE-YFGN,name,D000069036,Insulin Glargine,D06.472.699.587.200.300.100|D12.644.548.586.200.300.100,Hypoglycemic Agents
+INSULIN GLULISINE RECOMBINANT,not found,,,,
+INSULIN HUMAN,not found,,,,
+INSULIN ICODEC,substance,C000712207,insulin icodec,@315208,Hypoglycemic Agents
+INSULIN LISPRO,name,D061268,Insulin Lispro,D06.472.699.587.200.400.500|D12.644.548.586.200.400.500,Hypoglycemic Agents
+INSULIN LISPRO PROTAMINE RECOMBINANT,not found,,,,
+INSULIN LISPRO RECOMBINANT,not found,,,,
+INSULIN LISPRO-AABC,not found,,,,
+INSULIN RECOMBINANT HUMAN,not found,,,,
+INSULIN SUSP ISOPHANE RECOMBINANT HUMAN,not found,,,,
+INTERFERON ALFA-2B,name,D000077190,Interferon alpha-2,D12.644.276.374.440.890.250.500|D12.776.467.374.440.890.250.500|D23.529.374.440.890.250.500,Antineoplastic Agents|Antiviral Agents
+INTERFERON BETA-1A,name,D000068556,Interferon beta-1a,D12.644.276.374.440.890.275.500|D12.776.467.374.440.890.275.500|D23.529.374.440.890.275.500,"Adjuvants, Immunologic|Antineoplastic Agents|Antiviral Agents"
+INTERFERON BETA-1B,name,D000068576,Interferon beta-1b,D12.644.276.374.440.890.275.750|D12.776.467.374.440.890.275.750|D23.529.374.440.890.275.750,"Adjuvants, Immunologic"
+IOBENGUANE SULFATE I-123,not found,,,,
+IODIPAMIDE MEGLUMINE,base,D007458,Iodipamide,D02.241.223.100.400.880.380|D02.455.426.559.389.127.375.880.380,Contrast Media
+IODIPAMIDE SODIUM,base,D007458,Iodipamide,D02.241.223.100.400.880.380|D02.455.426.559.389.127.375.880.380,Contrast Media
+IODIXANOL,not found,,,,
+IOFLUPANE I-123,not found,,,,
+IOHEXOL,name,D007472,Iohexol,D02.241.223.100.400.880.400|D02.455.426.559.389.127.375.880.400,Contrast Media
+IOPAMIDOL,name,D007479,Iopamidol,D02.241.223.100.400.880.410|D02.455.426.559.389.127.375.880.410,Contrast Media
+IOPROMIDE,substance,C038192,iopromide,@29043,Contrast Media
+IOTHALAMATE MEGLUMINE,name,D007482,Iothalamate Meglumine,D02.033.800.813.550.600|D02.241.223.100.400.880.430.500|D02.455.426.559.389.127.375.880.420|D09.067.342.600.600|D09.853.813.550.600,Contrast Media
+IOVERSOL,substance,C054871,ioversol,@43992,Contrast Media
+IOXAGLATE MEGLUMINE,name,D007485,Ioxaglic Acid,D02.241.223.100.400.880.450|D02.455.426.559.389.127.375.880.450,Contrast Media
+IOXAGLATE SODIUM,name,D007485,Ioxaglic Acid,D02.241.223.100.400.880.450|D02.455.426.559.389.127.375.880.450,Contrast Media
+IOXILAN,substance,C055357,ioxilan,@44394,Contrast Media
+IPILIMUMAB,name,D000074324,Ipilimumab,D12.776.124.486.485.114.224.060.798|D12.776.124.790.651.114.224.060.798|D12.776.377.715.548.114.224.200.798,"Antineoplastic Agents, Immunological|Immune Checkpoint Inhibitors"
+IPRATROPIUM BROMIDE,name,D009241,Ipratropium,D02.145.074.722.229.400|D03.132.760.180.572.400|D03.132.889.180.648.400|D03.605.084.500.722.229.400|D03.605.869.229.400,Bronchodilator Agents|Cholinergic Antagonists
+IPTACOPAN HYDROCHLORIDE,substance,C000730766,iptacopan,@322934,
+IRBESARTAN,name,D000077405,Irbesartan,D02.455.426.559.389.185.413|D02.455.426.779.431|D03.383.129.617.351|D04.711.431,Antihypertensive Agents|Angiotensin II Type 1 Receptor Blockers
+IRINOTECAN HYDROCHLORIDE,name,D000077146,Irinotecan,D03.132.151.425,Topoisomerase I Inhibitors
+IRON DEXTRAN,substance,D007505,Iron-Dextran Complex,D02.257.157|D09.698.365.272.400,Hematinics
+IRON SUCROSE,name,D000077605,"Ferric Oxide, Saccharated",D01.490.100.150|D02.241.081.844.300.500|D02.241.511.902.300.500|D09.811.295.500,Hematinics
+ISATUXIMAB-IRFC,substance,C000599209,isatuximab,@227616,
+ISAVUCONAZONIUM SULFATE,substance,C508735,isavuconazole,@154715,Antifungal Agents
+ISOCARBOXAZID,name,D007520,Isocarboxazid,D03.383.129.385.300,Antidepressive Agents|Monoamine Oxidase Inhibitors
+ISOFLURANE,name,D007530,Isoflurane,D02.355.601.570,"Anesthetics, Inhalation"
+ISONIAZID,name,D007538,Isoniazid,D02.442.436|D03.066.349.410|D03.383.725.394.582,Antitubercular Agents|Fatty Acid Synthesis Inhibitors
+ISOPROPYL ALCOHOL,name,D019840,2-Propanol,D02.033.755.615,Solvents
+ISOPROTERENOL HYDROCHLORIDE,name,D007545,Isoproterenol,D02.033.100.291.439|D02.092.063.291.439|D02.092.311.649|D02.455.426.559.389.657.166.175.649,Adrenergic beta-Agonists|Bronchodilator Agents|Cardiotonic Agents|Sympathomimetics
+ISOSORBIDE DINITRATE,name,D007548,Isosorbide Dinitrate,D02.033.800.813.480.500|D09.853.813.480.500,Vasodilator Agents|Nitric Oxide Donors
+ISOTRETINOIN,name,D015474,Isotretinoin,D02.455.326.271.665.202.495.325|D02.455.426.392.368.367.379.249.700.325|D02.455.849.131.495.325|D23.767.261.700.325,Dermatologic Agents|Teratogens
+ITRACONAZOLE,name,D017964,Itraconazole,D03.383.129.799.550|D03.383.606.530,Antifungal Agents|14-alpha Demethylase Inhibitors|Cytochrome P-450 CYP3A Inhibitors
+IVABRADINE,name,D000077550,Ivabradine,D03.633.100.079.801,Cardiovascular Agents
+IVABRADINE HYDROCHLORIDE,base,D000077550,Ivabradine,D03.633.100.079.801,Cardiovascular Agents
+IVACAFTOR,not found,,,,
+IVERMECTIN,name,D007559,Ivermectin,D02.540.576.500.997,Antiparasitic Agents|Insecticides
+IVOSIDENIB,substance,C000627630,ivosidenib,@245234,Antineoplastic Agents|Enzyme Inhibitors
+IXABEPILONE,substance,C430592,ixabepilone,@113863,
+IXAZOMIB CITRATE,substance base,C548400,ixazomib,@190124,Antineoplastic Agents|Protease Inhibitors
+IXEKIZUMAB,substance,C549079,ixekizumab,@190705,Dermatologic Agents
+KETAMINE HYDROCHLORIDE,name,D007649,Ketamine,D02.455.426.392.368.367.652,"Analgesics|Anesthetics, Dissociative|Excitatory Amino Acid Antagonists"
+KETOCONAZOLE,name,D007654,Ketoconazole,D03.383.606.560,Antifungal Agents|14-alpha Demethylase Inhibitors|Cytochrome P-450 CYP3A Inhibitors
+KETOROLAC TROMETHAMINE,name,D020911,Ketorolac Tromethamine,D03.633.100.473.420.742,"Anti-Inflammatory Agents, Non-Steroidal|Cyclooxygenase Inhibitors"
+L-GLUTAMINE,name,D005973,Glutamine,D12.125.068.330|D12.125.095.461|D12.125.154.424,
+LABETALOL HYDROCHLORIDE,name,D007741,Labetalol,D02.033.100.291.460|D02.065.793.324|D02.092.063.291.460,Adrenergic beta-Antagonists|Antihypertensive Agents|Sympathomimetics|Adrenergic alpha-1 Receptor Antagonists
+LACOSAMIDE,name,D000078334,Lacosamide,D02.065.064.416|D02.241.081.018.110.432,Anticonvulsants|Voltage-Gated Sodium Channel Blockers
+LACTIC ACID,name,D019344,Lactic Acid,D02.241.511.459.450,
+LAMIVUDINE,name,D019259,Lamivudine,D03.383.742.680.245.500.950.500|D13.570.230.329.950.500|D13.570.230.500.925.500|D13.570.685.245.500.950.500,Reverse Transcriptase Inhibitors|Anti-HIV Agents
+LAMOTRIGINE,name,D000077213,Lamotrigine,D03.383.931.480,Anticonvulsants|Calcium Channel Blockers|Antipsychotic Agents|Sodium Channel Blockers
+LANDELUMAB-FLYO,not found,,,,
+LANDIOLOL HYDROCHLORIDE,substance,C077049,landiolol,@63183,Adrenergic beta-Antagonists|Anti-Arrhythmia Agents
+LANREOTIDE ACETATE,substance,C060347,lanreotide,@48701,Antineoplastic Agents
+LANSOPRAZOLE,name,D064747,Lansoprazole,D02.886.640.074.249|D03.383.725.024.249|D03.633.100.103.034.249,Anti-Ulcer Agents|Proton Pump Inhibitors
+LANTHANUM CARBONATE,substance,C119467,lanthanum carbonate,@100290,
+LAPATINIB DITOSYLATE,name,D000077341,Lapatinib,D03.633.100.786.516,Antineoplastic Agents|Tyrosine Kinase Inhibitors
+LARONIDASE,substance,C000732080,laronidase,@324031,
+LAROTRECTINIB SULFATE,substance base,C000609083,larotrectinib,@234186,
+LASMIDITAN SUCCINATE,substance base,C554777,lasmiditan,@195317,Serotonin Receptor Agonists
+LATANOPROST,name,D000077338,Latanoprost,D10.251.355.255.550.775.500.587|D23.469.050.175.725.775.500.587|D23.469.700.670.587,Ophthalmic Solutions
+LAZERTINIB MESYLATE,substance,C000707992,lazertinib,@314093,Tyrosine Kinase Inhibitors
+LEBRIKIZUMAB-LBKZ,substance,C561806,lebrikizumab,@200320,
+LECANEMAB-IRMB,substance,C000612089,lecanemab,@236142,
+LEDIPASVIR,not found,,,,
+LEFLUNOMIDE,name,D000077339,Leflunomide,D03.383.129.385.475,Enzyme Inhibitors|Immunosuppressive Agents
+LEMBOREXANT,substance,C000634104,lemborexant,@248366,Orexin Receptor Antagonists
+LENACAPAVIR SODIUM,substance,C000730993,lenacapavir,@323147,Anti-HIV Agents
+LENALIDOMIDE,name,D000077269,Lenalidomide,D02.241.223.805.810.400|D03.383.621.808.519|D03.633.100.513.750.563,Immunologic Factors|Angiogenesis Inhibitors
+LENIOLISIB PHOSPHATE,substance,C000625376,leniolisib,@243604,Phosphoinositide-3 Kinase Inhibitors
+LENVATINIB MESYLATE,substance,C531958,lenvatinib,@176398,Antineoplastic Agents|Protein Kinase Inhibitors
+LETERMOVIR,substance,C000588473,letermovir,@220743,Antiviral Agents|Poly(ADP-ribose) Polymerase Inhibitors
+LETROZOLE,name,D000077289,Letrozole,D02.626.300|D03.383.129.799.638,Antineoplastic Agents|Aromatase Inhibitors
+LEUPROLIDE ACETATE,name,D016729,Leuprolide,D06.472.699.327.740.320.400|D12.644.400.400.740.320.400|D12.644.456.460.480|D12.644.548.365.740.320.400|D12.776.631.650.405.740.320.400,"Fertility Agents, Female|Antineoplastic Agents, Hormonal"
+LEUPROLIDE MESYLATE,base,D016729,Leuprolide,D06.472.699.327.740.320.400|D12.644.400.400.740.320.400|D12.644.456.460.480|D12.644.548.365.740.320.400|D12.776.631.650.405.740.320.400,"Fertility Agents, Female|Antineoplastic Agents, Hormonal"
+LEVACETYLLEUCINE,substance,C000731246,levacetylleucine,@323366,
+LEVALBUTEROL HYDROCHLORIDE,name,D064412,Levalbuterol,D02.033.100.291.057.500|D02.092.063.291.057.500|D02.092.471.683.061.500,
+LEVALBUTEROL TARTRATE,base,D064412,Levalbuterol,D02.033.100.291.057.500|D02.092.063.291.057.500|D02.092.471.683.061.500,
+LEVETIRACETAM,name,D000077287,Levetiracetam,D02.065.064.432|D02.241.081.018.110.463|D03.383.773.812.362,Anticonvulsants|Nootropic Agents
+LEVOBUNOLOL HYDROCHLORIDE,name,D002040,Levobunolol,D02.033.100.624.698.115.500|D02.033.755.624.698.115.500|D02.092.063.624.698.115.500|D02.455.426.559.847.638.960.446.500|D04.615.638.960.446.500,Adrenergic beta-Antagonists|Sympatholytics
+LEVOCARNITINE,name,D002331,Carnitine,D02.092.877.883.099,
+LEVOCETIRIZINE DIHYDROCHLORIDE,substance,C472067,levocetirizine,@127041,"Histamine H1 Antagonists, Non-Sedating"
+LEVODOPA,name,D007980,Levodopa,D02.092.311.200.480|D02.455.426.559.389.657.166.175.200.480|D12.125.072.050.685.400.500|D12.125.072.050.875.130.500,Antiparkinson Agents|Dopamine Agents
+LEVOFLOXACIN,name,D064704,Levofloxacin,D03.633.100.810.835.830.250.500.500,"Anti-Infective Agents, Urinary|Anti-Bacterial Agents|Topoisomerase II Inhibitors|Cytochrome P-450 CYP1A2 Inhibitors"
+LEVOKETOCONAZOLE,not found,,,,
+LEVOLEUCOVORIN,name,D058766,Levoleucovorin,D03.633.100.733.631.400.800.350.450.500,Antidotes
+LEVOLEUCOVORIN CALCIUM,base,D058766,Levoleucovorin,D03.633.100.733.631.400.800.350.450.500,Antidotes
+LEVOMEFOLATE CALCIUM,not found,,,,
+LEVOMILNACIPRAN HYDROCHLORIDE,name,D000078862,Levomilnacipran,D02.455.426.392.368.533.725.500,Antidepressive Agents|Serotonin and Noradrenaline Reuptake Inhibitors
+LEVONORGESTREL,name,D016912,Levonorgestrel,D04.210.500.668.651.693.762.450,"Contraceptive Agents, Female|Contraceptives, Oral, Synthetic|Contraceptive Agents, Hormonal"
+LEVOTHYROXINE SODIUM,name,D013974,Thyroxine,D06.472.931.812|D12.125.072.050.767,
+LIDOCAINE,name,D008012,Lidocaine,D02.065.199.092.500|D02.092.146.113.092.500,"Anesthetics, Local|Anti-Arrhythmia Agents|Voltage-Gated Sodium Channel Blockers"
+LIDOCAINE HYDROCHLORIDE,name,D008012,Lidocaine,D02.065.199.092.500|D02.092.146.113.092.500,"Anesthetics, Local|Anti-Arrhythmia Agents|Voltage-Gated Sodium Channel Blockers"
+LIFITEGRAST,substance,C575157,lifitegrast,@209965,Ophthalmic Solutions
+LINACLOTIDE,substance,C523483,linaclotide,@168622,Guanylyl Cyclase C Agonists
+LINAGLIPTIN,name,D000069476,Linagliptin,D03.633.100.759.562|D03.633.100.786.563,Hypoglycemic Agents|Incretins|Dipeptidyl-Peptidase IV Inhibitors
+LINCOMYCIN HYDROCHLORIDE,name,D008034,Lincomycin,D03.383.773.532.500|D09.408.471.500,Anti-Bacterial Agents|Protein Synthesis Inhibitors
+LINEZOLID,name,D000069349,Linezolid,D02.065.064.463|D02.241.081.018.110.525|D03.383.129.462.600.550,Anti-Bacterial Agents|Protein Synthesis Inhibitors
+LIPASE,name,D008049,Lipase,D08.811.277.352.100.400,
+LIRAGLUTIDE,name,D000069450,Liraglutide,D06.472.317.680.500.500.500,Incretins|Glucagon-Like Peptide-1 Receptor Agonists
+LIRAGLUTIDE RECOMBINANT,not found,,,,
+LISDEXAMFETAMINE DIMESYLATE,name,D000069478,Lisdexamfetamine Dimesylate,D02.092.471.683.152.110.200.500,Central Nervous System Stimulants|Dopamine Uptake Inhibitors
+LISINOPRIL,name,D017706,Lisinopril,D12.644.456.345.600,Angiotensin-Converting Enzyme Inhibitors|Antihypertensive Agents|Cardiotonic Agents
+LITHIUM CARBONATE,name,D016651,Lithium Carbonate,D01.045.125.500|D01.200.275.150.550|D01.510.475,Antidepressive Agents|Enzyme Inhibitors|Antimanic Agents
+LITHIUM CITRATE,base,D008094,Lithium,D01.268.549.450|D01.268.557.290|D01.552.528.480|D01.552.547.290,
+LIXISENATIDE,substance,C479460,lixisenatide,@131641,
+LOFEXIDINE HYDROCHLORIDE,substance,C025655,lofexidine,@18295,Antihypertensive Agents|Narcotic Antagonists|Adrenergic alpha-2 Receptor Agonists
+LOMITAPIDE MESYLATE,substance base,C473731,BMS201038,@128118,
+LOMUSTINE,name,D008130,Lomustine,D02.065.950.594.440|D02.654.692.440,"Antineoplastic Agents, Alkylating"
+LONAFARNIB,substance,C115354,lonafarnib,@96686,Enzyme Inhibitors
+LONAPEGSOMATROPIN-TCGD,substance,C000723007,lonapegsomatropin,@317995,
+LONCASTUXIMAB TESIRINE-LPYL,substance,C000710749,loncastuximab tesirine,@314856,"Antineoplastic Agents, Immunological"
+LOPERAMIDE HYDROCHLORIDE,name,D008139,Loperamide,D03.383.621.440,Antidiarrheals
+LOPINAVIR,name,D061466,Lopinavir,D03.383.742.698.553,HIV Protease Inhibitors|Cytochrome P-450 CYP3A Inhibitors
+LORAZEPAM,name,D008140,Lorazepam,D03.633.100.079.080.070.450,Anticonvulsants|Antiemetics|Hypnotics and Sedatives|Anti-Anxiety Agents|GABA Modulators
+LORLATINIB,substance,C000590786,lorlatinib,@222112,
+LOSARTAN POTASSIUM,name,D019808,Losartan,D02.455.426.559.389.185.475|D03.383.129.308.507|D03.383.129.617.467,Anti-Arrhythmia Agents|Antihypertensive Agents|Angiotensin II Type 1 Receptor Blockers
+LOTEPREDNOL ETABONATE,name,D000069559,Loteprednol Etabonate,D04.210.500.054.079.129.284,Anti-Allergic Agents
+LOVASTATIN,name,D008148,Lovastatin,D02.455.426.559.847.638.400|D04.615.638.400,Anticholesteremic Agents|Hydroxymethylglutaryl-CoA Reductase Inhibitors
+LOXAPINE,name,D008152,Loxapine,D03.633.300.347.500,Antipsychotic Agents|Dopamine Antagonists
+LOXAPINE HYDROCHLORIDE,name,D008152,Loxapine,D03.633.300.347.500,Antipsychotic Agents|Dopamine Antagonists
+LOXAPINE SUCCINATE,name,D008152,Loxapine,D03.633.300.347.500,Antipsychotic Agents|Dopamine Antagonists
+LUBIPROSTONE,name,D000068238,Lubiprostone,D10.251.355.325.050.500,Chloride Channel Agonists
+LULICONAZOLE,substance,C112528,luliconazole,@94159,Antifungal Agents
+LUMACAFTOR,not found,,,,
+LUMASIRAN SODIUM,substance base,C000716350,lumasiran,@315849,Renal Agents
+LUMATEPERONE TOSYLATE,substance,C000705749,lumateperone,@313526,
+LUMEFANTRINE,name,D000078102,Lumefantrine,D02.455.426.559.847.389.650|D04.615.389.650,Antimalarials
+LURASIDONE HYDROCHLORIDE,name,D000069056,Lurasidone Hydrochloride,D02.886.675.414|D03.383.129.708.414|D03.633.100.513.437,Antipsychotic Agents|Adrenergic alpha-2 Receptor Antagonists|Serotonin 5-HT2 Receptor Antagonists|Dopamine D2 Receptor Antagonists
+LURBINECTEDIN,substance,C568606,PM 01183,@204717,
+LUSPATERCEPT-AAMT,substance,C000621232,luspatercept,@240563,Hematinics
+LUTETIUM DOTATATE LU-177,not found,,,,
+LUTETIUM LU-177 VIPIVOTIDE TETRAXETAN,not found,,,,
+MACIMORELIN ACETATE,substance,C582727,macimorelin,@215730,
+MACITENTAN,not found,,,,
+MAGNESIUM CHLORIDE,name,D015636,Magnesium Chloride,D01.210.450.150.500|D01.524.475,
+MAGNESIUM HYDROXIDE,name,D008276,Magnesium Hydroxide,D01.045.250.575|D01.248.497.158.459.388|D01.524.485,Antacids
+MAGNESIUM OXIDE,name,D008277,Magnesium Oxide,D01.524.490|D01.650.550.575,Antacids
+MAGNESIUM OXYBATE,not found,,,,
+MAGNESIUM SULFATE,name,D008278,Magnesium Sulfate,D01.524.550|D01.875.800.800.850.500,Analgesics|Anesthetics|Anti-Arrhythmia Agents|Anticonvulsants|Calcium Channel Blockers|Tocolytic Agents
+MANGANESE CHLORIDE,base,D008345,Manganese,D01.268.556.484|D01.268.956.374|D01.552.544.484,Trace Elements
+MANGANESE SULFATE,base,D008345,Manganese,D01.268.556.484|D01.268.956.374|D01.552.544.484,Trace Elements
+MANNITOL,name,D008353,Mannitol,D02.033.800.609|D09.853.609,"Diuretics, Osmotic|Sweetening Agents"
+MARALIXIBAT CHLORIDE,substance,C000722912,maralixibat,@317934,
+MARAVIROC,name,D000077592,Maraviroc,D02.455.426.392.368.367.726|D03.383.129.799.682,HIV Fusion Inhibitors|CCR5 Receptor Antagonists
+MARIBAVIR,substance,C400401,maribavir,@102982,Antiviral Agents
+MARSTACIMAB-HNCQ,substance,C000656192,marstacimab,@267135,
+MAVACAMTEN,substance,C000605992,MYK-461,@232006,
+MEBENDAZOLE,name,D008463,Mebendazole,D02.241.081.251.415|D03.633.100.103.600,Antinematodal Agents|Tubulin Modulators
+MECASERMIN RECOMBINANT,not found,,,,
+MECHLORETHAMINE HYDROCHLORIDE,name,D008466,Mechlorethamine,D02.455.526.728.650.529,"Alkylating Agents|Chemical Warfare Agents|Irritants|Antineoplastic Agents, Alkylating"
+MECLIZINE HYDROCHLORIDE,name,D008468,Meclizine,D02.455.426.559.389.115.475|D03.383.606.650,Antiemetics|Histamine H1 Antagonists|Cholinergic Antagonists|Anti-Allergic Agents
+MEDROXYPROGESTERONE ACETATE,name,D017258,Medroxyprogesterone Acetate,D04.210.500.745.745.654.829.395.700.500,"Contraceptive Agents, Female|Contraceptive Agents, Male|Antineoplastic Agents, Hormonal|Contraceptive Agents, Hormonal"
+MEFENAMIC ACID,name,D008528,Mefenamic Acid,D02.241.223.100.050.400.200.555|D02.455.426.559.389.127.020.906.750.555,"Anti-Inflammatory Agents, Non-Steroidal|Cyclooxygenase Inhibitors"
+MEGESTROL ACETATE,name,D019290,Megestrol Acetate,D04.210.500.745.432.531.500,"Antineoplastic Agents, Hormonal|Appetite Stimulants"
+MELOXICAM,name,D000077239,Meloxicam,D02.886.665.275|D02.886.675.448|D03.383.129.708.448|D03.383.855.275,"Anti-Inflammatory Agents, Non-Steroidal|Cyclooxygenase 2 Inhibitors"
+MELPHALAN HYDROCHLORIDE,base,D008558,Melphalan,D02.455.526.728.650.594|D12.125.072.050.685.500,"Antineoplastic Agents, Alkylating|Myeloablative Agonists"
+MEMANTINE HYDROCHLORIDE,name,D008559,Memantine,D02.455.426.100.050.035.500,Antiparkinson Agents|Dopamine Agents|Excitatory Amino Acid Antagonists
+MENTHOL,name,D008610,Menthol,D02.033.415.510.500.605|D02.455.426.392.368.367.211.750|D02.455.849.575.157.500|D10.289.510.500.605,Antipruritics
+MEPERIDINE HYDROCHLORIDE,name,D008614,Meperidine,D03.066.399.450|D03.383.621.349.450,"Analgesics, Opioid|Adjuvants, Anesthesia|Narcotics"
+MEPIVACAINE HYDROCHLORIDE,name,D008619,Mepivacaine,D03.383.621.450,"Anesthetics, Local"
+MEPOLIZUMAB,substance,C434107,mepolizumab,@115269,
+MEPROBAMATE,name,D008620,Meprobamate,D02.241.081.251.510,"Anticonvulsants|Hypnotics and Sedatives|Muscle Relaxants, Central|Anti-Anxiety Agents"
+MEQUINOL,substance,C009760,mequinol,@6138,Antineoplastic Agents|Antioxidants
+MERCAPTOPURINE,name,D015122,Mercaptopurine,D02.886.489.534|D03.633.100.759.570,"Antimetabolites|Antimetabolites, Antineoplastic|Immunosuppressive Agents|Nucleic Acid Synthesis Inhibitors"
+MEROPENEM,name,D000077731,Meropenem,D02.065.589.099.124.300.750|D03.633.100.300.124.300.750,Anti-Bacterial Agents
+MESALAMINE,name,D019804,Mesalamine,D02.241.223.100.050.300.500|D02.241.223.100.300.595.100.540|D02.241.511.390.595.100.540|D02.455.426.559.389.127.020.452.750|D02.455.426.559.389.127.281.595.100.540|D02.455.426.559.389.657.410.595.100.540,"Anti-Inflammatory Agents, Non-Steroidal"
+MESNA,name,D015080,Mesna,D02.455.326.146.100.050.490|D02.886.489.590|D02.886.645.600.055.050.500,Protective Agents
+METAXALONE,substance,C011301,metaxalone,@7334,Neuromuscular Agents
+METFORMIN HYDROCHLORIDE,name,D008687,Metformin,D02.078.370.141.450,Hypoglycemic Agents
+METHACHOLINE CHLORIDE,name,D016210,Methacholine Chloride,D02.092.877.883.555.500|D02.675.276.534.500,Miotics|Parasympathomimetics|Bronchoconstrictor Agents|Muscarinic Agonists
+METHADONE HYDROCHLORIDE,name,D008691,Methadone,D02.522.675,"Analgesics, Opioid|Antitussive Agents|Narcotics"
+METHAMPHETAMINE HYDROCHLORIDE,name,D008694,Methamphetamine,D02.092.471.683.152.619,Central Nervous System Stimulants|Sympathomimetics|Dopamine Agents|Adrenergic Agents|Adrenergic Uptake Inhibitors|Dopamine Uptake Inhibitors
+METHENAMINE HIPPURATE,substance,C011481,methenamine hippurate,@7471,"Anti-Infective Agents, Urinary|Anti-Bacterial Agents"
+METHOHEXITAL SODIUM,name,D008723,Methohexital,D03.383.742.698.253.488,"Anesthetics, Intravenous"
+METHOTREXATE,name,D008727,Methotrexate,D03.633.100.733.631.192.500,"Abortifacient Agents, Nonsteroidal|Antimetabolites, Antineoplastic|Dermatologic Agents|Enzyme Inhibitors|Folic Acid Antagonists|Immunosuppressive Agents|Antirheumatic Agents|Nucleic Acid Synthesis Inhibitors"
+METHOTREXATE SODIUM,name,D008727,Methotrexate,D03.633.100.733.631.192.500,"Abortifacient Agents, Nonsteroidal|Antimetabolites, Antineoplastic|Dermatologic Agents|Enzyme Inhibitors|Folic Acid Antagonists|Immunosuppressive Agents|Antirheumatic Agents|Nucleic Acid Synthesis Inhibitors"
+METHOXSALEN,name,D008730,Methoxsalen,D03.383.663.283.446.794.500|D03.633.100.150.446.794.500|D03.633.300.770.500,Cross-Linking Reagents|Photosensitizing Agents
+METHOXY POLYETHYLENE GLYCOL-EPOETIN BETA,substance,C508420,continuous erythropoietin receptor activator,@154419,
+METHYL SALICYLATE,not found,,,,
+METHYLENE BLUE,name,D008751,Methylene Blue,D02.886.369.517|D03.633.300.783.517,Enzyme Inhibitors
+METHYLERGONOVINE MALEATE,name,D008755,Methylergonovine,D03.132.327.287.262.455|D03.633.400.439.262.538,Oxytocics
+METHYLNALTREXONE BROMIDE,substance,C032257,methylnaltrexone,@23690,Narcotic Antagonists
+METHYLPHENIDATE,name,D008774,Methylphenidate,D02.241.223.601.600|D03.383.621.460,Central Nervous System Stimulants|Dopamine Uptake Inhibitors
+METHYLPHENIDATE HYDROCHLORIDE,name,D008774,Methylphenidate,D02.241.223.601.600|D03.383.621.460,Central Nervous System Stimulants|Dopamine Uptake Inhibitors
+METHYLPREDNISOLONE,name,D008775,Methylprednisolone,D04.210.500.745.432.769.795.539,Anti-Inflammatory Agents|Antiemetics|Glucocorticoids|Neuroprotective Agents
+METHYLPREDNISOLONE ACETATE,name,D000077555,Methylprednisolone Acetate,D04.210.500.745.432.769.795.539.250,Anti-Inflammatory Agents
+METHYLPREDNISOLONE SODIUM SUCCINATE,name,D008776,Methylprednisolone Hemisuccinate,D04.210.500.745.432.769.795.539.500,"Anti-Inflammatory Agents|Glucocorticoids|Neuroprotective Agents|Antineoplastic Agents, Hormonal"
+METOCLOPRAMIDE HYDROCHLORIDE,name,D008787,Metoclopramide,D02.065.277.573|D02.241.223.100.050.500.647|D02.241.223.100.100.510|D02.241.223.100.200.750|D02.241.223.100.300.350.625|D02.241.511.390.350.625|D02.455.426.559.389.127.020.937.647|D02.455.426.559.389.127.085.510|D02.455.426.559.389.127.250.750|D02.455.426.559.389.127.281.350.625|D02.455.426.559.389.657.654.638.625,Antiemetics|Dopamine D2 Receptor Antagonists
+METOPROLOL SUCCINATE,name,D008790,Metoprolol,D02.033.100.624.698.573|D02.033.755.624.698.573|D02.092.063.624.698.573,Anti-Arrhythmia Agents|Antihypertensive Agents|Sympatholytics|Adrenergic beta-1 Receptor Antagonists
+METOPROLOL TARTRATE,name,D008790,Metoprolol,D02.033.100.624.698.573|D02.033.755.624.698.573|D02.092.063.624.698.573,Anti-Arrhythmia Agents|Antihypertensive Agents|Sympatholytics|Adrenergic beta-1 Receptor Antagonists
+METRELEPTIN,substance,C415771,metreleptin,@109241,
+METRONIDAZOLE,name,D008795,Metronidazole,D02.640.672.500|D03.383.129.308.658.500,Anti-Infective Agents|Anti-Bacterial Agents|Antiprotozoal Agents
+MICAFUNGIN SODIUM,name,D000077551,Micafungin,D10.477.625|D12.644.365.750|D12.644.641.311.750,Antifungal Agents
+MICONAZOLE,name,D008825,Miconazole,D03.383.129.308.550,Antifungal Agents|14-alpha Demethylase Inhibitors|Cytochrome P-450 CYP2C9 Inhibitors|Cytochrome P-450 CYP3A Inhibitors
+MICONAZOLE NITRATE,name,D008825,Miconazole,D03.383.129.308.550,Antifungal Agents|14-alpha Demethylase Inhibitors|Cytochrome P-450 CYP2C9 Inhibitors|Cytochrome P-450 CYP3A Inhibitors
+MIDAZOLAM,name,D008874,Midazolam,D03.633.100.079.080.575,"Adjuvants, Anesthesia|Hypnotics and Sedatives|Anti-Anxiety Agents|Anesthetics, Intravenous|GABA Modulators"
+MIDAZOLAM HYDROCHLORIDE,name,D008874,Midazolam,D03.633.100.079.080.575,"Adjuvants, Anesthesia|Hypnotics and Sedatives|Anti-Anxiety Agents|Anesthetics, Intravenous|GABA Modulators"
+MIDODRINE HYDROCHLORIDE,name,D008879,Midodrine,D02.033.100.291.480|D02.092.063.291.480,Sympathomimetics|Vasoconstrictor Agents|Adrenergic alpha-1 Receptor Agonists
+MIDOSTAURIN,not found,,,,
+MIFEPRISTONE,name,D015735,Mifepristone,D04.210.500.365.415.580,"Abortifacient Agents, Steroidal|Contraceptives, Oral, Synthetic|Contraceptives, Postcoital, Synthetic|Hormone Antagonists|Luteolytic Agents|Menstruation-Inducing Agents"
+MIGALASTAT HYDROCHLORIDE,substance,C090092,migalastat,@74387,
+MIGLUSTAT,substance,C059896,miglustat,@48293,Enzyme Inhibitors|Anti-HIV Agents|Glycoside Hydrolase Inhibitors
+MILNACIPRAN HYDROCHLORIDE,name,D000078764,Milnacipran,D02.455.426.392.368.533.725,"Analgesics, Non-Narcotic|Serotonin and Noradrenaline Reuptake Inhibitors"
+MILTEFOSINE,not found,,,,
+MINOCYCLINE HYDROCHLORIDE,name,D008911,Minocycline,D02.455.426.559.847.562.900.550|D04.615.562.900.550,Anti-Bacterial Agents
+MINOXIDIL,name,D008914,Minoxidil,D03.383.621.493|D03.383.742.418,Antihypertensive Agents|Vasodilator Agents
+MIPOMERSEN SODIUM,substance,C524142,mipomersen,@169253,"Anticholesteremic Agents|Oligodeoxyribonucleotides, Antisense"
+MIRABEGRON,substance,C520025,mirabegron,@165343,Adrenergic beta-3 Receptor Agonists|Urological Agents
+MIRIKIZUMAB-MRKZ,substance,C000708407,mirikizumab,@314179,"Anti-Inflammatory Agents, Non-Steroidal|Anti-Ulcer Agents|Gastrointestinal Agents"
+MIRTAZAPINE,name,D000078785,Mirtazapine,D03.633.300.240.588,Antidepressive Agents|Histamine H1 Antagonists|Anti-Anxiety Agents|Adrenergic alpha-2 Receptor Antagonists|Serotonin 5-HT2 Receptor Antagonists|Serotonin 5-HT3 Receptor Antagonists
+MIRVETUXIMAB SORAVTANSINE-GYNX,substance,C000607289,mirvetuximab soravtansine,@232892,"Antineoplastic Agents, Immunological"
+MISOPROSTOL,name,D016595,Misoprostol,D10.251.355.255.550.775.450.500|D23.469.050.175.725.775.450.500|D23.469.700.660.500,"Abortifacient Agents, Nonsteroidal|Anti-Ulcer Agents|Oxytocics"
+MITAPIVAT SULFATE,substance,C000634504,mitapivat,@248494,Enzyme Activators
+MITOMYCIN,name,D016685,Mitomycin,D02.806.400.249.350|D03.383.097.500.350|D03.633.100.473.412.249.350,"Alkylating Agents|Antibiotics, Antineoplastic|Cross-Linking Reagents|Nucleic Acid Synthesis Inhibitors"
+MITOTANE,name,D008939,Mitotane,D02.455.526.439.681,"Antineoplastic Agents, Hormonal"
+MIVACURIUM CHLORIDE,name,D000077590,Mivacurium,D03.633.100.531.430,Neuromuscular Nondepolarizing Agents
+MOBOCERTINIB SUCCINATE,substance base,C000720862,mobocertinib,@317223,Antineoplastic Agents|Tyrosine Kinase Inhibitors
+MODAFINIL,name,D000077408,Modafinil,D02.455.426.559.389.115.550,Central Nervous System Stimulants|Wakefulness-Promoting Agents|Cytochrome P-450 CYP3A Inducers
+MOGAMULIZUMAB-KPKC,substance,C549035,mogamulizumab,@190663,Antineoplastic Agents
+MOLINDONE HYDROCHLORIDE,name,D008972,Molindone,D03.633.100.473.629,Antipsychotic Agents
+MOMELOTINIB DIHYDROCHLORIDE,substance,C546012,momelotinib,@188108,Antineoplastic Agents|Janus Kinase Inhibitors
+MOMETASONE FUROATE,name,D000068656,Mometasone Furoate,D04.210.500.745.432.719.526,Anti-Inflammatory Agents|Dermatologic Agents|Anti-Allergic Agents
+MONOMETHYL FUMARATE,substance,C509058,monomethyl fumarate,@155012,
+MONTELUKAST SODIUM,substance,C093875,montelukast,@77736,Anti-Asthmatic Agents|Leukotriene Antagonists|Cytochrome P-450 CYP1A2 Inducers
+MORPHINE SULFATE,name,D009020,Morphine,D03.132.577.249.562.571|D03.605.497.607.587|D03.633.400.686.607.587|D04.615.723.795.576.571,"Analgesics, Opioid|Narcotics"
+MOSUNETUZUMAB-AXGB,not found,,,,
+MOTIXAFORTIDE ACETATE,substance,C116977,motixafortide,@98125,
+MOXETUMOMAB PASUDOTOX-TDFK,substance,C541974,immunotoxin HA22,@184836,Immunotoxins|Antineoplastic Agents
+MOXIDECTIN,substance,C027837,moxidectin,@19997,Anthelmintics|Antinematodal Agents|Insecticides
+MOXIFLOXACIN HYDROCHLORIDE,name,D000077266,Moxifloxacin,D03.633.100.810.835.830.250.327,Anti-Bacterial Agents|Topoisomerase II Inhibitors
+MUPIROCIN,name,D016712,Mupirocin,D02.355.291.411.658|D03.383.663.555|D10.251.536,Anti-Bacterial Agents|Protein Synthesis Inhibitors
+MUPIROCIN CALCIUM,name,D016712,Mupirocin,D02.355.291.411.658|D03.383.663.555|D10.251.536,Anti-Bacterial Agents|Protein Synthesis Inhibitors
+MYCOPHENOLATE MOFETIL,name,D009173,Mycophenolic Acid,D02.241.081.193.678|D10.251.618,"Antibiotics, Antineoplastic|Antibiotics, Antitubercular|Enzyme Inhibitors"
+MYCOPHENOLATE MOFETIL HYDROCHLORIDE,name,D009173,Mycophenolic Acid,D02.241.081.193.678|D10.251.618,"Antibiotics, Antineoplastic|Antibiotics, Antitubercular|Enzyme Inhibitors"
+MYCOPHENOLIC ACID,name,D009173,Mycophenolic Acid,D02.241.081.193.678|D10.251.618,"Antibiotics, Antineoplastic|Antibiotics, Antitubercular|Enzyme Inhibitors"
+NADOLOL,name,D009248,Nadolol,D02.033.100.624.698.601|D02.033.755.624.698.601|D02.092.063.624.698.601,Adrenergic beta-Antagonists|Anti-Arrhythmia Agents|Antihypertensive Agents|Sympatholytics
+NAFARELIN ACETATE,name,D017274,Nafarelin,D06.472.699.327.740.320.580|D12.644.400.400.740.320.580|D12.644.456.460.600|D12.644.548.365.740.320.580|D12.776.631.650.405.740.320.580,"Fertility Agents, Female"
+NAFCILLIN SODIUM,name,D009254,Nafcillin,D02.065.589.099.750.562|D02.886.108.750.562|D03.633.100.300.750.562,Anti-Bacterial Agents
+NAFTIFINE HYDROCHLORIDE,substance,C029178,naftifine,@21080,Antifungal Agents
+NALBUPHINE HYDROCHLORIDE,name,D009266,Nalbuphine,D03.132.577.249.606|D03.605.497.639|D03.633.400.686.639|D04.615.723.795.606,"Analgesics, Opioid"
+NALDEMEDINE TOSYLATE,substance base,C000620491,naldemedine,@240033,
+NALOXEGOL OXALATE,substance base,C000589308,naloxegol,@221448,Narcotic Antagonists
+NALOXONE HYDROCHLORIDE,name,D009270,Naloxone,D03.132.577.249.706|D03.605.497.750|D03.633.400.686.750|D04.615.723.795.706,Narcotic Antagonists
+NALTREXONE,name,D009271,Naltrexone,D03.132.577.249.706.550|D03.605.497.750.550|D03.633.400.686.750.550|D04.615.723.795.706.550,Alcohol Deterrents|Narcotic Antagonists
+NALTREXONE HYDROCHLORIDE,name,D009271,Naltrexone,D03.132.577.249.706.550|D03.605.497.750.550|D03.633.400.686.750.550|D04.615.723.795.706.550,Alcohol Deterrents|Narcotic Antagonists
+NAPROXEN,name,D009288,Naproxen,D02.455.426.559.847.638.472.500|D04.615.638.472.450,"Anti-Inflammatory Agents, Non-Steroidal|Gout Suppressants|Cyclooxygenase Inhibitors"
+NAPROXEN SODIUM,name,D009288,Naproxen,D02.455.426.559.847.638.472.500|D04.615.638.472.450,"Anti-Inflammatory Agents, Non-Steroidal|Gout Suppressants|Cyclooxygenase Inhibitors"
+NARATRIPTAN HYDROCHLORIDE,substance,C106783,naratriptan,@89137,Vasoconstrictor Agents|Serotonin 5-HT1 Receptor Agonists
+NATALIZUMAB,name,D000069442,Natalizumab,D12.776.124.486.485.114.224.060.813|D12.776.124.790.651.114.224.060.813|D12.776.377.715.548.114.224.200.813,Immunologic Factors
+NATALIZUMAB-SZTN,not found,,,,
+NATAMYCIN,name,D010866,Natamycin,D02.540.505.550,"Anti-Infective Agents, Local|Anti-Bacterial Agents|Antifungal Agents"
+NATEGLINIDE,name,D000077715,Nateglinide,D02.455.426.392.368.367.745|D12.125.072.050.685.448,Hypoglycemic Agents
+NAXITAMAB-GQGK,substance,C000718263,naxitamab,@316426,
+NEBIVOLOL HYDROCHLORIDE,name,D000068577,Nebivolol,D02.033.100.291.491|D02.092.063.291.503|D03.383.663.283.755|D03.633.100.150.755,Antihypertensive Agents|Vasodilator Agents|Adrenergic beta-1 Receptor Agonists
+NEDOSIRAN SODIUM,substance,C000723113,nedosiran,@318066,
+NELARABINE,substance,C104457,nelarabine,@87125,
+NELFINAVIR MESYLATE,name,D019888,Nelfinavir,D03.633.100.531.520,HIV Protease Inhibitors
+NEMOLIZUMAB-ILTO,substance,C000612881,nemolizumab,@236416,Dermatologic Agents
+NEOMYCIN SULFATE,name,D009355,Neomycin,D09.408.051.623,Anti-Bacterial Agents|Protein Synthesis Inhibitors
+NEOSTIGMINE METHYLSULFATE,name,D009388,Neostigmine,D02.092.877.674.666|D02.675.276.602,Cholinesterase Inhibitors|Parasympathomimetics
+NEPAFENAC,substance,C414203,nepafenac,@108630,"Anti-Inflammatory Agents, Non-Steroidal"
+NERANDOMILAST,substance,C000727475,nerandomilast,@321100,
+NERATINIB MALEATE,substance,C487932,neratinib,@137136,Tyrosine Kinase Inhibitors
+NESIRITIDE RECOMBINANT,not found,,,,
+NETARSUDIL DIMESYLATE,not found,,,,
+NEVIRAPINE,name,D019829,Nevirapine,D03.383.725.506,Reverse Transcriptase Inhibitors|Anti-HIV Agents|Cytochrome P-450 CYP3A Inducers
+NIACIN,name,D009525,Niacin,D03.066.515.475|D03.383.725.547.475,Hypolipidemic Agents|Vasodilator Agents|Vitamin B Complex
+NIACINAMIDE,name,D009536,Niacinamide,D03.066.515.530|D03.383.725.547.530,Vitamin B Complex
+NICARDIPINE HYDROCHLORIDE,name,D009529,Nicardipine,D03.383.725.203.510,Antihypertensive Agents|Calcium Channel Blockers|Vasodilator Agents
+NICOTINE,name,D009538,Nicotine,D03.132.760.570|D03.383.725.518,Ganglionic Stimulants|Nicotinic Agonists|Smoking Cessation Agents
+NIFURTIMOX,name,D009547,Nifurtimox,D02.640.600.480|D02.886.665.400|D03.383.312.649.480|D03.383.855.400,Trypanocidal Agents
+NILOTINIB HYDROCHLORIDE MONOHYDRATE,substance,C498826,nilotinib,@146135,Tyrosine Kinase Inhibitors
+NILOTINIB TARTRATE,substance base,C498826,nilotinib,@146135,Tyrosine Kinase Inhibitors
+NIMODIPINE,name,D009553,Nimodipine,D03.383.725.203.570|D03.383.725.547.570,Antihypertensive Agents|Calcium Channel Blockers|Vasodilator Agents
+NINTEDANIB ESYLATE,substance,C530716,nintedanib,@175390,Antineoplastic Agents|Protein Kinase Inhibitors
+NIPOCALIMAB-AAHU,substance,C000731839,nipocalimab,@323868,
+NIRAPARIB TOSYLATE,substance base,C545685,niraparib,@187841,Poly(ADP-ribose) Polymerase Inhibitors
+NIRMATRELVIR,not found,,,,
+NIROGACESTAT HYDROBROMIDE,substance,C550722,nirogacestat,@192175,Antineoplastic Agents|Gamma Secretase Inhibitors and Modulators
+NIRSEVIMAB-ALIP,substance,C000709769,nirsevimab,@314620,
+NISOLDIPINE,name,D015737,Nisoldipine,D03.383.725.203.580,Antihypertensive Agents|Calcium Channel Blockers|Vasodilator Agents
+NITAZOXANIDE,not found,,,,
+NITISINONE,substance,C077073,nitisinone,@63202,Enzyme Inhibitors
+NITROFURANTOIN,name,D009582,Nitrofurantoin,D02.640.600.566|D03.383.312.649.566,"Anti-Infective Agents, Urinary|Anti-Bacterial Agents"
+NITROGLYCERIN,name,D005996,Nitroglycerin,D02.640.636,Vasodilator Agents|Explosive Agents
+NIVOLUMAB,name,D000077594,Nivolumab,D12.776.124.486.485.114.224.060.829|D12.776.124.790.651.114.224.060.829|D12.776.377.715.548.114.224.200.829,"Antineoplastic Agents, Immunological|Immune Checkpoint Inhibitors"
+NIZATIDINE,name,D016567,Nizatidine,D02.886.675.500|D03.383.129.708.500,Anti-Ulcer Agents|Histamine H2 Antagonists
+NOGAPENDEKIN ALFA INBAKICEPT-PMLN,not found,,,,
+NORELGESTROMIN,not found,,,,
+NORETHINDRONE,name,D009640,Norethindrone,D04.210.500.668.651.693.651,"Contraceptives, Oral, Hormonal|Contraceptives, Oral, Synthetic"
+NORETHINDRONE ACETATE,name,D000077563,Norethindrone Acetate,D04.210.500.668.651.693.651.500,"Contraceptive Agents, Female|Contraceptive Agents, Hormonal"
+NORFLOXACIN,name,D009643,Norfloxacin,D03.633.100.810.835.830.250.374,Anti-Bacterial Agents|Topoisomerase II Inhibitors|Cytochrome P-450 CYP1A2 Inhibitors
+NORGESTIMATE,not found,,,,
+NORGESTREL,name,D009644,Norgestrel,D04.210.500.668.651.693.762,"Contraceptives, Oral, Hormonal|Contraceptives, Oral, Synthetic"
+NORTRIPTYLINE HYDROCHLORIDE,name,D009661,Nortriptyline,D02.455.426.559.847.181.384.535|D04.615.181.384.535,"Antidepressive Agents, Tricyclic|Adrenergic Uptake Inhibitors"
+NUSINERSEN SODIUM,substance base,C000590926,nusinersen,@222196,
+OBETICHOLIC ACID,substance,C464660,obeticholic acid,@123410,
+OBILTOXAXIMAB,substance,C000611266,obiltoxaximab,@235583,
+OBINUTUZUMAB,substance,C543332,obinutuzumab,@185881,"Antineoplastic Agents, Immunological"
+OCRELIZUMAB,substance,C533411,ocrelizumab,@177637,Immunologic Factors
+OCRELIZUMAB AND HYALURONIDASE-OCSQ,not found,,,,
+OCRIPLASMIN,substance,C054561,microplasmin,@43724,
+OCTREOTIDE ACETATE,name,D015282,Octreotide,D04.345.566.650|D12.644.641.650,"Gastrointestinal Agents|Antineoplastic Agents, Hormonal"
+ODEVIXIBAT,substance,C000713258,odevixibat,@315433,
+OFATUMUMAB,substance,C527517,ofatumumab,@172357,Antineoplastic Agents
+OLANZAPINE,name,D000077152,Olanzapine,D03.633.100.079.080.738,Antiemetics|Antipsychotic Agents|Selective Serotonin Reuptake Inhibitors
+OLANZAPINE PAMOATE,name,D000077152,Olanzapine,D03.633.100.079.080.738,Antiemetics|Antipsychotic Agents|Selective Serotonin Reuptake Inhibitors
+OLAPARIB,not found,,,,
+OLEZARSEN SODIUM,substance,C000731151,olezarsen,@323282,Lipid Regulating Agents
+OLICERIDINE,substance,C586842,((3-methoxythiophen-2-yl)methyl)((2-(9-(pyridin-2-yl)-6-oxaspiro(4.5)decan-9-yl)ethyl))amine,@219282,
+OLIPUDASE ALFA-RPCP,not found,,,,
+OLMESARTAN MEDOXOMIL,name,D000068557,Olmesartan Medoxomil,D03.383.129.308.674|D03.383.129.617.584,Antihypertensive Agents|Angiotensin II Type 1 Receptor Blockers
+OLODATEROL HYDROCHLORIDE,not found,,,,
+OLOPATADINE HYDROCHLORIDE,name,D000069605,Olopatadine Hydrochloride,D03.633.300.382.696,"Anti-Inflammatory Agents, Non-Steroidal|Anti-Allergic Agents|Histamine H1 Antagonists, Non-Sedating"
+OLSALAZINE SODIUM,substance,C032587,olsalazine,@23991,"Anti-Inflammatory Agents, Non-Steroidal|Gastrointestinal Agents"
+OMACETAXINE MEPESUCCINATE,name,D000077863,Homoharringtonine,D03.132.420.500|D03.633.100.079.533.500|D03.633.400.624.500,"Antineoplastic Agents, Phytogenic|Protein Synthesis Inhibitors"
+OMADACYCLINE TOSYLATE,substance base,C000591640,omadacycline,@222677,
+OMALIZUMAB,name,D000069444,Omalizumab,D12.776.124.486.485.114.071.500|D12.776.124.486.485.114.224.060.844|D12.776.124.790.651.114.071.500|D12.776.124.790.651.114.224.060.844|D12.776.377.715.548.114.071.500|D12.776.377.715.548.114.224.200.844,Anti-Allergic Agents|Anti-Asthmatic Agents
+OMAVELOXOLONE,substance,C000589490,omaveloxolone,@221603,
+OMBITASVIR,not found,,,,
+OMEGA-3-ACID ETHYL ESTERS,not found,,,,
+OMEGA-3-ACID ETHYL ESTERS TYPE A,not found,,,,
+OMEGA-3-CARBOXYLIC ACIDS,not found,,,,
+OMEPRAZOLE,name,D009853,Omeprazole,D02.886.640.074.500|D03.383.725.024.500|D03.633.100.103.034.500,Anti-Ulcer Agents|Proton Pump Inhibitors
+OMEPRAZOLE MAGNESIUM,name,D009853,Omeprazole,D02.886.640.074.500|D03.383.725.024.500|D03.633.100.103.034.500,Anti-Ulcer Agents|Proton Pump Inhibitors
+ONABOTULINUMTOXINA,substance,C000629279,onabotulinum toxin A,@246359,
+ONDANSETRON,name,D017294,Ondansetron,D03.383.129.308.690|D03.633.100.473.144.500|D03.633.300.148.500,Antiemetics|Antipruritics|Serotonin 5-HT3 Receptor Antagonists
+ONDANSETRON HYDROCHLORIDE,name,D017294,Ondansetron,D03.383.129.308.690|D03.633.100.473.144.500|D03.633.300.148.500,Antiemetics|Antipruritics|Serotonin 5-HT3 Receptor Antagonists
+OPICAPONE,substance,C549349,opicapone,@190958,Catechol O-Methyltransferase Inhibitors
+ORFORGLIPRON CALCIUM,substance base,C000729680,orforglipron,@322194,Glucagon-Like Peptide-1 Receptor Agonists
+ORITAVANCIN DIPHOSPHATE,not found,,,,
+ORLISTAT,name,D000077403,Orlistat,D02.540.529,Enzyme Inhibitors|Anti-Obesity Agents|Lipid Regulating Agents
+ORPHENADRINE CITRATE,name,D009966,Orphenadrine,D02.092.471.600|D02.455.426.559.389.115.600,"Antiparkinson Agents|Muscle Relaxants, Central|Parasympatholytics|Muscarinic Antagonists|Cytochrome P-450 CYP2B6 Inhibitors"
+OSELTAMIVIR PHOSPHATE,base,D053139,Oseltamivir,D02.065.064.525|D02.455.426.392.368.367.379.500,Antiviral Agents|Enzyme Inhibitors
+OSILODROSTAT PHOSPHATE,substance base,C553306,Osilodrostat,@194270,
+OSIMERTINIB MESYLATE,substance,C000596361,osimertinib,@225847,Antineoplastic Agents|Tyrosine Kinase Inhibitors
+OSPEMIFENE,not found,,,,
+OTESECONAZOLE,substance,C000599187,VT-1161,@227606,Antifungal Agents
+OXACILLIN SODIUM,name,D010068,Oxacillin,D02.065.589.099.750.625|D02.886.108.750.625|D03.633.100.300.750.625,Anti-Bacterial Agents
+OXALIPLATIN,name,D000077150,Oxaliplatin,D02.257.750,Antineoplastic Agents
+OXAPROZIN,name,D000077431,Oxaprozin,D02.241.081.751.634|D03.383.129.462.590,"Anti-Inflammatory Agents, Non-Steroidal|Cyclooxygenase Inhibitors"
+OXAPROZIN POTASSIUM,base,D000077431,Oxaprozin,D02.241.081.751.634|D03.383.129.462.590,"Anti-Inflammatory Agents, Non-Steroidal|Cyclooxygenase Inhibitors"
+OXCARBAZEPINE,name,D000078330,Oxcarbazepine,D03.633.300.240.127.500,Anticonvulsants|Voltage-Gated Sodium Channel Blockers|Cytochrome P-450 CYP3A Inducers
+OXYBUTYNIN,not found,,,,
+OXYBUTYNIN CHLORIDE,substance,C005419,oxybutynin,@2844,Parasympatholytics|Muscarinic Antagonists|Urological Agents
+OXYCODONE,name,D010098,Oxycodone,D03.132.577.249.562.149.575|D03.605.497.607.204.650|D03.633.400.686.607.204.650|D04.615.723.795.576.149.575,"Analgesics, Opioid|Narcotics"
+OXYCODONE HYDROCHLORIDE,name,D010098,Oxycodone,D03.132.577.249.562.149.575|D03.605.497.607.204.650|D03.633.400.686.607.204.650|D04.615.723.795.576.149.575,"Analgesics, Opioid|Narcotics"
+OXYMETAZOLINE HYDROCHLORIDE,name,D010109,Oxymetazoline,D03.383.129.308.704,Adrenergic alpha-Agonists|Sympathomimetics|Nasal Decongestants
+OXYMORPHONE HYDROCHLORIDE,name,D010111,Oxymorphone,D03.132.577.249.562.692|D03.605.497.607.675|D03.633.400.686.607.675|D04.615.723.795.576.692,"Analgesics, Opioid|Adjuvants, Anesthesia|Narcotics"
+OXYTOCIN,name,D010121,Oxytocin,D06.472.699.631.692.433|D12.644.548.691.692.433,Oxytocics
+OZANIMOD HYDROCHLORIDE,not found,,,,
+PACLITAXEL,name,D017239,Paclitaxel,D02.455.426.392.368.242.888.777|D02.455.849.291.850.777,"Antineoplastic Agents, Phytogenic|Tubulin Modulators"
+PACRITINIB CITRATE,substance,C561234,pacritinib,@199851,Antineoplastic Agents|Janus Kinase Inhibitors|Tyrosine Kinase Inhibitors
+PAFOLACIANINE SODIUM,substance,C000720187,Pafolacianine,@316996,Molecular Probes
+PALBOCICLIB,substance,C500026,palbociclib,@147158,Antineoplastic Agents|Protein Kinase Inhibitors
+PALIFERMIN,name,D051523,Fibroblast Growth Factor 7,D12.644.276.624.170|D12.776.467.624.170|D23.529.624.170,
+PALIPERIDONE,name,D000068882,Paliperidone Palmitate,D03.383.129.385.650|D03.383.742.592,Antipsychotic Agents|Serotonin 5-HT2 Receptor Antagonists|Dopamine D2 Receptor Antagonists
+PALIPERIDONE PALMITATE,name,D000068882,Paliperidone Palmitate,D03.383.129.385.650|D03.383.742.592,Antipsychotic Agents|Serotonin 5-HT2 Receptor Antagonists|Dopamine D2 Receptor Antagonists
+PALIVIZUMAB,name,D000069455,Palivizumab,D12.776.124.486.485.114.224.060.860|D12.776.124.790.651.114.224.060.860|D12.776.377.715.548.114.224.200.860,Antiviral Agents
+PALONOSETRON HYDROCHLORIDE,name,D000077924,Palonosetron,D03.605.687.319|D03.633.100.531.629,Antiemetics|Serotonin 5-HT3 Receptor Antagonists
+PALOPEGTERIPARATIDE,substance,C000731747,Palopegteriparatide,@323812,
+PALOVAROTENE,substance,C546535,Palovarotene,@188562,
+PAMIDRONATE DISODIUM,name,D000077268,Pamidronate,D02.705.429.500.858,Bone Density Conservation Agents
+PANCRELIPASE (AMYLASE,not found,,,,
+PANITUMUMAB,name,D000077544,Panitumumab,D12.776.124.486.485.114.224.060.864|D12.776.124.790.651.114.224.060.864|D12.776.377.715.548.114.224.200.864,"Antineoplastic Agents, Immunological"
+PANOBINOSTAT LACTATE,base,D000077767,Panobinostat,D02.092.570.394.535|D02.241.511.372.535|D03.633.100.473.746,Antineoplastic Agents|Histone Deacetylase Inhibitors
+PANTOPRAZOLE SODIUM,name,D000077402,Pantoprazole,D02.886.640.074.625|D03.383.725.024.625|D03.633.100.103.034.625,Anti-Ulcer Agents|Proton Pump Inhibitors
+PARATHYROID HORMONE,name,D010281,Parathyroid Hormone,D06.472.699.590|D12.644.548.587,Calcium-Regulating Hormones and Agents
+PARICALCITOL,substance,C084656,paricalcitol,@69697,
+PARITAPREVIR,not found,,,,
+PAROXETINE HYDROCHLORIDE,name,D017374,Paroxetine,D03.383.621.600,"Selective Serotonin Reuptake Inhibitors|Antidepressive Agents, Second-Generation|Cytochrome P-450 CYP2D6 Inhibitors"
+PAROXETINE MESYLATE,base,D017374,Paroxetine,D03.383.621.600,"Selective Serotonin Reuptake Inhibitors|Antidepressive Agents, Second-Generation|Cytochrome P-450 CYP2D6 Inhibitors"
+PASIREOTIDE DIASPARTATE,not found,,,,
+PASIREOTIDE PAMOATE,substance base,C517782,pasireotide,@163203,Hormones
+PATIROMER SORBITEX CALCIUM,not found,,,,
+PATISIRAN SODIUM,substance base,C000606954,patisiran,@232624,
+PAZOPANIB HYDROCHLORIDE,substance base,C516667,pazopanib,@162172,
+PEGASPARGASE,substance,C042705,pegaspargase,@33155,Antineoplastic Agents
+PEGCETACOPLAN,substance,C000716074,pegcetacoplan,@315766,Complement Inactivating Agents
+PEGFILGRASTIM,not found,,,,
+PEGFILGRASTIM-APGF,not found,,,,
+PEGFILGRASTIM-BMEZ,not found,,,,
+PEGFILGRASTIM-CBQV,not found,,,,
+PEGFILGRASTIM-FPGK,not found,,,,
+PEGFILGRASTIM-JMDB,not found,,,,
+PEGFILGRASTIM-PBBK,not found,,,,
+PEGFILGRASTIM-UNNE,not found,,,,
+PEGINTERFERON ALFA-2A,substance,C100416,peginterferon alfa-2a,@83573,Antiviral Agents
+PEGINTERFERON ALFA-2B,substance,C417083,peginterferon alfa-2b,@109726,Antiviral Agents
+PEGINTERFERON BETA-1A,substance,C428112,peginterferon beta-1a,@113135,
+PEGLOTICASE,substance,C031545,Pegloticase,@23085,
+PEGVALIASE-PQPZ,substance,C000629004,pegvaliase,@246186,
+PEGVISOMANT,substance,C406545,pegvisomant,@105399,
+PEMBROLIZUMAB,not found,,,,
+PEMETREXED,name,D000068437,Pemetrexed,D03.633.100.759.758.399.454.650|D12.125.067.625.525|D12.125.119.409.525,Antineoplastic Agents|Enzyme Inhibitors|Folic Acid Antagonists|Nucleic Acid Synthesis Inhibitors
+PEMETREXED DIPOTASSIUM,not found,,,,
+PEMETREXED DISODIUM,name,D000068437,Pemetrexed,D03.633.100.759.758.399.454.650|D12.125.067.625.525|D12.125.119.409.525,Antineoplastic Agents|Enzyme Inhibitors|Folic Acid Antagonists|Nucleic Acid Synthesis Inhibitors
+PEMIGATINIB,substance,C000705477,pemigatinib,@313458,
+PENCICLOVIR,not found,,,,
+PENICILLIN G BENZATHINE,name,D010401,Penicillin G Benzathine,D02.065.589.099.750.750.685|D02.886.108.750.750.685|D03.633.100.300.750.750.685,Anti-Bacterial Agents
+PENICILLIN G PROCAINE,name,D010402,Penicillin G Procaine,D02.065.589.099.750.750.695|D02.241.223.100.050.500.906.666|D02.455.426.559.389.127.020.937.906.666|D02.886.108.750.750.695|D03.633.100.300.750.750.695,Anti-Bacterial Agents
+PENPULIMAB-KCQX,substance,C000720860,penpulimab,@317221,"Antineoplastic Agents, Immunological"
+PENTAZOCINE LACTATE,name,D010423,Pentazocine,D03.132.577.249.106.700|D04.615.723.795.106.700,"Analgesics, Opioid|Adjuvants, Anesthesia|Narcotic Antagonists|Narcotics"
+PENTOSAN POLYSULFATE SODIUM,name,D010426,Pentosan Sulfuric Polyester,D02.886.645.655.424|D09.698.682,Anticoagulants
+PENTOSTATIN,name,D015649,Pentostatin,D03.383.742.680.350.200.700|D13.570.230.677|D13.570.685.350.200.700,Antineoplastic Agents|Adenosine Deaminase Inhibitors
+PENTOXIFYLLINE,name,D010431,Pentoxifylline,D03.633.100.759.758.824.651.700,Phosphodiesterase Inhibitors|Platelet Aggregation Inhibitors|Radiation-Protective Agents|Vasodilator Agents|Free Radical Scavengers
+PERAMIVIR,substance,C414210,peramivir,@108637,Antiviral Agents|Enzyme Inhibitors
+PERAMPANEL,substance,C551441,perampanel,@192760,
+PERFLUOROHEXYLOCTANE,substance,C118616,perfluorohexyloctane,@99552,
+PERFLUTREN,substance,C042852,perflutren,@33291,Contrast Media
+PERINDOPRIL ARGININE,substance,C000608172,Viacoram,@233560,
+PERINDOPRIL ERBUMINE,name,D020913,Perindopril,D03.633.100.473.766,Angiotensin-Converting Enzyme Inhibitors|Antihypertensive Agents
+PERTUZUMAB,substance,C485206,pertuzumab,@135064,"Antineoplastic Agents|Antineoplastic Agents, Immunological"
+"PERTUZUMAB, TRASTUZUMAB, AND HYALURONIDASE-ZZXF",not found,,,,
+"PETROLATUM, WHITE",name,D010577,Petrolatum,D02.455.699,Emollients|Ointment Bases
+PEXIDARTINIB HYDROCHLORIDE,substance,C000600259,pexidartinib,@228322,
+PHENDIMETRAZINE TARTRATE,substance,C100294,phendimetrazine,@83467,Central Nervous System Stimulants
+PHENTERMINE HYDROCHLORIDE,name,D010645,Phentermine,D02.092.471.683.152.766,Central Nervous System Stimulants|Appetite Depressants|Sympathomimetics|Adrenergic Agents
+PHENYLEPHRINE HYDROCHLORIDE,name,D010656,Phenylephrine,D02.033.100.291.617|D02.092.063.291.617,Cardiotonic Agents|Mydriatics|Sympathomimetics|Vasoconstrictor Agents|Nasal Decongestants|Adrenergic alpha-1 Receptor Agonists
+PHENYTOIN,name,D010672,Phenytoin,D03.383.129.308.432.555.730,Anticonvulsants|Voltage-Gated Sodium Channel Blockers|Cytochrome P-450 CYP1A2 Inducers
+PHENYTOIN SODIUM,name,D010672,Phenytoin,D03.383.129.308.432.555.730,Anticonvulsants|Voltage-Gated Sodium Channel Blockers|Cytochrome P-450 CYP1A2 Inducers
+PHYTONADIONE,name,D010837,Vitamin K 1,D02.455.426.559.847.638.721.374.689|D02.455.849.291.523.500.689|D02.806.550.625|D04.615.638.721.374.689,Antifibrinolytic Agents|Vitamins
+PIBRENTASVIR,not found,,,,
+PILOCARPINE HYDROCHLORIDE,name,D010862,Pilocarpine,D03.132.672,Miotics|Muscarinic Agonists
+PIMAVANSERIN TARTRATE,substance,C510793,pimavanserin,@156636,Antiparkinson Agents|Antipsychotic Agents|Serotonin 5-HT2 Receptor Antagonists
+PIOGLITAZONE HYDROCHLORIDE,name,D000077205,Pioglitazone,D02.886.675.933.250|D03.383.129.708.933.250,Hypoglycemic Agents
+PIPERACILLIN SODIUM,name,D010878,Piperacillin,D02.065.589.099.750.750.050.650|D02.886.108.750.750.050.650|D03.633.100.300.750.750.050.650,Anti-Bacterial Agents
+PIRFENIDONE,not found,,,,
+PIROXICAM,name,D010894,Piroxicam,D02.886.665.500|D03.383.855.500,"Anti-Inflammatory Agents, Non-Steroidal|Cyclooxygenase Inhibitors"
+PIRTOBRUTINIB,substance,C000723100,pirtobrutinib,@318053,Tyrosine Kinase Inhibitors
+PITAVASTATIN CALCIUM,substance,C108475,pitavastatin,@90612,Hydroxymethylglutaryl-CoA Reductase Inhibitors
+PITAVASTATIN MAGNESIUM,substance base,C108475,pitavastatin,@90612,Hydroxymethylglutaryl-CoA Reductase Inhibitors
+PITAVASTATIN SODIUM,substance base,C108475,pitavastatin,@90612,Hydroxymethylglutaryl-CoA Reductase Inhibitors
+PITOLISANT HYDROCHLORIDE,substance base,C516975,pitolisant,@162451,
+PLAZOMICIN SULFATE,substance base,C550938,plazomicin,@192375,
+PLECANATIDE,substance,C584575,plecanatide,@217466,Gastrointestinal Agents|Guanylyl Cyclase C Agonists
+PLERIXAFOR,substance,C088327,plerixafor,@72844,Anti-HIV Agents
+POLATUZUMAB VEDOTIN-PIIQ,substance,C000600736,polatuzumab vedotin,@228598,
+POLIDOCANOL,name,D000077423,Polidocanol,D02.033.455.250.700.670|D05.750.741.630|D25.720.741.630|J01.637.051.720.741.630,Detergents|Sclerosing Solutions
+POLYETHYLENE GLYCOL 3350,substance,C000595212,polyethylene glycol 3350,@225092,Laxatives
+POLYMYXIN B SULFATE,name,D011112,Polymyxin B,D04.345.566.780.750|D10.477.750.750|D12.644.050.600.750|D12.644.066.500.600.750|D12.644.641.780.750|D12.776.543.695.054.600.750,Anti-Bacterial Agents
+POMALIDOMIDE,substance,C467566,pomalidomide,@124720,Immunologic Factors|Angiogenesis Inhibitors
+PONATINIB HYDROCHLORIDE,substance,C545373,ponatinib,@187575,Antineoplastic Agents|Tyrosine Kinase Inhibitors
+PONESIMOD,not found,,,,
+PORACTANT ALFA,substance,C068291,poractant alfa,@55687,Pulmonary Surfactants
+PORCINE SECRETIN,not found,,,,
+PORFIMER SODIUM,name,D017323,Dihematoporphyrin Ether,D03.383.129.578.840.500.462.400.200|D03.633.400.909.500.462.400.200|D04.345.783.500.462.400.200|D23.767.727.462.400.200,Antineoplastic Agents|Dermatologic Agents|Photosensitizing Agents
+POSACONAZOLE,substance,C101425,posaconazole,@84449,Antifungal Agents|Trypanocidal Agents|14-alpha Demethylase Inhibitors
+POTASSIUM CHLORIDE,name,D011189,Potassium Chloride,D01.210.450.150.750|D01.745.625,
+POTASSIUM CITRATE,name,D019357,Potassium Citrate,D02.241.081.901.434.249.750,Diuretics|Expectorants
+POTASSIUM OXYBATE,not found,,,,
+"POTASSIUM PHOSPHATE, DIBASIC",substance,C013216,potassium phosphate,@8796,Buffers|Cariostatic Agents
+"POTASSIUM PHOSPHATE, MONOBASIC",substance,C013216,potassium phosphate,@8796,Buffers|Cariostatic Agents
+POTASSIUM SULFATE,not found,,,,
+PRABOTULINUMTOXINA-XVFS,substance,C000630868,prabotulinumtoxin A,@247450,
+PRALATREXATE,substance,C418863,10-propargyl-10-deazaaminopterin,@110414,
+PRALIDOXIME CHLORIDE,not found,,,,
+PRALSETINIB,substance,C000655704,pralsetinib,@267073,Antineoplastic Agents
+PRAMIPEXOLE DIHYDROCHLORIDE,name,D000077487,Pramipexole,D03.383.129.708.089.514|D03.633.100.185.514,Antioxidants|Antiparkinson Agents|Dopamine Agonists
+PRAMLINTIDE ACETATE,substance,C105254,pramlintide,@87819,Hypoglycemic Agents
+PRASUGREL HYDROCHLORIDE,name,D000068799,Prasugrel Hydrochloride,D02.886.778.600|D03.383.606.800|D03.383.903.600,Platelet Aggregation Inhibitors
+PRAVASTATIN SODIUM,name,D017035,Pravastatin,D02.455.426.559.847.638.930|D04.615.638.930,Anticholesteremic Agents|Hydroxymethylglutaryl-CoA Reductase Inhibitors
+PRAZIQUANTEL,name,D011223,Praziquantel,D03.633.100.531.690,Anthelmintics
+PREDNISOLONE ACETATE,base,D011239,Prednisolone,D04.210.500.745.432.769.795,"Anti-Inflammatory Agents|Glucocorticoids|Antineoplastic Agents, Hormonal"
+PREDNISOLONE SODIUM PHOSPHATE,base,D011239,Prednisolone,D04.210.500.745.432.769.795,"Anti-Inflammatory Agents|Glucocorticoids|Antineoplastic Agents, Hormonal"
+PREDNISONE,name,D011241,Prednisone,D04.210.500.745.432.719.702,"Anti-Inflammatory Agents|Glucocorticoids|Antineoplastic Agents, Hormonal"
+PREGABALIN,name,D000069583,Pregabalin,D02.241.081.114.500.350.500|D12.125.190.350.450,Analgesics|Anticonvulsants|Calcium Channel Blockers|Anti-Anxiety Agents
+PRETOMANID,substance,C410767,pretomanid,@106991,
+PRILOCAINE,name,D011318,Prilocaine,D02.065.199.750|D02.092.146.113.750,"Anesthetics, Local"
+PRILOCAINE HYDROCHLORIDE,name,D011318,Prilocaine,D02.065.199.750|D02.092.146.113.750,"Anesthetics, Local"
+PRIMAQUINE PHOSPHATE,name,D011319,Primaquine,D03.633.100.810.050.650,Antimalarials
+PROBENECID,name,D011339,Probenecid,D02.065.884.625|D02.886.590.700.625,"Adjuvants, Pharmaceutic|Uricosuric Agents"
+PROCARBAZINE HYDROCHLORIDE,name,D011344,Procarbazine,D02.065.277.727|D02.241.223.100.100.655|D02.455.426.559.389.127.085.655,Antineoplastic Agents
+PROGESTERONE,name,D011374,Progesterone,D04.210.500.745.745.654.829|D06.472.334.734.623|D06.472.334.851.687.750,Progestins|Neurosteroids
+PROGUANIL HYDROCHLORIDE,name,D002727,Proguanil,D02.078.370.141.710,Antimalarials|Antimetabolites
+PROMETHAZINE HYDROCHLORIDE,name,D011398,Promethazine,D02.092.831.690|D02.886.369.670|D03.633.300.783.670,Antipruritics|Histamine H1 Antagonists|Anti-Allergic Agents
+PROPAFENONE HYDROCHLORIDE,name,D011405,Propafenone,D02.522.818.830,Anti-Arrhythmia Agents|Voltage-Gated Sodium Channel Blockers
+PROPOFOL,name,D015742,Propofol,D02.455.426.559.389.657.773,"Hypnotics and Sedatives|Anesthetics, Intravenous"
+PROPRANOLOL HYDROCHLORIDE,name,D011433,Propranolol,D02.033.100.624.698.711|D02.033.755.624.698.711|D02.092.063.624.698.711|D02.455.426.559.847.638.945|D04.615.638.945,Adrenergic beta-Antagonists|Anti-Arrhythmia Agents|Antihypertensive Agents|Vasodilator Agents
+PROPYLTHIOURACIL,name,D011441,Propylthiouracil,D03.383.742.698.875.842.708,Antimetabolites|Antithyroid Agents
+PROTEASE),name,D010447,Peptide Hydrolases,D08.811.277.656,
+PRUCALOPRIDE SUCCINATE,substance base,C406662,prucalopride,@105441,Laxatives|Serotonin 5-HT4 Receptor Agonists
+PSEUDOEPHEDRINE HYDROCHLORIDE,name,D054199,Pseudoephedrine,D02.033.100.624.853|D02.033.755.624.853|D02.092.063.624.788|D02.092.471.683.847,Bronchodilator Agents|Nasal Decongestants
+PSEUDOEPHEDRINE SULFATE,base,D054199,Pseudoephedrine,D02.033.100.624.853|D02.033.755.624.853|D02.092.063.624.788|D02.092.471.683.847,Bronchodilator Agents|Nasal Decongestants
+PYRAZINAMIDE,name,D011718,Pyrazinamide,D03.383.679.750,Antitubercular Agents
+PYRIDOSTIGMINE BROMIDE,name,D011729,Pyridostigmine Bromide,D03.383.725.762.740,Cholinesterase Inhibitors
+PYRIDOXINE,name,D011736,Pyridoxine,D03.383.725.676.925.875,Vitamin B Complex
+PYRIDOXINE HYDROCHLORIDE,name,D011736,Pyridoxine,D03.383.725.676.925.875,Vitamin B Complex
+PYRIMETHAMINE,name,D011739,Pyrimethamine,D03.383.742.675,Antimalarials|Antiprotozoal Agents|Folic Acid Antagonists
+QUAZEPAM,not found,,,,
+QUETIAPINE FUMARATE,name,D000069348,Quetiapine Fumarate,D02.886.680.702.500.500|D03.633.300.276.500,Antidepressive Agents|Antipsychotic Agents
+QUINAPRIL HYDROCHLORIDE,name,D000077583,Quinapril,D03.633.100.531.820.250,Angiotensin-Converting Enzyme Inhibitors|Antihypertensive Agents|Cardiovascular Agents
+QUINIDINE SULFATE,name,D011802,Quinidine,D03.132.206.636|D03.605.687.637|D03.633.100.810.699,Adrenergic alpha-Antagonists|Anti-Arrhythmia Agents|Antimalarials|Enzyme Inhibitors|Muscarinic Antagonists|Voltage-Gated Sodium Channel Blockers|Cytochrome P-450 CYP2D6 Inhibitors
+QUINUPRISTIN,not found,,,,
+QUIZARTINIB DIHYDROCHLORIDE,substance,C544967,quizartinib,@187224,Antineoplastic Agents|Tyrosine Kinase Inhibitors
+RABEPRAZOLE SODIUM,name,D064750,Rabeprazole,D02.886.640.074.750|D03.383.725.024.750|D03.633.100.103.034.750,Anti-Ulcer Agents|Proton Pump Inhibitors
+RADIUM RA-223 DICHLORIDE,substance,C581106,radium Ra 223 dichloride,@214436,Antineoplastic Agents
+RALOXIFENE HYDROCHLORIDE,name,D020849,Raloxifene Hydrochloride,D02.455.426.559.389.150.700.900.775,Estrogen Antagonists|Selective Estrogen Receptor Modulators|Bone Density Conservation Agents
+RALTEGRAVIR POTASSIUM,name,D000068898,Raltegravir Potassium,D03.383.773.812.752,Anti-HIV Agents|HIV Integrase Inhibitors
+RAMELTEON,substance,C495910,ramelteon,@143810,
+RAMIPRIL,name,D017257,Ramipril,D03.633.100.893,Angiotensin-Converting Enzyme Inhibitors|Antihypertensive Agents
+RAMUCIRUMAB,name,D000096662,Ramucirumab,D12.776.124.486.485.114.224.060.866|D12.776.124.790.651.114.224.060.866|D12.776.377.715.548.114.224.200.866,Angiogenesis Inhibitors
+RANIBIZUMAB,name,D000069579,Ranibizumab,D12.776.124.486.485.114.224.060.868|D12.776.124.790.651.114.224.060.868|D12.776.377.715.548.114.224.200.868,Angiogenesis Inhibitors
+RANIBIZUMAB-EQRN,not found,,,,
+RANIBIZUMAB-NUNA,substance,C000719192,byooviz,@316690,
+RANITIDINE HYDROCHLORIDE,name,D011899,Ranitidine,D03.383.312.750,Anti-Ulcer Agents|Histamine H2 Antagonists
+RANOLAZINE,name,D000069458,Ranolazine,D02.065.199.092.850|D02.092.146.113.092.850|D03.383.606.841,Cardiovascular Agents|Sodium Channel Blockers
+RASAGILINE MESYLATE,not found,,,,
+RASBURICASE,substance,C469709,rasburicase,@125485,Gout Suppressants
+RAVULIZUMAB-CWVZ,not found,,,,
+RAXIBACUMAB,substance,C542124,raxibacumab,@184976,
+REGADENOSON,substance,C430916,regadenoson,@113994,Adenosine A2 Receptor Agonists
+REGORAFENIB,substance,C559147,regorafenib,@198388,
+RELATLIMAB-RMBW,not found,,,,
+RELEBACTAM,not found,,,,
+RELUGOLIX,substance,C561634,relugolix,@200176,Androgen Antagonists
+REMDESIVIR,not found,,,,
+REMIBRUTINIB,substance,C000722911,remibrutinib,@317933,Tyrosine Kinase Inhibitors
+REMIFENTANIL HYDROCHLORIDE,name,D000077208,Remifentanil,D02.241.081.751.756|D03.383.621.828,"Analgesics, Opioid"
+REMIMAZOLAM BESYLATE,substance base,C522201,remimazolam,@167407,
+REPAGLINIDE,not found,,,,
+RESLIZUMAB,substance,C515492,reslizumab,@161078,Anti-Asthmatic Agents
+RESMETIROM,substance,C588408,resmetirom,@220698,
+RETAPAMULIN,substance,C508887,retapamulin,@154864,Anti-Bacterial Agents
+RETIFANLIMAB-DLWR,substance,C000731936,retifanlimab,@323930,"Antineoplastic Agents, Immunological"
+REVEFENACIN,substance,C583570,revefenacin,@216545,
+REVUMENIB CITRATE,substance,C000728983,revumenib,@321790,Antineoplastic Agents
+REZAFUNGIN ACETATE,substance base,C000629634,Rezafungin,@246607,Antifungal Agents
+RIBAVIRIN,name,D012254,Ribavirin,D13.570.800.790,Antimetabolites|Antiviral Agents
+RIBOCICLIB SUCCINATE,substance base,C000589651,ribociclib,@221664,
+RIBOFLAVIN,name,D012256,Riboflavin,D03.633.100.733.315.650|D03.633.300.507.650|D08.211.474.650|D23.767.405.650,Vitamin B Complex|Photosensitizing Agents
+RIBOFLAVIN 5'-PHOSPHATE SODIUM,not found,,,,
+RIFABUTIN,name,D017828,Rifabutin,D03.633.400.811.650|D04.345.295.750.650,"Anti-Bacterial Agents|Antibiotics, Antitubercular"
+RIFAMPIN,name,D012293,Rifampin,D03.633.400.811.700|D04.345.295.750.700,"Antibiotics, Antitubercular|Leprostatic Agents|Nucleic Acid Synthesis Inhibitors|Cytochrome P-450 CYP2B6 Inducers|Cytochrome P-450 CYP2C8 Inducers|Cytochrome P-450 CYP2C19 Inducers|Cytochrome P-450 CYP2C9 Inducers|Cytochrome P-450 CYP3A Inducers"
+RIFAPENTINE,substance,C018421,rifapentine,@12743,"Antibiotics, Antitubercular|Leprostatic Agents"
+RIFAXIMIN,name,D000078262,Rifaximin,D03.633.400.811.850|D04.345.295.750.850,Anti-Bacterial Agents|Gastrointestinal Agents
+RILONACEPT,substance,C531377,rilonacept,@176029,Anti-Inflammatory Agents
+RILPIVIRINE,name,D000068696,Rilpivirine,D02.626.809|D03.383.742.755,Reverse Transcriptase Inhibitors|Anti-HIV Agents
+RILPIVIRINE HYDROCHLORIDE,name,D000068696,Rilpivirine,D02.626.809|D03.383.742.755,Reverse Transcriptase Inhibitors|Anti-HIV Agents
+RILUZOLE,name,D019782,Riluzole,D02.886.675.651|D03.383.129.708.089.611|D03.633.100.185.611,Anticonvulsants|Excitatory Amino Acid Antagonists|Neuroprotective Agents
+RIMEGEPANT SULFATE,substance,C578443,rimegepant sulfate,@212722,
+RIOCIGUAT,not found,,,,
+RIPRETINIB,substance,C000707850,ripretinib,@314023,
+RISANKIZUMAB-RZAA,substance,C000601773,risankizumab,@229202,
+RISDIPLAM,substance,C000629884,Risdiplam,@246792,Neuromuscular Agents
+RISEDRONATE SODIUM,name,D000068296,Risedronic Acid,D02.705.429.500.872|D03.383.725.836,Calcium Channel Blockers|Bone Density Conservation Agents
+RISPERIDONE,name,D018967,Risperidone,D03.383.742.698.685,Serotonin Antagonists|Antipsychotic Agents|Dopamine Antagonists
+RITLECITINIB TOSYLATE,substance,C000614924,PF-06651600,@237668,Janus Kinase Inhibitors|Tyrosine Kinase Inhibitors
+RITONAVIR,name,D019438,Ritonavir,D02.886.675.653|D03.383.129.708.653,HIV Protease Inhibitors|Cytochrome P-450 CYP3A Inhibitors
+RITUXIMAB,name,D000069283,Rituximab,D12.776.124.486.485.114.224.075.785|D12.776.124.790.651.114.224.075.785|D12.776.377.715.548.114.224.284.785,"Immunologic Factors|Antirheumatic Agents|Antineoplastic Agents, Immunological"
+RITUXIMAB-ABBS,not found,,,,
+RITUXIMAB-PVVR,not found,,,,
+RIVAROXABAN,name,D000069552,Rivaroxaban,D02.886.778.727|D03.383.533.640.713|D03.383.903.727,Factor Xa Inhibitors
+RIVASTIGMINE,name,D000068836,Rivastigmine,D02.241.081.251.583.899,Cholinesterase Inhibitors|Neuroprotective Agents
+RIVASTIGMINE TARTRATE,base,D000068836,Rivastigmine,D02.241.081.251.583.899,Cholinesterase Inhibitors|Neuroprotective Agents
+RIZATRIPTAN BENZOATE,substance,C093622,rizatriptan,@77520,Serotonin Receptor Agonists
+ROCURONIUM BROMIDE,name,D000077123,Rocuronium,D04.210.500.054.040.783,Neuromuscular Nondepolarizing Agents
+ROFECOXIB,not found,,,,
+ROFLUMILAST,not found,,,,
+ROLAPITANT HYDROCHLORIDE,substance base,C578834,rolapitant,@213035,Neurokinin-1 Receptor Antagonists
+ROMIDEPSIN,not found,,,,
+ROMIPLOSTIM,substance,C488777,romiplostim,@137794,
+ROMOSOZUMAB-AQQG,substance,C557282,romosozumab,@196942,
+ROPEGINTERFERON ALFA-2B-NJFT,substance,C000731926,ropeginterferon alfa-2b,@323923,
+ROPINIROLE HYDROCHLORIDE,substance,C046649,ropinirole,@36604,Antiparkinson Agents|Dopamine Agonists
+ROPIVACAINE HYDROCHLORIDE,name,D000077212,Ropivacaine,D02.065.199.825|D02.092.146.113.825,"Anesthetics, Local"
+ROSIGLITAZONE MALEATE,name,D000077154,Rosiglitazone,D02.886.675.933.500|D03.383.129.708.933.500,Hypoglycemic Agents
+ROSUVASTATIN CALCIUM,name,D000068718,Rosuvastatin Calcium,D02.065.884.650|D02.455.526.510.432.500|D02.886.590.700.650|D03.383.742.775,Anticholesteremic Agents|Hydroxymethylglutaryl-CoA Reductase Inhibitors
+ROTIGOTINE,substance,C047508,rotigotine,@37394,Dopamine Agonists
+ROZANOLIXIZUMAB-NOLI,not found,,,,
+RUBIDIUM CHLORIDE RB-82,not found,,,,
+RUCAPARIB CAMSYLATE,not found,,,,
+RUFINAMIDE,substance,C079703,rufinamide,@65442,Anticonvulsants|Voltage-Gated Sodium Channel Blockers
+RUXOLITINIB PHOSPHATE,substance,C540383,ruxolitinib,@183499,
+SACITUZUMAB GOVITECAN-HZIY,not found,,,,
+SACROSIDASE,name,D043324,beta-Fructofuranosidase,D08.811.277.450.114,
+SACUBITRIL,not found,,,,
+SAFINAMIDE MESYLATE,substance base,C092797,safinamide,@76779,
+SALMETEROL XINAFOATE,name,D000068299,Salmeterol Xinafoate,D02.033.100.291.057.750|D02.092.063.291.057.750|D02.092.471.683.061.750,Bronchodilator Agents|Adrenergic beta-2 Receptor Agonists
+SAMARIUM SM-153 LEXIDRONAM PENTASODIUM,not found,,,,
+SAMIDORPHAN L-MALATE,substance,C000606131,samidorphan,@232073,
+SAPROPTERIN DIHYDROCHLORIDE,substance,C003402,sapropterin,@1881,
+SAQUINAVIR MESYLATE,name,D019258,Saquinavir,D03.633.100.531.770|D03.633.100.810.900,HIV Protease Inhibitors|Cytochrome P-450 CYP3A Inhibitors
+SARGRAMOSTIM,substance,C081222,sargramostim,@66734,Immunologic Factors
+SARILUMAB,substance,C000592401,sarilumab,@223177,
+SATRALIZUMAB,substance,C000655944,satralizumab,@267084,
+SAXAGLIPTIN HYDROCHLORIDE,not found,,,,
+SCOPOLAMINE,name,D012601,Scopolamine,D02.145.074.722.822.775|D03.132.760.180.848|D03.132.889.601.775|D03.605.084.500.722.822.775|D03.605.869.822.775,"Adjuvants, Anesthesia|Antiemetics|Mydriatics|Cholinergic Antagonists|Muscarinic Antagonists"
+SEBELIPASE ALFA,substance,C000603932,Sebelipase alfa,@230644,
+SEBETRALSTAT,substance,C000726128,sebetralstat,@320486,Enzyme Inhibitors
+SECNIDAZOLE,substance,C016724,secnidazole,@11504,Antiprotozoal Agents
+SECRETIN SYNTHETIC HUMAN,not found,,,,
+SECRETIN SYNTHETIC PORCINE,not found,,,,
+SECUKINUMAB,substance,C555450,secukinumab,@195763,
+SEGESTERONE ACETATE,substance,C000654104,segesterone acetate and ethinyl estradiol vaginal system,@266668,
+SELADELPAR LYSINE,substance,C000713688,seladelpar,@315466,Hypolipidemic Agents
+SELEGILINE,name,D012642,Selegiline,D02.092.471.683.915,Antidepressive Agents|Antiparkinson Agents|Monoamine Oxidase Inhibitors|Neuroprotective Agents
+SELEGILINE HYDROCHLORIDE,name,D012642,Selegiline,D02.092.471.683.915,Antidepressive Agents|Antiparkinson Agents|Monoamine Oxidase Inhibitors|Neuroprotective Agents
+SELENIOUS ACID,name,D020887,Selenious Acid,D01.810.900,Trace Elements
+SELEXIPAG,substance,C523468,selexipag,@168607,Antihypertensive Agents
+SELINEXOR,substance,C585161,selinexor,@217827,
+SELPERCATINIB,substance,C000656166,selpercatinib,@267110,
+SELUMETINIB,substance,C517975,AZD 6244,@163390,
+SELUMETINIB SULFATE,substance base,C517975,AZD 6244,@163390,
+SEMAGLUTIDE,name,D000099194,Semaglutide,D06.472.317.680.500.751,Anti-Obesity Agents|Glucagon-Like Peptide-1 Receptor Agonists
+SERDEXMETHYLPHENIDATE CHLORIDE,substance base,C000718174,serdexmethylphenidate and dexmethylphenidate,@316358,Central Nervous System Stimulants
+SERTACONAZOLE NITRATE,substance,C061131,sertaconazole,@49411,Antifungal Agents
+SERTRALINE HYDROCHLORIDE,name,D020280,Sertraline,D02.092.705.800|D02.455.426.559.847.638.845.800|D04.615.638.845.800,Antidepressive Agents|Selective Serotonin Reuptake Inhibitors
+SETMELANOTIDE ACETATE,substance base,C579663,setmelanotide,@213694,
+SEVELAMER CARBONATE,name,D000069603,Sevelamer,D02.092.782.634,Chelating Agents
+SEVELAMER HYDROCHLORIDE,name,D000069603,Sevelamer,D02.092.782.634,Chelating Agents
+SEVOFLURANE,name,D000077149,Sevoflurane,D02.355.601.810|D02.455.526.510.788,"Platelet Aggregation Inhibitors|Anesthetics, Inhalation"
+SILDENAFIL CITRATE,name,D000068677,Sildenafil Citrate,D02.065.884.675|D02.886.590.700.675|D03.383.606.854|D03.633.100.759.824,Vasodilator Agents|Phosphodiesterase 5 Inhibitors|Urological Agents
+SILODOSIN,substance,C095285,silodosin,@78991,Adrenergic alpha-1 Receptor Antagonists|Urological Agents
+SILTUXIMAB,substance,C504234,siltuximab,@150757,Antineoplastic Agents
+SILVER SULFADIAZINE,name,D012837,Silver Sulfadiazine,D02.065.884.060.170.800|D02.065.884.725.755.800|D02.092.146.807.755.800|D02.455.426.559.389.085.170.800|D02.886.590.700.090.170.800|D02.886.590.700.725.755.800,"Anti-Infective Agents, Local"
+SIMEPREVIR SODIUM,base,D000069616,Simeprevir,D02.886.590.700.700|D03.633.300.819,Antiviral Agents|Protease Inhibitors
+SIMETHICONE,name,D012841,Simethicone,D02.756.650.700.150.750|D05.750.900.850.150.750|D25.720.900.850.150.750|J01.637.051.720.900.850.150.750,Antifoaming Agents|Emollients
+SIMVASTATIN,name,D019821,Simvastatin,D02.455.426.559.847.638.400.900|D04.615.638.400.900,Anticholesteremic Agents|Hypolipidemic Agents|Hydroxymethylglutaryl-CoA Reductase Inhibitors
+SINCALIDE,name,D012844,Sincalide,D06.472.317.152.700|D12.644.120.500,
+SINECATECHINS,not found,,,,
+SIPONIMOD FUMARIC ACID,not found,,,,
+SIROLIMUS,name,D020123,Sirolimus,D02.540.505.760,"Anti-Bacterial Agents|Antibiotics, Antineoplastic|Antifungal Agents|Immunosuppressive Agents"
+SITAGLIPTIN,name,D000068900,Sitagliptin Phosphate,D03.383.129.799.725|D03.383.679.875,Hypoglycemic Agents|Incretins|Dipeptidyl-Peptidase IV Inhibitors
+SITAGLIPTIN PHOSPHATE,name,D000068900,Sitagliptin Phosphate,D03.383.129.799.725|D03.383.679.875,Hypoglycemic Agents|Incretins|Dipeptidyl-Peptidase IV Inhibitors
+SODIUM ACETATE,name,D019346,Sodium Acetate,D02.241.081.018.165.500,
+SODIUM ASCORBATE,name,D001205,Ascorbic Acid,D02.241.081.844.107|D02.241.511.902.107|D09.811.100,Antioxidants|Vitamins
+SODIUM BENZOATE,name,D020160,Sodium Benzoate,D02.241.223.100.120.500|D02.455.426.559.389.127.117.500,Antifungal Agents|Food Preservatives
+SODIUM BICARBONATE,name,D017693,Sodium Bicarbonate,D01.200.275.150.100.800|D01.857.625,
+SODIUM CHLORIDE,name,D012965,Sodium Chloride,D01.210.450.150.875|D01.857.650,
+SODIUM FERRIC GLUCONATE COMPLEX,not found,,,,
+SODIUM GLUCONATE,not found,,,,
+SODIUM GLYCEROPHOSPHATE,base,D005994,Glycerophosphates,D02.033.800.875.750|D09.853.875.750|D09.894.299|D10.570.755.375,
+SODIUM IODIDE I-131,not found,,,,
+SODIUM LACTATE,name,D019354,Sodium Lactate,D02.241.511.459.800,
+SODIUM NITRITE,name,D012977,Sodium Nitrite,D01.625.600.600.800|D01.857.775,Food Preservatives|Indicators and Reagents
+SODIUM OXYBATE,name,D012978,Sodium Oxybate,D02.241.081.114.937.700|D02.241.511.429.700,"Adjuvants, Anesthesia|Anesthetics, Intravenous"
+SODIUM PHENYLACETATE,not found,,,,
+SODIUM PHENYLBUTYRATE,not found,,,,
+SODIUM PHOSPHATE,not found,,,,
+"SODIUM PHOSPHATE, DIBASIC, ANHYDROUS",not found,,,,
+"SODIUM PHOSPHATE, MONOBASIC, MONOHYDRATE",not found,,,,
+SODIUM PICOSULFATE,not found,,,,
+SODIUM POLYSTYRENE SULFONATE,substance,C003321,polystyrene sulfonic acid,@1837,Cation Exchange Resins|Chelating Agents
+SODIUM SULFATE,not found,,,,
+SODIUM SULFATE ANHYDROUS,not found,,,,
+SODIUM THIOSULFATE,base,D013885,Thiosulfates,D01.248.497.158.845.703|D01.875.800.800.850.900,
+SODIUM ZIRCONIUM CYCLOSILICATE,substance,C000597310,sodium zirconium cyclosilicate,@226347,Ion Exchange Resins
+SOFOSBUVIR,name,D000069474,Sofosbuvir,D03.383.742.686.850.877.500|D13.695.740.850.877.500|D13.695.827.919.877.500,Antiviral Agents
+SOLIFENACIN SUCCINATE,name,D000069464,Solifenacin Succinate,D03.605.687.900|D03.633.100.531.820.594,Muscarinic Antagonists|Urological Agents
+SOLRIAMFETOL HYDROCHLORIDE,substance,C000623308,solriamfetol,@242296,
+SOMAPACITAN-BECO,substance,C000718308,somapacitan,@316431,
+SOMATROGON-GHLA,substance,C000634267,somatrogon,@248417,
+SOMATROPIN RECOMBINANT,not found,,,,
+SOMATROPIN [RDNA ORIGIN],not found,,,,
+SONIDEGIB PHOSPHATE,substance base,C561435,sonidegib,@200005,
+SORAFENIB TOSYLATE,name,D000077157,Sorafenib,D02.065.950.681.757|D02.455.426.559.389.703.757|D03.066.515.530.750|D03.383.725.547.530.750,Antineoplastic Agents|Protein Kinase Inhibitors
+SOTAGLIFLOZIN,substance,C575681,sotagliflozin,@210301,Sodium-Glucose Transporter 2 Inhibitors
+SOTALOL HYDROCHLORIDE,name,D013015,Sotalol,D02.033.100.291.805|D02.092.063.291.805,Adrenergic beta-Antagonists|Anti-Arrhythmia Agents|Sympatholytics
+SOTATERCEPT-CSRK,not found,,,,
+SOTORASIB,substance,C000706028,sotorasib,@313583,Antineoplastic Agents
+SOYBEAN OIL,name,D013024,Soybean Oil,D10.212.302.380.800|D10.212.507.800|D10.627.700.880|D20.215.784.750.880|G07.203.300.375.400.750|J02.500.375.400.750,
+SPARSENTAN,substance,C000634424,sparsentan,@248459,
+SPESOLIMAB-SBZO,substance,C000712973,spesolimab,@315339,Dermatologic Agents
+SPINOSAD,not found,,,,
+SPIRONOLACTONE,name,D013148,Spironolactone,D02.540.679|D04.210.500.745.745.855,Mineralocorticoid Receptor Antagonists|Diuretics
+STAVUDINE,name,D018119,Stavudine,D03.383.742.680.705.875|D13.570.230.500.850|D13.570.230.855.875|D13.570.685.705.875,Antimetabolites|Reverse Transcriptase Inhibitors|Anti-HIV Agents
+STERILE WATER FOR INJECTION,not found,,,,
+STIRIPENTOL,substance,C021092,stiripentol,@14741,Anticonvulsants
+SUCCIMER,name,D004113,Succimer,D02.241.081.337.759.500|D02.886.489.750,Antidotes|Chelating Agents
+SUCCINYLCHOLINE CHLORIDE,name,D013390,Succinylcholine,D02.092.877.883.333.780|D02.241.081.337.759.875|D02.675.276.232.780,Neuromuscular Depolarizing Agents
+SUCRALFATE,name,D013392,Sucralfate,D02.886.740.299|D09.698.629.305.770.850|D09.947.750.770.850,Anti-Ulcer Agents
+SUCROFERRIC OXYHYDROXIDE,substance,C000599459,sucroferric oxyhydroxide,@227802,
+SUFENTANIL CITRATE,name,D017409,Sufentanil,D03.383.621.265.900,"Analgesics, Opioid|Adjuvants, Anesthesia|Narcotics|Anesthetics, Intravenous"
+SUGAMMADEX SODIUM,name,D000077122,Sugammadex,D04.345.103.444.500|D09.698.365.855.400.375.444.500,
+SULBACTAM SODIUM,name,D013407,Sulbactam,D02.065.589.099.750.812|D02.886.108.750.812|D03.633.100.300.750.812,Anti-Bacterial Agents|beta-Lactamase Inhibitors
+SULFACETAMIDE SODIUM,name,D013409,Sulfacetamide,D02.065.884.725.650|D02.092.146.807.650|D02.886.590.700.725.650,"Anti-Infective Agents, Local|Anti-Infective Agents, Urinary|Anti-Bacterial Agents"
+SULFAMETHOXAZOLE,name,D013420,Sulfamethoxazole,D02.065.884.060.300|D02.065.884.725.867|D02.092.146.807.867|D02.455.426.559.389.085.300|D02.886.590.700.090.300|D02.886.590.700.725.867,Anti-Infective Agents
+SULFASALAZINE,name,D012460,Sulfasalazine,D02.065.884.730|D02.886.590.700.730,"Anti-Infective Agents|Anti-Inflammatory Agents, Non-Steroidal|Gastrointestinal Agents|Antirheumatic Agents"
+SULFUR HEXAFLUORIDE LIPID-TYPE A MICROSPHERES,not found,,,,
+SULOPENEM ETZADROXIL,substance,C000731230,"sulopenem etzadroxil, probenecid",@323352,beta Lactam Antibiotics
+SUMATRIPTAN,name,D018170,Sumatriptan,D02.065.884.750|D02.886.590.700.750|D03.633.100.473.914.907,Vasoconstrictor Agents|Serotonin 5-HT1 Receptor Agonists
+SUMATRIPTAN SUCCINATE,name,D018170,Sumatriptan,D02.065.884.750|D02.886.590.700.750|D03.633.100.473.914.907,Vasoconstrictor Agents|Serotonin 5-HT1 Receptor Agonists
+SUNITINIB MALATE,name,D000077210,Sunitinib,D03.383.129.578.823|D03.633.100.473.877,Antineoplastic Agents|Angiogenesis Inhibitors|Protein Kinase Inhibitors
+SUTIMLIMAB-JOME,substance,C000634098,sutimlimab,@248360,
+SUVOREXANT,substance,C551624,suvorexant,@192920,"Sleep Aids, Pharmaceutical|Orexin Receptor Antagonists"
+SUZETRIGINE,substance,C000731184,suzetrigine,@323312,"Analgesics, Non-Narcotic|Voltage-Gated Sodium Channel Blockers"
+TACROLIMUS,name,D016559,Tacrolimus,D02.540.505.810,Immunosuppressive Agents|Calcineurin Inhibitors
+TADALAFIL,name,D000068581,Tadalafil,D03.383.725.150.500|D03.633.100.473.402.111.500|D03.633.300.154.672,Vasodilator Agents|Phosphodiesterase 5 Inhibitors|Urological Agents
+TAFAMIDIS,substance,C547076,tafamidis,@189033,
+TAFAMIDIS MEGLUMINE,substance,C547076,tafamidis,@189033,
+TAFASITAMAB-CXIX,substance,C000613469,tafasitamab,@236787,
+TAFENOQUINE SUCCINATE,substance,C055852,tafenoquine,@44808,Antimalarials
+TAFLUPROST,not found,,,,
+TAGRAXOFUSP-ERZS,substance,C000592123,tagraxofusp,@223000,
+TALAZOPARIB TOSYLATE,substance base,C586365,talazoparib,@218898,Poly(ADP-ribose) Polymerase Inhibitors
+TALC,name,D013627,Talc,D01.524.500.850|D01.578.725.500.800|D01.837.725.700.760.535.800,Antiperspirants
+TALIGLUCERASE ALFA,substance,C582473,taliglucerase alfa,@215550,
+TALQUETAMAB-TGVS,substance,C000730985,talquetamab,@323141,
+TAMOXIFEN CITRATE,name,D013629,Tamoxifen,D02.455.426.559.389.150.700.900,"Estrogen Antagonists|Antineoplastic Agents, Hormonal|Selective Estrogen Receptor Modulators|Bone Density Conservation Agents"
+TAMSULOSIN HYDROCHLORIDE,name,D000077409,Tamsulosin,D02.065.884.060.700|D02.065.884.863|D02.455.426.559.389.085.700|D02.886.590.700.090.700|D02.886.590.700.863,Adrenergic alpha-1 Receptor Antagonists|Urological Agents
+TAPENTADOL HYDROCHLORIDE,name,D000077432,Tapentadol,D02.455.426.559.389.657.926,"Analgesics, Opioid|Adrenergic Uptake Inhibitors"
+TAPINAROF,substance,C571829,tapinarof,@207432,Dermatologic Agents
+TARLATAMAB-DLLE,substance,C000722655,AMG 757,@317761,Antineoplastic Agents
+TASIMELTEON,substance,C478745,tasimelteon,@131265,
+TAVABOROLE,substance,C512998,tavaborole,@158735,Antifungal Agents
+TAZAROTENE,not found,,,,
+TAZEMETOSTAT HYDROBROMIDE,substance,C000593333,tazemetostat,@223985,
+TAZOBACTAM SODIUM,name,D000078142,Tazobactam,D02.065.589.099.750.687.750|D02.886.108.750.687.750|D02.886.590.841|D03.633.100.300.750.687.750,Anti-Bacterial Agents|beta-Lactamase Inhibitors
+TBO-FILGRASTIM,name,D000069585,Filgrastim,D09.400.430.775.200.500|D12.644.276.374.410.240.350.500|D12.776.395.240.200.500|D12.776.467.374.410.240.350.500|D23.529.374.410.240.350.500,Hematologic Agents
+TECHNETIUM TC-99M ALBUMIN AGGREGATED KIT,not found,,,,
+TECHNETIUM TC-99M MEDRONATE,name,D013669,Technetium Tc 99m Medronate,D02.691.825.750|D02.705.429.500.885,Radiopharmaceuticals
+TECHNETIUM TC-99M MEDRONATE KIT,not found,,,,
+TECHNETIUM TC-99M OXIDRONATE KIT,not found,,,,
+TECHNETIUM TC-99M PENTETATE KIT,not found,,,,
+TECHNETIUM TC-99M PYROPHOSPHATE KIT,not found,,,,
+TECHNETIUM TC-99M SESTAMIBI KIT,not found,,,,
+TECHNETIUM TC-99M SULFUR COLLOID KIT,not found,,,,
+TECHNETIUM TC-99M TETROFOSMIN KIT,not found,,,,
+TECHNETIUM TC-99M TILMANOCEPT,not found,,,,
+TECHNETIUM TC99M ALBUMIN AGGREGATED,not found,,,,
+TECLISTAMAB-CQYV,substance,C000731928,teclistamab,@323925,"Antineoplastic Agents, Immunological"
+TECOVIRIMAT,substance,C505045,tecovirimat,@151469,Antiviral Agents
+TEDIZOLID PHOSPHATE,substance,C515040,tedizolid phosphate,@160643,Anti-Bacterial Agents
+TEDUGLUTIDE RECOMBINANT,not found,,,,
+TEGASEROD MALEATE,substance,C105050,tegaserod,@87642,Serotonin Receptor Agonists
+TELAVANCIN HYDROCHLORIDE,substance,C487637,telavancin,@136891,Anti-Bacterial Agents
+TELBIVUDINE,name,D000077712,Telbivudine,D03.383.742.680.705.888|D13.570.230.855.888|D13.570.685.705.888,Antiviral Agents|Nucleic Acid Synthesis Inhibitors
+TELMISARTAN,name,D000077333,Telmisartan,D02.455.426.559.389.185.849|D03.633.100.103.791,Antihypertensive Agents|Angiotensin II Type 1 Receptor Blockers
+TELOTRISTAT ETIPRATE,substance,C000592493,telotristat,@223260,
+TEMAZEPAM,name,D013693,Temazepam,D03.633.100.079.080.070.880,Hypnotics and Sedatives|Anti-Anxiety Agents|GABA Modulators
+TEMOZOLOMIDE,name,D000077204,Temozolomide,D02.925.200.500|D03.383.129.308.240.500,"Antineoplastic Agents, Alkylating"
+TEMSIROLIMUS,substance,C401859,temsirolimus,@103403,MTOR Inhibitors
+TENAPANOR HYDROCHLORIDE,substance base,C000599417,tenapanor,@227775,
+TENECTEPLASE,name,D000077785,Tenecteplase,D08.811.277.656.300.760.875.500|D08.811.277.656.959.350.875.500|D12.776.124.125.662.768.500,Fibrinolytic Agents
+TENOFOVIR ALAFENAMIDE FUMARATE,base,D000068698,Tenofovir,D02.705.429.906|D03.633.100.759.138.881,Antiviral Agents|Reverse Transcriptase Inhibitors|Anti-HIV Agents
+TENOFOVIR DISOPROXIL FUMARATE,name,D000068698,Tenofovir,D02.705.429.906|D03.633.100.759.138.881,Antiviral Agents|Reverse Transcriptase Inhibitors|Anti-HIV Agents
+TEPLIZUMAB-MZWV,substance,C502540,teplizumab,@149274,Hypoglycemic Agents
+TEPOTINIB HYDROCHLORIDE,substance base,C000707607,tepotinib,@313965,Antineoplastic Agents
+TEPROTUMUMAB-TRBW,substance,C551399,teprotumumab,@192727,
+TERBINAFINE HYDROCHLORIDE,name,D000077291,Terbinafine,D02.455.426.559.847.638.953|D04.615.638.953,Antifungal Agents|Enzyme Inhibitors
+TERCONAZOLE,substance,C037815,terconazole,@28702,Antifungal Agents
+TERIFLUNOMIDE,substance,C527525,teriflunomide,@172365,"Anti-Inflammatory Agents, Non-Steroidal|Immunosuppressive Agents"
+TERIPARATIDE,name,D019379,Teriparatide,D06.472.699.590.850|D12.644.548.587.850,Bone Density Conservation Agents|Calcium-Regulating Hormones and Agents
+TERIPARATIDE RECOMBINANT HUMAN,not found,,,,
+TESAMORELIN ACETATE,substance base,C479538,tesamorelin,@131687,Growth Substances
+TESTOSTERONE,name,D013739,Testosterone,D04.210.500.054.079.429.824|D06.472.334.851.968.984,Androgens
+TESTOSTERONE CYPIONATE,base,D013739,Testosterone,D04.210.500.054.079.429.824|D06.472.334.851.968.984,Androgens
+TESTOSTERONE ENANTHATE,base,D013739,Testosterone,D04.210.500.054.079.429.824|D06.472.334.851.968.984,Androgens
+TESTOSTERONE UNDECANOATE,substance,C010792,testosterone undecanoate,@6922,Androgens
+TETRABENAZINE,name,D013747,Tetrabenazine,D03.633.100.834.850,Adrenergic Uptake Inhibitors
+TETRACAINE,name,D013748,Tetracaine,D02.241.223.100.050.500.968|D02.455.426.559.389.127.020.937.968,"Anesthetics, Local"
+TETRACAINE HYDROCHLORIDE,base,D013748,Tetracaine,D02.241.223.100.050.500.968|D02.455.426.559.389.127.020.937.968,"Anesthetics, Local"
+TETRACYCLINE,name,D013752,Tetracycline,D02.455.426.559.847.562.900.875|D04.615.562.900.875,Anti-Bacterial Agents|Protein Synthesis Inhibitors
+TETRACYCLINE HYDROCHLORIDE,name,D013752,Tetracycline,D02.455.426.559.847.562.900.875|D04.615.562.900.875,Anti-Bacterial Agents|Protein Synthesis Inhibitors
+TEZACAFTOR,not found,,,,
+TEZEPELUMAB-EKKO,substance,C000622721,tezepelumab,@241847,Anti-Asthmatic Agents
+THALIDOMIDE,name,D013792,Thalidomide,D02.241.223.805.810.800|D03.383.621.808.800|D03.633.100.513.750.750,Immunosuppressive Agents|Leprostatic Agents|Teratogens|Angiogenesis Inhibitors
+THALLOUS CHLORIDE TL-201,not found,,,,
+THIAMINE,name,D013831,Thiamine,D02.886.675.900|D03.383.129.708.900|D03.383.742.795,Vitamin B Complex
+THIAMINE HYDROCHLORIDE,base,D013831,Thiamine,D02.886.675.900|D03.383.129.708.900|D03.383.742.795,Vitamin B Complex
+THIOGUANINE,name,D013866,Thioguanine,D03.633.100.759.854,"Antimetabolites, Antineoplastic"
+THONZONIUM BROMIDE,substance,C000609116,thonzonium bromide,@234216,
+THYROTROPIN ALFA,name,D057073,Thyrotropin Alfa,D06.472.699.631.525.883.374,
+TIAGABINE HYDROCHLORIDE,name,D000078308,Tiagabine,D03.066.566.500|D03.383.621.566.500,Anticonvulsants|GABA Uptake Inhibitors
+TICAGRELOR,name,D000077486,Ticagrelor,D03.633.100.759.590.138.806|D13.570.583.138.806|D13.570.800.096.815,Platelet Aggregation Inhibitors|Purinergic P2Y Receptor Antagonists
+TIGECYCLINE,name,D000078304,Tigecycline,D02.455.426.559.847.562.900.937|D04.615.562.900.937,Anti-Bacterial Agents|Protein Synthesis Inhibitors
+TILDRAKIZUMAB-ASMN,not found,,,,
+TIMOLOL MALEATE,name,D013999,Timolol,D02.033.100.624.915|D02.033.755.624.915|D02.092.063.624.915|D02.886.675.867.768|D03.383.129.708.867.768|D03.383.533.640.775,Adrenergic beta-Antagonists|Anti-Arrhythmia Agents|Antihypertensive Agents
+TINIDAZOLE,name,D014011,Tinidazole,D02.640.672.900|D03.383.129.308.658.900,Alkylating Agents|Anti-Bacterial Agents|Antitrichomonal Agents
+TIOPRONIN,name,D008625,Tiopronin,D02.886.030.896|D12.125.166.896|D12.125.481.700.760,
+TIOTROPIUM BROMIDE,name,D000069447,Tiotropium Bromide,D02.145.074.722.822.887|D03.132.889.601.887|D03.605.084.500.722.822.887|D03.605.869.822.887,Bronchodilator Agents|Parasympatholytics|Cholinergic Antagonists
+TIPIRACIL HYDROCHLORIDE,not found,,,,
+TIPRANAVIR,substance,C107201,tipranavir,@89500,Anti-HIV Agents
+TIRBANIBULIN,substance,C000713668,tirbanibulin,@315463,Enzyme Inhibitors
+TIROFIBAN HYDROCHLORIDE,name,D000077466,Tirofiban,D12.125.072.050.875.875,Fibrinolytic Agents|Platelet Aggregation Inhibitors
+TIRZEPATIDE,name,D000098860,Tirzepatide,D06.472.317.400.001|D06.472.699.275.001|D12.644.400.300.001|D12.644.548.275.001|D12.776.631.650.300.001,Glucagon-Like Peptide-1 Receptor Agonists
+TISLELIZUMAB-JSGR,substance,C000707970,tislelizumab,@314085,"Antineoplastic Agents, Immunological"
+TISOTUMAB VEDOTIN-TFTV,not found,,,,
+TIVOZANIB HYDROCHLORIDE,substance base,C553176,tivozanib,@194145,Protein Kinase Inhibitors
+TIZANIDINE HYDROCHLORIDE,substance,C023754,tizanidine,@16839,"Analgesics|Anticonvulsants|Muscle Relaxants, Central|Parasympatholytics|Adrenergic alpha-2 Receptor Agonists"
+TOBRAMYCIN,name,D014031,Tobramycin,D09.408.051.476.600.800,Anti-Bacterial Agents
+TOBRAMYCIN SULFATE,name,D014031,Tobramycin,D09.408.051.476.600.800,Anti-Bacterial Agents
+TOCILIZUMAB,not found,,,,
+TOCILIZUMAB-AAZG,not found,,,,
+TOCILIZUMAB-ANOH,not found,,,,
+TOCILIZUMAB-BAVI,not found,,,,
+TOCOPHEROL ACETATE,name,D024502,alpha-Tocopherol,D03.383.663.283.909.750.249|D03.633.100.150.909.750.249,Antioxidants|Vitamins
+TOFACITINIB CITRATE,substance,C479163,tofacitinib,@131510,Janus Kinase Inhibitors
+TOLTERODINE TARTRATE,name,D000068737,Tolterodine Tartrate,D02.033.100.624.706.750|D02.033.755.624.706.750|D02.092.063.624.706.800|D02.455.426.559.389.115.900|D02.455.426.559.389.657.239.756,Muscarinic Antagonists|Urological Agents
+TOLVAPTAN,name,D000077602,Tolvaptan,D03.633.100.079.875,Antidiuretic Hormone Receptor Antagonists
+TOPIRAMATE,name,D000077236,Topiramate,D09.947.875.359.250.500|D09.947.875.465.354.500,Anticonvulsants|Hypoglycemic Agents
+TOPOTECAN HYDROCHLORIDE,name,D019772,Topotecan,D03.132.151.850,Topoisomerase I Inhibitors
+TOREMIFENE CITRATE,name,D017312,Toremifene,D02.455.426.559.389.150.700.900.900,"Antineoplastic Agents, Hormonal|Selective Estrogen Receptor Modulators|Bone Density Conservation Agents"
+TORIPALIMAB-TPZI,substance,C000656314,toripalimab,@267198,Immune Checkpoint Inhibitors
+TORSEMIDE,name,D000077786,Torsemide,D02.065.884.891|D02.886.590.700.891|D03.383.725.905,Antihypertensive Agents|Diuretics|Sodium Potassium Chloride Symporter Inhibitors
+TOVORAFENIB,substance,C000626518,tovorafenib,@244456,
+TRABECTEDIN,name,D000077606,Trabectedin,D03.383.246.619|D03.633.100.531.820.781,"Antineoplastic Agents, Alkylating"
+TRALOKINUMAB,substance,C574065,tralokinumab,@209039,Dermatologic Agents
+TRAMADOL HYDROCHLORIDE,name,D014147,Tramadol,D02.033.415.510.500.802|D02.092.668.387.750|D10.289.510.500.802,"Analgesics, Opioid|Narcotics"
+TRAMETINIB,substance,C560077,trametinib,@198922,Antineoplastic Agents|Protein Kinase Inhibitors
+TRAMETINIB DIMETHYL SULFOXIDE,not found,,,,
+TRANDOLAPRIL,substance,C052035,trandolapril,@41485,Angiotensin-Converting Enzyme Inhibitors|Antihypertensive Agents
+TRANEXAMIC ACID,name,D014148,Tranexamic Acid,D02.241.223.268.860,Antifibrinolytic Agents
+TRANYLCYPROMINE SULFATE,name,D014191,Tranylcypromine,D02.092.831.845,Antidepressive Agents|Monoamine Oxidase Inhibitors|Anti-Anxiety Agents
+TRASTUZUMAB,name,D000068878,Trastuzumab,D12.776.124.486.485.114.224.060.875|D12.776.124.790.651.114.224.060.875|D12.776.377.715.548.114.224.200.875,"Antineoplastic Agents, Immunological"
+TRASTUZUMAB-ANNS,not found,,,,
+TRASTUZUMAB-DKST,not found,,,,
+TRASTUZUMAB-DTTB,not found,,,,
+TRASTUZUMAB-PKRB,not found,,,,
+TRASTUZUMAB-QYYP,name,D000068878,Trastuzumab,D12.776.124.486.485.114.224.060.875|D12.776.124.790.651.114.224.060.875|D12.776.377.715.548.114.224.200.875,"Antineoplastic Agents, Immunological"
+TRAVOPROST,name,D000069557,Travoprost,D10.251.355.255.550.775.500.175.500|D23.469.050.175.725.775.500.175.500|D23.469.700.670.175.500,Antihypertensive Agents
+TRAZODONE HYDROCHLORIDE,name,D014196,Trazodone,D03.383.606.900|D03.383.725.791.900,"Anti-Anxiety Agents|Selective Serotonin Reuptake Inhibitors|Antidepressive Agents, Second-Generation"
+TREMELIMUMAB-ACTL,not found,,,,
+TREPROSTINIL,not found,,,,
+TREPROSTINIL DIOLAMINE,substance,C427248,treprostinil,@112948,Antihypertensive Agents
+TRETINOIN,name,D014212,Tretinoin,D02.455.326.271.665.202.495.818.500|D02.455.426.392.368.367.379.249.700.860.500|D02.455.849.131.495.818.800|D02.455.849.291.925.500|D23.767.261.700.780,Antineoplastic Agents|Keratolytic Agents
+TRIAMCINOLONE ACETONIDE,name,D014222,Triamcinolone Acetonide,D04.210.500.745.432.915.715|D04.210.500.908.891.927,Anti-Inflammatory Agents|Glucocorticoids|Immunosuppressive Agents
+TRIAMCINOLONE DIACETATE,substance,C030262,triamcinolone diacetate,@21976,Enzyme Inhibitors
+TRIAMCINOLONE HEXACETONIDE,substance,C005900,triamcinolone hexacetonide,@3132,Anti-Inflammatory Agents
+TRIAMTERENE,name,D014223,Triamterene,D03.633.100.733.900,Diuretics|Epithelial Sodium Channel Blockers
+TRIAZOLAM,name,D014229,Triazolam,D03.633.100.079.080.900,"Adjuvants, Anesthesia|Anti-Anxiety Agents|GABA Modulators"
+TRICLABENDAZOLE,name,D000077682,Triclabendazole,D03.633.100.103.925,Antiplatyhelmintic Agents
+TRIFLURIDINE,name,D014271,Trifluridine,D03.383.742.680.705.900|D13.570.230.855.900|D13.570.685.705.900,Antimetabolites|Antiviral Agents
+TRIHEPTANOIN,substance,C531010,triheptanoin,@175671,
+TRILACICLIB DIHYDROCHLORIDE,substance base,C000708352,trilaciclib,@314159,Protein Kinase Inhibitors
+TRIMETHOBENZAMIDE HYDROCHLORIDE,substance base,C100146,trimethobenzamide,@83327,Antiemetics
+TRIMETHOPRIM,name,D014295,Trimethoprim,D03.383.742.906,"Anti-Infective Agents, Urinary|Antimalarials|Folic Acid Antagonists|Anti-Dyskinesia Agents|Cytochrome P-450 CYP2C8 Inhibitors"
+TRIMETHOPRIM SULFATE,base,D014295,Trimethoprim,D03.383.742.906,"Anti-Infective Agents, Urinary|Antimalarials|Folic Acid Antagonists|Anti-Dyskinesia Agents|Cytochrome P-450 CYP2C8 Inhibitors"
+TRIPTORELIN PAMOATE,name,D017329,Triptorelin Pamoate,D06.472.699.327.740.320.790|D12.644.400.400.740.320.790|D12.644.456.460.800|D12.644.548.365.740.320.790|D12.776.631.650.405.740.320.790,"Luteolytic Agents|Antineoplastic Agents, Hormonal"
+TROFINETIDE,substance,C000656362,trofinetide,@267225,
+TRYPAN BLUE,name,D014343,Trypan Blue,D02.172.975|D02.455.426.559.847.638.555.875|D02.886.645.600.080.050.650.875|D04.615.638.555.875,Coloring Agents
+TUCATINIB,substance,C000705452,tucatinib,@313444,Antineoplastic Agents|Protein Kinase Inhibitors
+UBLITUXIMAB-XIIY,not found,,,,
+UBROGEPANT,substance,C000615620,ubrogepant,@238350,
+ULIPRISTAL ACETATE,substance,C555622,ulipristal acetate,@195878,"Contraceptive Agents, Female|Contraceptive Agents, Hormonal"
+UMECLIDINIUM BROMIDE,substance base,C573971,GSK573719,@208963,
+UPADACITINIB,substance,C000613732,upadacitinib,@236977,Antirheumatic Agents|Janus Kinase Inhibitors
+UREA C-13,not found,,,,
+URIDINE TRIACETATE,substance,C000609666,uridine triacetate,@234617,
+URSODIOL,name,D014580,Ursodeoxycholic Acid,D04.210.500.105.225.272.962|D04.210.500.221.430.342.925,Cholagogues and Choleretics
+USTEKINUMAB,name,D000069549,Ustekinumab,D12.776.124.486.485.114.224.060.937|D12.776.124.790.651.114.224.060.937|D12.776.377.715.548.114.224.200.937,Dermatologic Agents
+USTEKINUMAB-AAUZ,not found,,,,
+USTEKINUMAB-AEKN,not found,,,,
+USTEKINUMAB-AUUB,not found,,,,
+USTEKINUMAB-KFCE,not found,,,,
+USTEKINUMAB-SRLF,not found,,,,
+USTEKINUMAB-STBA,not found,,,,
+USTEKINUMAB-TTWE,not found,,,,
+VABORBACTAM,not found,,,,
+VADADUSTAT,substance,C000624313,vadadustat,@242929,Prolyl-Hydroxylase Inhibitors
+VALACYCLOVIR HYDROCHLORIDE,name,D000077483,Valacyclovir,D03.633.100.759.758.399.454.250.650,Antiviral Agents
+VALBENAZINE TOSYLATE,substance base,C000603978,valbenazine,@230685,
+VALGANCICLOVIR HYDROCHLORIDE,name,D000077562,Valganciclovir,D03.633.100.759.758.399.454.250.300.500,Antiviral Agents
+VALPROATE SODIUM,name,D014635,Valproic Acid,D02.241.081.944.509.900|D10.251.400.895.593.900,Anticonvulsants|Enzyme Inhibitors|GABA Agents|Antimanic Agents
+VALPROIC ACID,name,D014635,Valproic Acid,D02.241.081.944.509.900|D10.251.400.895.593.900,Anticonvulsants|Enzyme Inhibitors|GABA Agents|Antimanic Agents
+VALSARTAN,name,D000068756,Valsartan,D03.383.129.617.850|D12.125.070.950.550|D12.125.142.930.500,Antihypertensive Agents|Angiotensin II Type 1 Receptor Blockers
+VAMOROLONE,substance,C584811,vamorolone,@217636,Anti-Inflammatory Agents
+VANCOMYCIN HYDROCHLORIDE,name,D014640,Vancomycin,D09.400.420.925|D12.644.233.925,Anti-Bacterial Agents
+VANDETANIB,substance,C452423,vandetanib,@120851,
+VANZACAFTOR CALCIUM,not found,,,,
+VARDENAFIL HYDROCHLORIDE,name,D000069058,Vardenafil Dihydrochloride,D03.383.129.308.980|D03.383.606.960,Vasodilator Agents|Phosphodiesterase 5 Inhibitors|Urological Agents
+VARENICLINE TARTRATE,name,D000068580,Varenicline,D03.633.100.079.900|D03.633.100.857.942,Nicotinic Agonists|Smoking Cessation Agents
+VASOPRESSIN,name,D014667,Vasopressins,D06.472.699.631.692.781|D12.644.400.900|D12.644.456.925|D12.644.548.691.692.781|D12.776.631.650.937,Hemostatics|Vasoconstrictor Agents|Antidiuretic Agents
+VEDOLIZUMAB,substance,C543529,vedolizumab,@186042,Gastrointestinal Agents
+VELAGLUCERASE ALFA,substance,C550184,"Velaglucerase alfa, human",@191702,
+VELIGROTUG-VVZE,not found,,,,
+VELPATASVIR,not found,,,,
+VEMURAFENIB,name,D000077484,Vemurafenib,D02.065.884.919|D02.886.590.700.919|D03.633.100.473.936,Antineoplastic Agents|Protein Kinase Inhibitors
+VENETOCLAX,substance,C579720,venetoclax,@213740,Antineoplastic Agents
+VENLAFAXINE BESYLATE,base,D000069470,Venlafaxine Hydrochloride,D02.033.415.510.500.901|D02.092.471.683.948|D02.455.426.392.368.367.318.750|D10.289.510.500.901,"Antidepressive Agents, Second-Generation|Serotonin and Noradrenaline Reuptake Inhibitors"
+VENLAFAXINE HYDROCHLORIDE,name,D000069470,Venlafaxine Hydrochloride,D02.033.415.510.500.901|D02.092.471.683.948|D02.455.426.392.368.367.318.750|D10.289.510.500.901,"Antidepressive Agents, Second-Generation|Serotonin and Noradrenaline Reuptake Inhibitors"
+VERAPAMIL HYDROCHLORIDE,name,D014700,Verapamil,D02.092.471.683.953,Anti-Arrhythmia Agents|Calcium Channel Blockers|Vasodilator Agents
+VERICIGUAT,substance,C000603960,vericiguat,@230667,
+VERTEPORFIN,name,D000077362,Verteporfin,D03.383.129.578.840.500.940|D03.633.400.909.500.940|D04.345.783.500.940,Photosensitizing Agents
+VESTRONIDASE ALFA-VJBK,substance,C000654126,vestronidase alfa,@266671,
+VIBEGRON,substance,C000608232,"N-(4-((5-(hydroxy(phenyl)methyl)pyrrolidin-2-yl)methyl)phenyl)-4-oxo-4,6,7,8-tetrahydropyrrolo(1,2-a)pyrimidine-6-carboxamide",@233617,
+VIGABATRIN,name,D020888,Vigabatrin,D02.241.081.114.500.350.900|D12.125.190.350.900,Anticonvulsants|Enzyme Inhibitors|GABA Agents
+VILANTEROL TRIFENATATE,not found,,,,
+VILAZODONE HYDROCHLORIDE,name,D000069503,Vilazodone Hydrochloride,D03.383.606.980|D03.633.100.127.818|D03.633.100.473.957,Antidepressive Agents|Selective Serotonin Reuptake Inhibitors|Serotonin 5-HT1 Receptor Agonists
+VILOXAZINE HYDROCHLORIDE,name,D014745,Viloxazine,D03.383.533.640.900,"Antidepressive Agents, Second-Generation|Adrenergic Uptake Inhibitors"
+VILTOLARSEN,substance,C000654848,viltolarsen,@266909,
+VINCRISTINE SULFATE,name,D014750,Vincristine,D03.132.436.681.827.817|D03.633.100.473.402.681.827.817|D03.633.100.496.500.500.681.827.817,"Antineoplastic Agents, Phytogenic|Tubulin Modulators"
+VINORELBINE TARTRATE,name,D000077235,Vinorelbine,D03.132.436.681.827.915|D03.633.100.473.402.681.827.915|D03.633.100.496.500.500.681.827.915,"Antineoplastic Agents, Phytogenic|Tubulin Modulators"
+VISMODEGIB,substance,C538724,HhAntag691,@182033,
+VITAMIN A,name,D014801,Vitamin A,D02.455.326.271.665.202.495.818|D02.455.426.392.368.367.379.249.700.860|D02.455.849.131.495.818|D02.455.849.291.925|D23.767.261.700.860,Vitamins
+VITAMIN A PALMITATE,base,D014801,Vitamin A,D02.455.326.271.665.202.495.818|D02.455.426.392.368.367.379.249.700.860|D02.455.849.131.495.818|D02.455.849.291.925|D23.767.261.700.860,Vitamins
+VITAMIN E,name,D014810,Vitamin E,D03.383.663.283.909|D03.633.100.150.909,Antioxidants|Vitamins
+VITAMIN K,name,D014812,Vitamin K,D02.455.426.559.847.638.721.374|D02.455.849.291.523.500|D04.615.638.721.374,Antifibrinolytic Agents|Vitamins
+VOCLOSPORIN,substance,C484071,voclosporin,@134174,
+VONOPRAZAN FUMARATE,substance,C552956,vonoprazan,@193995,
+VORAPAXAR SULFATE,substance base,C530299,vorapaxar,@174990,Platelet Aggregation Inhibitors
+VORASIDENIB,substance,C000716758,vorasidenib,@315949,Enzyme Inhibitors
+VORICONAZOLE,name,D065819,Voriconazole,D03.383.129.799.950,Antifungal Agents|14-alpha Demethylase Inhibitors|Cytochrome P-450 CYP3A Inhibitors
+VORINOSTAT,name,D000077337,Vorinostat,D02.065.199.960|D02.092.146.113.960|D02.092.570.394.690|D02.241.511.372.690,Antineoplastic Agents|Histone Deacetylase Inhibitors
+VORTIOXETINE HYDROBROMIDE,name,D000078784,Vortioxetine,D03.383.606.990,Antidepressive Agents|Anti-Anxiety Agents|Selective Serotonin Reuptake Inhibitors|Serotonin 5-HT1 Receptor Agonists|Serotonin 5-HT3 Receptor Antagonists
+VOSORITIDE,substance,C000632572,vosoritide,@248074,
+VOXELOTOR,substance,C000628792,voxelotor,@246090,Hematologic Agents
+VOXILAPREVIR,not found,,,,
+VUTRISIRAN,substance,C000731927,vutrisiran,@323924,
+WARFARIN SODIUM,name,D014859,Warfarin,D03.383.663.283.446.520.914|D03.633.100.150.446.520.914,Anticoagulants|Rodenticides
+ZALEPLON,not found,,,,
+ZANAMIVIR,name,D053243,Zanamivir,D02.078.370.926|D02.241.081.844.562.668.775|D02.241.511.902.562.668.775|D03.383.663.859|D09.067.687.668.775|D09.811.589.668.775,Antiviral Agents|Enzyme Inhibitors
+ZANIDATAMAB-HRII,substance,C000726995,zanidatamab,@320784,
+ZANUBRUTINIB,substance,C000629551,zanubrutinib,@246530,Antineoplastic Agents|Hematologic Agents|Tyrosine Kinase Inhibitors
+ZAVEGEPANT HYDROCHLORIDE,substance,C584752,zavegepant,@217613,Calcitonin Gene-Related Peptide Receptor Antagonists
+ZENOCUTUZUMAB-ZBCO,substance,C000622746,zenocutuzumab,@241870,
+ZIDOVUDINE,name,D015215,Zidovudine,D03.383.742.680.705.950|D13.570.230.500.950|D13.570.230.855.950|D13.570.685.705.950,Antimetabolites|Reverse Transcriptase Inhibitors|Anti-HIV Agents
+ZILEUTON,not found,,,,
+ZILUCOPLAN SODIUM,substance,C000719268,zilucoplan,@316725,
+ZINC ACETATE,name,D019345,Zinc Acetate,D02.241.081.018.165.750,
+ZINC CHLORIDE,base,D015032,Zinc,D01.268.556.940|D01.268.956.906|D01.552.544.940,Trace Elements
+ZINC OXIDE,name,D015034,Zinc Oxide,D01.650.550.975|D01.975.975,Dermatologic Agents|Sunscreening Agents
+ZINC SULFATE,name,D019287,Zinc Sulfate,D01.875.800.800.850.950|D01.975.987,Astringents
+ZIPRASIDONE HYDROCHLORIDE,substance,C092292,ziprasidone,@76326,Serotonin Antagonists|Antipsychotic Agents|Dopamine Antagonists
+ZIPRASIDONE MESYLATE,not found,,,,
+ZIV-AFLIBERCEPT,substance,C533178,aflibercept,@177430,Angiogenesis Inhibitors
+ZOLBETUXIMAB-CLZB,substance,C585662,zolbetuximab,@218232,
+ZOLEDRONIC ACID,name,D000077211,Zoledronic Acid,D02.705.429.500.942|D03.383.129.308.990,Bone Density Conservation Agents
+ZOLMITRIPTAN,not found,,,,
+ZOLPIDEM TARTRATE,name,D000077334,Zolpidem,D03.383.725.971,"GABA-A Receptor Agonists|Sleep Aids, Pharmaceutical"
+ZONISAMIDE,name,D000078305,Zonisamide,D02.065.884.987|D02.886.590.700.987|D03.383.129.385.825,Anticonvulsants|Calcium Channel Blockers
+ZURANOLONE,substance,C000634505,zuranolone,@248495,Antidepressive Agents

@@ -1,0 +1,7 @@
+jpype1==1.8.1
+numpy==2.6.0
+owlready2==0.51
+PyMuPDF==1.26.6
+pyparsing==3.3.4
+rdflib==7.6.0
+reportlab==4.4.10

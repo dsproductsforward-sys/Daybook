@@ -1,0 +1,18 @@
+{
+ "seed 1": {
+  "scored": 5548,
+  "shared": 4775,
+  "share": 0.8607
+ },
+ "seed 2": {
+  "scored": 5513,
+  "shared": 4760,
+  "share": 0.8634
+ },
+ "seed 3": {
+  "scored": 5535,
+  "shared": 4804,
+  "share": 0.8679
+ },
+ "mean_share": 0.864
+}

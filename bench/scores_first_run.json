@@ -1,0 +1,269 @@
+{
+ "questions": 3029,
+ "cases": 120,
+ "by_system": {
+  "owl": 3029,
+  "sql": 2633,
+  "valid": 2495,
+  "static": 1982
+ },
+ "by_category": {
+  "future-information leakage": {
+   "questions": 240,
+   "owl": 240,
+   "sql": 208,
+   "valid": 208,
+   "static": 143
+  },
+  "delayed publication": {
+   "questions": 288,
+   "owl": 288,
+   "sql": 288,
+   "valid": 217,
+   "static": 191
+  },
+  "retrospective corrections": {
+   "questions": 252,
+   "owl": 252,
+   "sql": 252,
+   "valid": 201,
+   "static": 184
+  },
+  "contradictory records": {
+   "questions": 252,
+   "owl": 252,
+   "sql": 55,
+   "valid": 55,
+   "static": 47
+  },
+  "missing information": {
+   "questions": 240,
+   "owl": 240,
+   "sql": 191,
+   "valid": 191,
+   "static": 161
+  },
+  "ambiguous dates": {
+   "questions": 273,
+   "owl": 273,
+   "sql": 227,
+   "valid": 227,
+   "static": 211
+  },
+  "independent corroboration": {
+   "questions": 288,
+   "owl": 288,
+   "sql": 288,
+   "valid": 288,
+   "static": 229
+  },
+  "duplicate evidence": {
+   "questions": 216,
+   "owl": 216,
+   "sql": 144,
+   "valid": 144,
+   "static": 116
+  },
+  "expired validity": {
+   "questions": 434,
+   "owl": 434,
+   "sql": 434,
+   "valid": 434,
+   "static": 290
+  },
+  "regulatory reversals": {
+   "questions": 546,
+   "owl": 546,
+   "sql": 546,
+   "valid": 530,
+   "static": 410
+  }
+ },
+ "by_expected": {
+  "definite (yes, no, accept)": {
+   "questions": 2633,
+   "owl": 2633,
+   "sql": 2633,
+   "valid": 2495,
+   "static": 1982
+  },
+  "reject": {
+   "questions": 301,
+   "owl": 301,
+   "sql": 0,
+   "valid": 0,
+   "static": 0
+  },
+  "unknown": {
+   "questions": 95,
+   "owl": 95,
+   "sql": 0,
+   "valid": 0,
+   "static": 0
+  }
+ },
+ "misses": {
+  "owl": [],
+  "sql": [
+   "futu-003-q05",
+   "futu-003-q06",
+   "futu-003-q07",
+   "futu-003-q08",
+   "futu-003-q09",
+   "futu-003-q10",
+   "futu-003-q11",
+   "futu-003-q12",
+   "futu-003-q13",
+   "futu-003-q14",
+   "futu-003-q15",
+   "futu-003-q16",
+   "futu-006-q09",
+   "futu-006-q10",
+   "futu-006-q11",
+   "futu-006-q12",
+   "futu-006-q13",
+   "futu-006-q14",
+   "futu-006-q15",
+   "futu-006-q16",
+   "futu-009-q05",
+   "futu-009-q06",
+   "futu-009-q07",
+   "futu-009-q08",
+   "futu-009-q09",
+   "futu-009-q10",
+   "futu-009-q11",
+   "futu-009-q12",
+   "futu-012-q05",
+   "futu-012-q06",
+   "futu-012-q07",
+   "futu-012-q08",
+   "cont-037-q01",
+   "cont-037-q02",
+   "cont-037-q03",
+   "cont-037-q04",
+   "cont-037-q05",
+   "cont-037-q06",
+   "cont-037-q07",
+   "cont-037-q08"
+  ],
+  "valid": [
+   "futu-003-q05",
+   "futu-003-q06",
+   "futu-003-q07",
+   "futu-003-q08",
+   "futu-003-q09",
+   "futu-003-q10",
+   "futu-003-q11",
+   "futu-003-q12",
+   "futu-003-q13",
+   "futu-003-q14",
+   "futu-003-q15",
+   "futu-003-q16",
+   "futu-006-q09",
+   "futu-006-q10",
+   "futu-006-q11",
+   "futu-006-q12",
+   "futu-006-q13",
+   "futu-006-q14",
+   "futu-006-q15",
+   "futu-006-q16",
+   "futu-009-q05",
+   "futu-009-q06",
+   "futu-009-q07",
+   "futu-009-q08",
+   "futu-009-q09",
+   "futu-009-q10",
+   "futu-009-q11",
+   "futu-009-q12",
+   "futu-012-q05",
+   "futu-012-q06",
+   "futu-012-q07",
+   "futu-012-q08",
+   "dela-013-q10",
+   "dela-013-q11",
+   "dela-014-q06",
+   "dela-014-q07",
+   "dela-014-q08",
+   "dela-014-q10",
+   "dela-014-q11",
+   "dela-014-q12"
+  ],
+  "static": [
+   "futu-001-q02",
+   "futu-001-q05",
+   "futu-002-q02",
+   "futu-002-q03",
+   "futu-002-q05",
+   "futu-002-q06",
+   "futu-002-q08",
+   "futu-002-q09",
+   "futu-002-q11",
+   "futu-002-q12",
+   "futu-002-q15",
+   "futu-003-q02",
+   "futu-003-q03",
+   "futu-003-q05",
+   "futu-003-q06",
+   "futu-003-q07",
+   "futu-003-q08",
+   "futu-003-q09",
+   "futu-003-q10",
+   "futu-003-q11",
+   "futu-003-q12",
+   "futu-003-q13",
+   "futu-003-q14",
+   "futu-003-q15",
+   "futu-003-q16",
+   "futu-004-q02",
+   "futu-004-q03",
+   "futu-004-q05",
+   "futu-004-q06",
+   "futu-004-q08",
+   "futu-004-q09",
+   "futu-004-q12",
+   "futu-005-q02",
+   "futu-005-q03",
+   "futu-005-q05",
+   "futu-005-q06",
+   "futu-005-q09",
+   "futu-005-q12",
+   "futu-006-q02",
+   "futu-006-q06"
+  ]
+ },
+ "definite_where_key_is_unknown_or_reject": {
+  "owl": 0,
+  "sql": 396,
+  "valid": 396,
+  "static": 396
+ },
+ "key_counts_by_kind": {
+  "file": {
+   "accept": 680,
+   "reject": 88
+  },
+  "holds": {
+   "reject": 17,
+   "no": 336,
+   "unknown": 21,
+   "yes": 159
+  },
+  "review": {
+   "no": 726,
+   "yes": 382,
+   "reject": 160,
+   "unknown": 64
+  },
+  "supported": {
+   "no": 158,
+   "yes": 34,
+   "reject": 24
+  },
+  "unlisted": {
+   "no": 125,
+   "yes": 33,
+   "reject": 12,
+   "unknown": 10
+  }
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "version": "2.3.0",
+ "sha256": "11836e1175c9d2a352199154e48377ef4795a0c01b80ade88428029b109ba515",
+ "seconds": 1010,
+ "minutes_words": "seventeen",
+ "same": 408,
+ "differ": 0,
+ "cores": 4,
+ "said": "408 expected answers re-derived, 0 differ, on 92 days",
+ "leak_seconds": 1337,
+ "leak_minutes_words": "twenty-two",
+ "leak_same": 7799,
+ "leak_moved": 0,
+ "leak_days": 66,
+ "leak_later_no": 8097,
+ "leak_later_unknown": 1000,
+ "leak_said": "8097 answers about records that did not yet exist for a reader on the day are 'not yet' (no), 1000 unknown, 0 yes\n7799 answers unchanged, 0 moved, with the future removed on 66 days"
+}

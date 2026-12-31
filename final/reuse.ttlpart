@@ -1,0 +1,41 @@
+
+# v0.9.0 · Alignment and tightening, added for the final edition.
+# Biolink Model class names checked against biolink-model 4.6.0.
+# MeSH descriptors checked at the National Library of Medicine on December 31, 2026.
+bl:Drug a owl:Class .
+bl:Study a owl:Class .
+bl:DiseaseOrPhenotypicFeature a owl:Class .
+bl:InformationContentEntity a owl:Class .
+:Drug rdfs:subClassOf bl:Drug .
+:Trial rdfs:subClassOf bl:Study .
+:Endpoint rdfs:subClassOf bl:DiseaseOrPhenotypicFeature .
+:Finding rdfs:subClassOf bl:InformationContentEntity .
+skos:exactMatch a owl:AnnotationProperty .
+:rosiglitazone skos:exactMatch mesh:D000077154 .
+:canagliflozin skos:exactMatch mesh:D000068896 .
+:limbLoss skos:closeMatch mesh:D000671 ;
+  rdfs:comment "Recorded as a clinical outcome of treatment. The MeSH term names the procedure, so the link is close, not exact." .
+
+# The basic kinds of record cannot overlap.
+[] a owl:AllDisjointClasses ; owl:members ( :Drug :Trial :Endpoint :Finding :Entry :Approval :Day ) .
+
+# A later version of an entry. Support that became public later belongs to the later version,
+# so the earlier entry never cites evidence from its own future.
+:revisionOf a owl:ObjectProperty ; rdfs:domain :Entry ; rdfs:range :Entry ;
+  rdfs:label "revision of" .
+:warning14 a owl:NamedIndividual, :Entry ; :entryOn :d14 ; :aboutDrug :rosiglitazone ;
+  :reliesOn :boxBasis, :hfReport ; :revisionOf :warning ;
+  rdfs:label "B — heart failure warning, version of May 2014" ;
+  owl:differentFrom :warning, :access .
+
+:isoDay rdfs:comment "ISO 8601 calendar day as a string. xsd:date is outside the OWL 2 datatype map. Order is carried by time:before and checked against these strings before reasoning." .
+
+:Drug rdfs:label "Drug" . :Trial rdfs:label "Trial" . :Endpoint rdfs:label "Outcome" .
+:Finding rdfs:label "Finding" . :Entry rdfs:label "Committee entry" . :Change rdfs:label "Change notice" .
+:Approval rdfs:label "Approval" . :Day rdfs:label "Day" . :Cutoff rdfs:label "Selected day" .
+:ReviewByCutoff rdfs:label "Review triggered by the selected day" .
+:EffectiveByCutoff rdfs:label "Approval effective on or before the selected day" .
+:InPeriod rdfs:label "Day on or before the selected day" .
+
+<urn:uuid:a30f19d8-01d1-4c3f-8472-50c89c549a76> <http://purl.org/dc/terms/creator> "Patrick Durkin" .
+<http://purl.org/dc/terms/creator> a owl:AnnotationProperty .

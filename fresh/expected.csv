@@ -1,0 +1,53 @@
+cutoff,entry,answer,because
+2011-07-22,entryBox,no review,
+2011-07-22,entryNps,no review,
+2011-07-22,entryCv,no review,
+2011-07-22,entryRems,no review,
+2012-01-19,entryBox,no review,
+2012-01-19,entryNps,no review,
+2012-01-19,entryCv,no review,
+2012-01-19,entryRems,no review,
+2012-01-20,entryBox,no review,
+2012-01-20,entryNps,no review,
+2012-01-20,entryCv,review,n1
+2012-01-20,entryRems,no review,
+2012-12-10,entryBox,no review,
+2012-12-10,entryNps,no review,
+2012-12-10,entryCv,review,n1
+2012-12-10,entryRems,no review,
+2012-12-11,entryBox,no review,
+2012-12-11,entryNps,no review,
+2012-12-11,entryCv,review,n1;n2
+2012-12-11,entryRems,no review,
+2014-09-18,entryBox,no review,
+2014-09-18,entryNps,no review,
+2014-09-18,entryCv,review,n1;n2
+2014-09-18,entryRems,no review,
+2014-09-19,entryBox,no review,
+2014-09-19,entryNps,review,n3
+2014-09-19,entryCv,review,n1;n2
+2014-09-19,entryRems,no review,
+2015-03-08,entryBox,no review,
+2015-03-08,entryNps,review,n3
+2015-03-08,entryCv,review,n1;n2
+2015-03-08,entryRems,no review,
+2015-03-09,entryBox,no review,
+2015-03-09,entryNps,review,n3;n5
+2015-03-09,entryCv,review,n1;n2
+2015-03-09,entryRems,no review,
+2016-12-15,entryBox,no review,
+2016-12-15,entryNps,review,n3;n5
+2016-12-15,entryCv,review,n1;n2
+2016-12-15,entryRems,no review,
+2016-12-16,entryBox,review,n6
+2016-12-16,entryNps,review,n3;n5;n7
+2016-12-16,entryCv,review,n1;n2
+2016-12-16,entryRems,review,n8
+2018-05-31,entryBox,review,n6
+2018-05-31,entryNps,review,n3;n5;n7
+2018-05-31,entryCv,review,n1;n2
+2018-05-31,entryRems,review,n8
+2018-06-01,entryBox,review,n6
+2018-06-01,entryNps,review,n3;n5;n7
+2018-06-01,entryCv,review,n1;n2;n9
+2018-06-01,entryRems,review,n8

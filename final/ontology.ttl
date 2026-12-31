@@ -1,0 +1,1061 @@
+@prefix : <urn:uuid:a30f19d8-01d1-4c3f-8472-50c89c549a76#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix time: <http://www.w3.org/2006/time#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix obo: <http://purl.obolibrary.org/obo/> .
+@prefix mesh: <http://id.nlm.nih.gov/mesh/> .
+@prefix bl: <https://w3id.org/biolink/vocab/> .
+
+# This file carries three Python scripts as text. To take them out (needs Python 3 and: pip install rdflib owlready2):
+#   python -c "import rdflib,sys; g=rdflib.Graph().parse(sys.argv[1]); [open(f,'w',encoding='utf8').write(str(next(g.objects(None,rdflib.URIRef('urn:uuid:a30f19d8-01d1-4c3f-8472-50c89c549a76#'+p))))) for p,f in (('selfCheck','selfcheck.py'),('buildScript','rebuild.py'),('leakTest','leaktest.py'))]" {{NAME}}.ttl
+# Then:  python selfcheck.py {{NAME}}.ttl      (every expected answer, under HermiT)
+#        python leaktest.py {{NAME}}.ttl       (the future removed on every real day)
+#        python rebuild.py {{NAME}}.ttl OUT.ttl   (the builder: OUT.ttl holds the same triples)
+# Written and tested with Python 3.13, rdflib 7.6.0, owlready2 0.51 (which brings HermiT 1.3.8) and Java 21.
+
+<urn:uuid:a30f19d8-01d1-4c3f-8472-50c89c549a76> a owl:Ontology ;
+  owl:versionInfo "{{VERSION}}" ;
+  dct:title "{{NAME}}: dated drug-safety records for replay on any past day" ;
+  dct:creator "Patrick Durkin" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dct:description "OWL 2 DL, Turtle, no imports. A record can carry up to three days: the day it became public, the day it took effect and the day a source first showed it. A day the sources do not give is left out or bounded, never assumed. Mark exactly one :Day as the :Cutoff (the selected day) and classify. Answer classes come in three views, marked with :view. KNOWN: what the records shown by that day support. IN EFFECT: what was legally true that day, as this file now knows it. LOOKING BACK: the gap between the two, which no reader could see on the day. Each question has a proven-yes class and a proven-no class; an individual in neither is unknown." ;
+  rdfs:comment "Review flags describe historical triggers in illustrative committee entries. They are not outstanding tasks and not clinical advice. Real records were curated by AI agents from the cited public documents, or loaded by script from FDA's feed where marked, and are not independently validated by a human expert." .
+
+# ---------------------------------------------------------------------------------------------
+# 1. Terms reused from other vocabularies, declared here so the file has no remote import.
+#    Checked in the source files: OWL-Time; PROV-O; IAO 2026-03-30; SEPIO 2023-06-13; ECO 2026-12-15;
+#    HP 2026-12-09; Biolink Model 4.6.0.
+# ---------------------------------------------------------------------------------------------
+skos:closeMatch a owl:AnnotationProperty . skos:exactMatch a owl:AnnotationProperty .
+dct:source a owl:AnnotationProperty . dct:creator a owl:AnnotationProperty .
+dct:license a owl:AnnotationProperty .
+dct:title a owl:AnnotationProperty . dct:description a owl:AnnotationProperty . dct:date a owl:AnnotationProperty .
+bl:agent_type a owl:AnnotationProperty ; rdfs:label "agent type" . bl:knowledge_level a owl:AnnotationProperty ; rdfs:label "knowledge level" ;
+  rdfs:comment "Biolink declares knowledge_level and agent_type on its Association class, as object properties whose values are IRIs. A statement about one link is carried here as an annotation on that link's axiom, the nearest thing OWL 2 DL offers, so the two are annotation properties in this file; their values are Biolink's own value IRIs." .
+bl:has_active_ingredient a owl:ObjectProperty ; rdfs:label "has active ingredient" ;
+  rdfs:comment "Biolink's object property from a drug to an active ingredient. Seventeen of the 18 real products in this file point to one record per ingredient: FDA's substance record (UNII) for it, as the product's own label on DailyMed prints it. Opsynvi and the invented medicines have no ingredient record. The RxNorm, ChEBI and MeSH identifiers of the same substance hang on that record as exact matches. Two products that point to the same record are joined by the reasoner (section 4c)." .
+bl:ChemicalEntity a owl:Class ; rdfs:label "chemical entity" .
+bl:MolecularEntity a owl:Class ; rdfs:subClassOf bl:ChemicalEntity ; rdfs:label "molecular entity" .
+bl:ChemicalMixture a owl:Class ; rdfs:subClassOf bl:ChemicalEntity ; rdfs:label "chemical mixture" ;
+  rdfs:comment "Biolink gives molecular entity as the range of has_active_ingredient. One ingredient here, synthetic conjugated estrogens B, is a mixture, so its record is typed chemical mixture and this file states no range." .
+time:Instant a owl:Class . time:ProperInterval a owl:Class .
+time:before a owl:ObjectProperty . time:hasTime a owl:ObjectProperty .
+time:hasBeginning a owl:ObjectProperty . time:hasEnd a owl:ObjectProperty .
+prov:Entity a owl:Class . prov:wasRevisionOf a owl:ObjectProperty . prov:wasDerivedFrom a owl:ObjectProperty .
+prov:alternateOf a owl:ObjectProperty .
+obo:IAO_0000030 a owl:Class ; rdfs:label "information content entity" .
+obo:IAO_0000310 a owl:Class ; rdfs:label "document" .
+bl:Drug a owl:Class . bl:Study a owl:Class . bl:DiseaseOrPhenotypicFeature a owl:Class .
+bl:InformationContentEntity a owl:Class .
+
+:view a owl:AnnotationProperty ; rdfs:label "view" ;
+  rdfs:comment "Which reading of time an answer class gives. 'known': what the records public and shown by the selected day support. The answer is the same in a copy of the file from which every record that arrived later has been removed and the closing statements rewritten. 'in effect': what was in force that day, from every record signed by that day, whether or not anyone could yet see it. For every state and entry the answer is the same in a copy from which every record dated later has been removed, a state whose end came later being held there as having no recorded end. An approval record that a later letter corrects is never counted as in effect, which is hindsight: the class EffectiveByCutoff is outside this promise. The script in :leakTest runs both removals. 'looking back': needs a record that arrived after the selected day, so on the day itself the answer is unknown. 'helper': used inside proofs; some helpers place a record after the selected day or ask whether the file holds any correction at all." .
+:quote a owl:AnnotationProperty ; rdfs:label "supporting passage" ;
+  rdfs:comment "Words copied from the cited document that justify one link. dct:date beside it gives the date of the document quoted." .
+:keyed a owl:AnnotationProperty ; rdfs:label "expected answer" ;
+  rdfs:comment "An answer this file expects of a reasoner: a day, a question and yes, no or unknown. Select the day and classify. review: yes :ReviewByCutoff, no :NoTriggerByCutoff. holds: yes :HoldsAtCutoff, no :ExpiredByCutoff or :NotYetBegun. stale: yes :DescribesEndedState, no :DescribesLiveState. ahead: yes :AnnouncedAhead, no :NotAnnouncedAhead. silent: yes :ChangedUnannounced, no :NotChangedUnannounced. unlisted: yes :EffectiveUnrecorded, no :NotYetEffective or :ListedByCutoff. standing: yes :StandingRecord, no :SupersededRecord or :NotYetRecorded. supported: yes :StillSupported, no :NotSupported. shown: yes :ShownInForce, no :ShownEnded or :ShownNotBegun. outdated: yes :DescribesShownEnded, no :DescribesShownLive. quiet: yes :ShownUnannounced, no :NotShownUnannounced. waiting: yes :WaitingByCutoff, no :SettledByCutoff. ingredient: yes :SameIngredientRevised, no :NoSameIngredientRevised. unknown means the reasoner proves neither. These are annotations: a reasoner ignores them. The script in :selfCheck re-derives every one." .
+:selfCheck a owl:AnnotationProperty ; rdfs:label "self-check script" ;
+  rdfs:comment "A short Python program, carried as text, that re-derives every :keyed answer in this file with HermiT." .
+:leakTest a owl:AnnotationProperty ; rdfs:label "future-removal script" ;
+  rdfs:comment "A short Python program, carried as text, that removes the future from this file twice on every real day that carries an expected answer, classifies each copy with HermiT, and reports any answer that differs from the whole file's. It uses the same functions as the build script." .
+:buildScript a owl:AnnotationProperty ; rdfs:label "build script" ;
+  rdfs:comment "A short Python program, carried as text, that rewrites the order of days, the closed lists, the integrity statements and each listing delay after a record is added or changed by hand. It is the code the build of this file runs." .
+:sealed a owl:AnnotationProperty ; rdfs:label "seal" ;
+  rdfs:comment "A SHA-256 fingerprint of every plain statement in this file, written by the build. The file's own tests recompute it before they answer. If a record has been added or changed by hand and the builder not run again, they stop and say so: OWL alone cannot refuse a hand-added notice that carries no day." .
+:dataKind a owl:AnnotationProperty ; rdfs:label "kind of record" ;
+  rdfs:comment "Where a record came from. 'FDA feed, loaded by script' marks rows taken unchanged from FDA's Safety-related Labeling Changes database. Records without this mark were curated by AI agents from the cited public documents." .
+:evidenceType a owl:AnnotationProperty ; rdfs:label "evidence type" ;
+  rdfs:comment "Evidence and Conclusion Ontology class for a finding. ECO has no term for a pooled analysis or a regulatory determination, so only two types are used." .
+:activeMoiety a owl:AnnotationProperty ; rdfs:label "active moiety" ;
+  rdfs:comment "Identifier of the base compound, used when the ingredient is a salt or ester and the outside vocabulary lists only the base. The ingredient itself is given with bl:has_active_ingredient. Both point into RxNorm, ChEBI, MeSH and FDA's UNII list, written as the Biolink Model writes them." .
+:sourceConflict a owl:AnnotationProperty ; rdfs:label "conflict between sources" ;
+  rdfs:comment "Plain statement of a disagreement between two public sources about this record, and which one the file follows." .
+
+# ---------------------------------------------------------------------------------------------
+# 2. Days and their order. A day is a named marker; order is carried by time:before.
+# ---------------------------------------------------------------------------------------------
+:Day a owl:Class ; rdfs:subClassOf time:Instant ; rdfs:label "Day" ;
+  rdfs:comment "Calendar marker at day precision. No time of day is asserted. End of day counts: a record dated on the selected day is available on it. OWL-Time lets an instant be placed to the day (time:inXSDDate); xsd:date is outside the OWL 2 datatype map, so the position is kept in :isoDay." .
+:isoDay a owl:DatatypeProperty, owl:FunctionalProperty ; rdfs:domain :Day ; rdfs:range xsd:string ; rdfs:label "ISO day" ;
+  rdfs:comment "ISO 8601 calendar day as a string. xsd:date is outside the OWL 2 datatype map. Order is carried by time:before, which the build writes from these strings and checks against them before reasoning." .
+:earlier a owl:ObjectProperty, owl:TransitiveProperty ; rdfs:label "earlier than" ;
+  rdfs:comment "Strict order of days, closed under transitivity. OWL 2 DL does not allow a transitive property to be declared irreflexive, so the build writes one statement per day saying that the day is not earlier than itself (section 15): an order that loops makes the file inconsistent." .
+time:before rdfs:subPropertyOf :earlier .
+:later a owl:ObjectProperty ; owl:inverseOf :earlier ; rdfs:label "later than" .
+:notBefore a owl:ObjectProperty ; rdfs:domain :Day ; rdfs:range :Day ; rdfs:label "not before" ;
+  rdfs:comment "Earliest possible day of a day known only within limits. Such a day carries no ISO day." .
+:notAfter a owl:ObjectProperty ; rdfs:domain :Day ; rdfs:range :Day ; rdfs:label "not after" ;
+  rdfs:comment "Latest possible day of a day known only within limits." .
+
+# The selected day, and where every other day stands against it: on or before, after, or unplaced.
+:Cutoff a owl:Class ; rdfs:subClassOf :Day ; rdfs:label "Selected day" ;
+  rdfs:comment "The one day the questions are asked about. Exactly one per copy of the file." .
+:InPeriod a owl:Class ; rdfs:label "Day on or before the selected day" .
+:AfterCutoff a owl:Class ; rdfs:label "Day after the selected day" ; owl:disjointWith :InPeriod ;
+  rdfs:comment "Proven later than the selected day. Disjoint from InPeriod, so an order that loops through the selected day is inconsistent." .
+:Cutoff rdfs:subClassOf :InPeriod .
+[ a owl:Restriction ; owl:onProperty :earlier ; owl:someValuesFrom :Cutoff ] rdfs:subClassOf :InPeriod .
+[ a owl:Restriction ; owl:onProperty :later ; owl:someValuesFrom :Cutoff ] rdfs:subClassOf :AfterCutoff .
+[ a owl:Restriction ; owl:onProperty :notAfter ; owl:someValuesFrom :InPeriod ] rdfs:subClassOf :InPeriod .
+[ a owl:Restriction ; owl:onProperty :notBefore ; owl:someValuesFrom :AfterCutoff ] rdfs:subClassOf :AfterCutoff .
+# Every selected day marks the same query. Inverse functionality forces two selected days to be one day,
+# which two different ISO strings forbid: a file with two selected days is inconsistent.
+:currentQuery a owl:NamedIndividual ; rdfs:label "the question being asked" .
+:marksQuery a owl:ObjectProperty, owl:InverseFunctionalProperty ; rdfs:label "marks query" .
+:Cutoff rdfs:subClassOf [ a owl:Restriction ; owl:onProperty :marksQuery ; owl:hasValue :currentQuery ] .
+
+# ---------------------------------------------------------------------------------------------
+# 3. What the file holds.
+# ---------------------------------------------------------------------------------------------
+:Drug a owl:Class ; rdfs:subClassOf bl:Drug ; rdfs:label "Drug" ; rdfs:comment "Drug or drug product under regulatory review." .
+:Trial a owl:Class ; rdfs:subClassOf bl:Study ; rdfs:label "Trial" ;
+  rdfs:comment "Study shared across analyses of its participants. Two findings of one trial are not independent." .
+:Endpoint a owl:Class ; rdfs:subClassOf bl:DiseaseOrPhenotypicFeature ; rdfs:label "Outcome" ;
+  rdfs:comment "Clinical outcome assessed separately." .
+:Finding a owl:Class ; rdfs:subClassOf bl:InformationContentEntity, prov:Entity, obo:IAO_0000030 ; rdfs:label "Finding" ;
+  rdfs:comment "One outcome-specific observation, assessment or label statement, with the day it became public." .
+:Entry a owl:Class ; rdfs:subClassOf prov:Entity, obo:IAO_0000030 ; rdfs:label "Committee entry" ;
+  skos:closeMatch obo:SEPIO_0000001 ;
+  rdfs:comment "Illustrative line of a formulary committee record, with the findings it rests on." .
+:Record a owl:Class ; rdfs:subClassOf prov:Entity, obo:IAO_0000310 ; rdfs:label "Regulatory record" ;
+  rdfs:comment "A dated regulatory document held in the file: a public notice, a signed approval letter, or a database row that reports an approval. A record is a document, not the act it reports; its label names the act the document reports." .
+:Change a owl:Class ; rdfs:subClassOf :Record, [ a owl:Restriction ; owl:onProperty :corrects ; owl:allValuesFrom :Change ] ;
+  rdfs:label "Public notice" ;
+  rdfs:comment "Public announcement by the regulator. Where it changes the regulator's view of a specific finding, the link is :revises; an announcement kept only as background has none." .
+:Approval a owl:Class ; rdfs:subClassOf :Record ; owl:disjointWith :Change ; rdfs:label "Approval" ;
+  rdfs:comment "Record of an approval: the signed letter, or a database row that reports it. The approval takes effect on its signature day, which can differ from the day anyone outside could see it." ;
+  rdfs:subClassOf [ a owl:Restriction ; owl:onProperty :corrects ; owl:allValuesFrom :Approval ] .
+:ReportAppearance a owl:Class ; rdfs:subClassOf obo:IAO_0000310 ; rdfs:label "Appearance of a report" ;
+  rdfs:comment "A dated appearance of a report, online or in print. Several appearances may present one finding; they do not make it two findings." .
+:State a owl:Class ; rdfs:label "Regulatory state" ;
+  rdfs:comment "A status that holds over an interval of days, such as a boxed warning being present. Its interval is given with OWL-Time through time:hasTime. Where the file holds the approval that began or ended it, one statement per state (section 15) ties the first or last day of the interval to that approval's signature day: move one without the other and the file is inconsistent." .
+:Span a owl:Class ; rdfs:subClassOf time:ProperInterval ; rdfs:label "Validity interval" ;
+  rdfs:subClassOf [ a owl:Restriction ; owl:onProperty time:hasBeginning ; owl:maxCardinality "1"^^xsd:nonNegativeInteger ],
+    [ a owl:Restriction ; owl:onProperty time:hasEnd ; owl:maxCardinality "1"^^xsd:nonNegativeInteger ] ;
+  rdfs:comment "The interval over which a state holds: from its first day up to, not including, its end day." .
+:StatusLine a owl:Class ; rdfs:label "Status line" ;
+  rdfs:comment "One thing that has exactly one status at a time, such as the box on one label or one access program." .
+[] a owl:AllDisjointClasses ; owl:members ( :Drug :Trial :Endpoint :Finding :Entry :Change :Approval :ReportAppearance
+  :State :Span :StatusLine :Day ) .
+
+# The days a thing can carry. One day of each kind: two different days of one kind make the file inconsistent.
+:publicOn a owl:ObjectProperty, owl:FunctionalProperty ; rdfs:range :Day ; rdfs:label "public on" ;
+  skos:closeMatch bl:creation_date ; rdfs:comment "The day a finding or notice became public. A finding read from a label or an approval letter (statedIn) takes the day the source showed that approval, not its signature day: what was signed and not yet shown is not yet known. One statement per such finding, written by the build, refuses an earlier public day." .
+:effectiveOn a owl:ObjectProperty, owl:FunctionalProperty ; rdfs:domain :Approval ; rdfs:range :Day ; rdfs:label "effective on" ;
+  rdfs:comment "The day a signed approval took effect: its signature day." .
+:recordedOn a owl:ObjectProperty, owl:FunctionalProperty ; rdfs:domain :Record ; rdfs:range :Day ; rdfs:label "recorded on" ;
+  skos:closeMatch bl:update_date ;
+  rdfs:comment "Record time: the day a source first showed this record. For a notice, the day it was published. For a database row loaded by script, the day FDA's Safety-related Labeling Changes database gives as 'Database Updated'. For a signed letter, the document date that the Drugs@FDA data file gives for the letter. FDA defines neither field. The Drugs@FDA date is later than the action date for about 98 in 100 supplement letters (median two to three days; our count from the data file of December 29, 2026), so it behaves as a posting day and is used as one here. The same table's date for a label file is not used: one label row in these histories is dated the day before its approval (Avandia, May 17, 2011). For a label as DailyMed publishes it, DailyMed's Published date, which the National Library of Medicine defines as the date a label is published on DailyMed for public view: the one day here that its source defines. Kept apart from the public day and the effective day." .
+:sameActAs a owl:ObjectProperty ; rdfs:subPropertyOf prov:alternateOf ; rdfs:domain :Approval ; rdfs:range :Approval ; rdfs:label "same approval as" ;
+  rdfs:comment "Another dated record of one approval, from a different public source: FDA's letter, a database row, a page on FDA's site, or the label as DailyMed publishes it. Each record keeps its own shown day and names its source. A state names every such record it has, so what was shown counts from the earliest, and 'not yet shown' is proven only when none had been shown." .
+:entryOn a owl:ObjectProperty, owl:FunctionalProperty ; rdfs:domain :Entry ; rdfs:range :Day ; rdfs:label "opened on" ;
+  rdfs:comment "First day of an illustrative committee entry." .
+
+# Links between things.
+:aboutDrug a owl:ObjectProperty ; rdfs:range :Drug ; rdfs:label "about drug" .
+:endpoint a owl:ObjectProperty ; rdfs:domain :Finding ; rdfs:range :Endpoint ; rdfs:label "outcome" .
+:fromTrial a owl:ObjectProperty ; rdfs:domain :Finding ; rdfs:range :Trial ; rdfs:label "from trial" .
+:reliesOn a owl:ObjectProperty ; rdfs:domain :Entry ; rdfs:range :Finding ; rdfs:label "relies on" ;
+  rdfs:subPropertyOf prov:wasDerivedFrom ; skos:closeMatch obo:SEPIO_0000440 ;
+  rdfs:comment "The finding a committee entry rests on. An entry is reopened only through a finding it relies on." .
+:revises a owl:ObjectProperty ; rdfs:domain :Change ; rdfs:range :Finding ; owl:inverseOf :revisedBy ; rdfs:label "revises" ;
+  rdfs:comment "The specific finding a public notice changes the regulator's view of. Curated, with the supporting passage on the link." .
+:revisedBy a owl:ObjectProperty ; rdfs:label "revised by" .
+:triggeredBy a owl:ObjectProperty ; owl:propertyChainAxiom ( :reliesOn :revisedBy ) ; rdfs:label "triggered by" ;
+  rdfs:comment "Derived: an entry is triggered by a notice that revises a finding it relies on." .
+:statedIn a owl:ObjectProperty ; rdfs:domain :Finding ; rdfs:range :Approval ; rdfs:label "stated in" ;
+  rdfs:comment "The approval whose letter or label states this finding. The finding is not public before that approval is shown." .
+:informedBy a owl:ObjectProperty ; rdfs:range :Finding ; rdfs:label "informed by" ;
+  rdfs:comment "Evidence a notice cites. It does not reopen entries that rely on that evidence." .
+:implements a owl:ObjectProperty ; rdfs:domain :Approval ; rdfs:range :Change ; rdfs:label "carries out" ;
+  rdfs:comment "The approval that puts into effect the change a notice announces. The two can come in either order: an approval can be signed before the notice that tells the public about it." .
+:corrects a owl:ObjectProperty, owl:AsymmetricProperty, owl:IrreflexiveProperty ; rdfs:domain :Record ; rdfs:range :Record ; rdfs:label "corrects" ;
+  rdfs:subPropertyOf prov:alternateOf ; owl:inverseOf :correctedBy ;
+  rdfs:comment "Another record of the same notice or approval that replaces an earlier, mistaken record: a corrected database row, or a signed letter that disagrees with a row. Different from revises, where the regulator changed its view. Both records stay in the file. In PROV terms the two are alternate records of one act; the later one need not be derived from the earlier, so prov:wasRevisionOf is not claimed. A notice is corrected only by a notice and an approval only by an approval; no record corrects itself, and two records cannot correct each other." .
+:correctedBy a owl:ObjectProperty ; rdfs:label "corrected by" .
+:revisionOf a owl:ObjectProperty ; rdfs:domain :Entry ; rdfs:range :Entry ; rdfs:label "later version of" ;
+  rdfs:subPropertyOf prov:wasRevisionOf ;
+  rdfs:comment "A later version of an entry. Support that became public later belongs to the later version, so the earlier entry never cites evidence from its own future." .
+:historicalContext a owl:ObjectProperty ; rdfs:label "historical context" ;
+  rdfs:comment "Related earlier record, without asserting causation or an independent cohort." .
+:presents a owl:ObjectProperty ; rdfs:domain :ReportAppearance ; rdfs:range :Finding ; rdfs:label "presents" .
+:independentOf a owl:ObjectProperty, owl:SymmetricProperty, owl:IrreflexiveProperty ;
+  rdfs:domain :Finding ; rdfs:range :Finding ; rdfs:label "independent of" ;
+  rdfs:comment "Curated statement that two findings come from separate studies. One rule per trial, written when the file is built, makes the statement inconsistent for two findings of the same trial." .
+:describes a owl:ObjectProperty, owl:FunctionalProperty ; rdfs:domain :Entry ; rdfs:range :State ; rdfs:label "describes" ;
+  rdfs:comment "The state whose status a committee entry writes down." .
+:onLine a owl:ObjectProperty, owl:FunctionalProperty ; rdfs:domain :State ; rdfs:range :StatusLine ; rdfs:label "on line" ;
+  owl:inverseOf :hasState .
+:hasState a owl:ObjectProperty ; rdfs:label "has state" .
+:status a owl:DatatypeProperty ; rdfs:domain :State ; rdfs:range xsd:string ; rdfs:label "status" .
+# A state names only records that stand uncorrected: a state that begins or ends with a corrected record is refused.
+:beganWith a owl:ObjectProperty ; rdfs:domain :State ; rdfs:range :Approval, :CurrentRecord ; rdfs:label "began with" .
+:endedWith a owl:ObjectProperty ; rdfs:domain :State ; rdfs:range :Approval, :CurrentRecord ; rdfs:label "ended with" .
+:knownFrom a owl:ObjectProperty ; rdfs:domain :State ; rdfs:range :Approval ; rdfs:label "known from" ;
+  rdfs:comment "For a state whose first day the file does not hold: the earliest approval in this file whose label shows the state. The state counts as shown from the day that approval was shown, and not before. Before that day the file cannot say whether a reader could see it: unknown. The build closes the list for each state." .
+:State rdfs:subClassOf [ a owl:Restriction ; owl:onProperty time:hasTime ; owl:allValuesFrom :Span ],
+  [ a owl:Restriction ; owl:onProperty time:hasTime ; owl:maxCardinality "1"^^xsd:nonNegativeInteger ] .
+:begins a owl:ObjectProperty ; owl:propertyChainAxiom ( time:hasTime time:hasBeginning ) ; rdfs:label "begins on" ;
+  rdfs:comment "Derived: the first day of a state's validity interval." .
+:ends a owl:ObjectProperty ; owl:propertyChainAxiom ( time:hasTime time:hasEnd ) ; rdfs:label "ends on" ;
+  rdfs:comment "Derived: the first day a state no longer holds." .
+:OpenEnded a owl:Class ; rdfs:label "State with no end in this file" ;
+  rdfs:subClassOf :State, [ a owl:Restriction ; owl:onProperty :ends ; owl:allValuesFrom owl:Nothing ] ;
+  rdfs:comment "Closure statement: the file says no end has been recorded. Asserting an end as well is a contradiction." .
+:daysToListing a owl:DatatypeProperty, owl:FunctionalProperty ; rdfs:domain :Approval ; rdfs:range xsd:integer ;
+  rdfs:label "days from signature to listing" ;
+  rdfs:comment "Whole days from the effective day to the recorded day. Written by the build from the two ISO days, for every approval that carries both." .
+:labelPlacement a owl:DatatypeProperty ; rdfs:domain :Approval ; rdfs:range xsd:string ; rdfs:label "box status in this approval" .
+
+# ---------------------------------------------------------------------------------------------
+# 4. KNOWN on the selected day. These classes use only records public and shown by that day.
+# ---------------------------------------------------------------------------------------------
+:PublicByCutoff a owl:Class ; rdfs:label "Public by the selected day" ; :view "known" ;
+  owl:equivalentClass [ a owl:Restriction ; owl:onProperty :publicOn ; owl:someValuesFrom :InPeriod ] .
+:NotYetPublic a owl:Class ; rdfs:label "Proven not public until after the selected day" ; :view "helper" ;
+  rdfs:comment "What a dated export has to leave out." ;
+  owl:equivalentClass [ a owl:Restriction ; owl:onProperty :publicOn ; owl:someValuesFrom :AfterCutoff ] .
+:RecordedByCutoff a owl:Class ; rdfs:label "Shown by its source by the selected day" ; :view "known" ;
+  owl:equivalentClass [ a owl:Restriction ; owl:onProperty :recordedOn ; owl:someValuesFrom :InPeriod ] .
+:NotYetRecorded a owl:Class ; rdfs:label "Proven not shown by its source until after the selected day" ; :view "looking back" ;
+  owl:equivalentClass [ a owl:Restriction ; owl:onProperty :recordedOn ; owl:someValuesFrom :AfterCutoff ] .
+# An approval signed after the selected day, or a notice public after it, cannot have been shown by that day,
+# whether or not the file holds its shown day. Without these two lines a later record with no shown day could
+# change an earlier day's answer from unknown to yes once it was removed.
+[ a owl:Class ; owl:intersectionOf ( :Approval [ a owl:Restriction ; owl:onProperty :effectiveOn ; owl:someValuesFrom :AfterCutoff ] ) ]
+  rdfs:subClassOf :NotYetRecorded .
+[ a owl:Class ; owl:intersectionOf ( :Change [ a owl:Restriction ; owl:onProperty :publicOn ; owl:someValuesFrom :AfterCutoff ] ) ]
+  rdfs:subClassOf :NotYetRecorded .
+
+# Corrections. A corrected record counts until the day its correction is recorded. The build closes each list.
+:CurrentRecord a owl:Class ; rdfs:label "Record with no correction in this file" ; :view "helper" ;
+  owl:equivalentClass [ a owl:Class ; owl:intersectionOf ( :Record
+    [ a owl:Restriction ; owl:onProperty :correctedBy ; owl:allValuesFrom owl:Nothing ] ) ] ;
+  rdfs:comment "Proven from the closed list of corrections the build writes for each record. It has no date test: it says what the file holds now. No class marked 'known' uses it." .
+:StandingRecord a owl:Class ; rdfs:label "Record that counts on the selected day" ; :view "known" ;
+  rdfs:comment "Shown by the day, and every correction of it was recorded later. This is the version a reader had on that day." ;
+  owl:equivalentClass [ a owl:Class ; owl:intersectionOf ( :Record
+    [ a owl:Restriction ; owl:onProperty :recordedOn ; owl:someValuesFrom :InPeriod ]
+    [ a owl:Restriction ; owl:onProperty :correctedBy ; owl:allValuesFrom :NotYetRecorded ] ) ] .
+:SupersededRecord a owl:Class ; rdfs:label "Record already replaced by a correction on the selected day" ; :view "known" ;
+  owl:equivalentClass [ a owl:Class ; owl:intersectionOf ( :Record
+    [ a owl:Restriction ; owl:onProperty :correctedBy ; owl:someValuesFrom :RecordedByCutoff ] ) ] .
+:StandingChange a owl:Class ; rdfs:label "Notice that counts on the selected day" ; :view "known" ;
+  owl:equivalentClass [ a owl:Class ; owl:intersectionOf ( :Change :StandingRecord :PublicByCutoff ) ] .
+:ExcludedChange a owl:Class ; rdfs:label "Notice proven not to count on the selected day" ; :view "helper" ;
+  owl:disjointWith :StandingChange ;
+  rdfs:comment "Public later, shown later, or already replaced by a correction." ;
+  owl:equivalentClass [ a owl:Class ; owl:intersectionOf ( :Change
+    [ a owl:Class ; owl:unionOf ( :NotYetPublic :NotYetRecorded :SupersededRecord ) ] ) ] .
+
+# Review: three answers for an entry. Yes and no are each proven; neither is unknown.
+:RevisedByCutoff a owl:Class ; rdfs:label "Finding revised by a counted notice" ; :view "known" ;
+  owl:equivalentClass [ a owl:Class ; owl:intersectionOf ( :Finding :PublicByCutoff
+    [ a owl:Restriction ; owl:onProperty :revisedBy ; owl:someValuesFrom :StandingChange ] ) ] .
+:UnrevisedByCutoff a owl:Class ; rdfs:label "Finding public and untouched by any counted notice" ; :view "known" ;
+  owl:equivalentClass [ a owl:Class ; owl:intersectionOf ( :Finding :PublicByCutoff
+    [ a owl:Restriction ; owl:onProperty :revisedBy ; owl:allValuesFrom :ExcludedChange ] ) ] .
+:OpenEntry a owl:Class ; rdfs:label "Entry open by the selected day" ; :view "known" ;
+  owl:equivalentClass [ a owl:Class ; owl:intersectionOf ( :Entry
+    [ a owl:Restriction ; owl:onProperty :entryOn ; owl:someValuesFrom :InPeriod ] ) ] .
+:ReviewByCutoff a owl:Class ; rdfs:label "Review triggered by the selected day" ; :view "known" ;
+  rdfs:comment "An open entry relies on a finding that a counted public notice revises." ;
+  owl:equivalentClass [ a owl:Class ; owl:intersectionOf ( :OpenEntry
+    [ a owl:Restriction ; owl:onProperty :reliesOn ; owl:someValuesFrom :RevisedByCutoff ] ) ] .
+:NoTriggerByCutoff a owl:Class ; rdfs:label "No counted notice against this entry by the selected day" ; :view "known" ;
+  rdfs:comment "Proven from the closed list of notices the build writes for each entry. It says the file holds no counted notice. It does not clear an entry clinically." ;
+  owl:equivalentClass [ a owl:Class ; owl:intersectionOf ( :Entry [ a owl:Class ; owl:unionOf (
+    [ a owl:Restriction ; owl:onProperty :entryOn ; owl:someValuesFrom :AfterCutoff ]
+    [ a owl:Restriction ; owl:onProperty :triggeredBy ; owl:allValuesFrom :ExcludedChange ] ) ] ) ] .
+:ReviewCandidate a owl:Class ; rdfs:label "Entry with any recorded notice against it, on any day" ;
+  rdfs:comment "The answer a graph with no dates gives. Kept for comparison." ;
+  owl:equivalentClass [ a owl:Class ; owl:intersectionOf ( :Entry
+    [ a owl:Restriction ; owl:onProperty :triggeredBy ; owl:someValuesFrom :Change ] ) ] .
+
+# Closing a review. A triggered review stays on the committee's list until a later version of the entry is entered.
+:revisedInto a owl:ObjectProperty ; owl:inverseOf :revisionOf ; rdfs:label "later version" ;
+  rdfs:comment "Inverse of later version of: the versions that replace this entry. The build closes the list for every entry." .
+:ReplacedByCutoff a owl:Class ; rdfs:label "Entry replaced by a later version by the selected day" ; :view "known" ;
+  rdfs:comment "A later version of this entry was open by the selected day." ;
+  owl:equivalentClass [ a owl:Class ; owl:intersectionOf ( :Entry
+    [ a owl:Restriction ; owl:onProperty :revisedInto ; owl:someValuesFrom :OpenEntry ] ) ] .
+:NotReplacedByCutoff a owl:Class ; rdfs:label "Entry with no later version by the selected day" ; :view "known" ;
+  rdfs:comment "Every later version of this entry is proven to open after the selected day. Proven from the closed list of versions the build writes for each entry." ;
+  owl:equivalentClass [ a owl:Class ; owl:intersectionOf ( :Entry
+    [ a owl:Restriction ; owl:onProperty :revisedInto ; owl:allValuesFrom
+      [ a owl:Restriction ; owl:onProperty :entryOn ; owl:someValuesFrom :AfterCutoff ] ] ) ] .
+:WaitingByCutoff a owl:Class ; rdfs:label "Review triggered and still waiting on the selected day" ; :view "known" ;
+  rdfs:comment "A review was triggered and no later version of the entry had been entered. Together these entries are the committee's open list on that day." ;
+  owl:equivalentClass [ a owl:Class ; owl:intersectionOf ( :ReviewByCutoff :NotReplacedByCutoff ) ] .
+:SettledByCutoff a owl:Class ; rdfs:label "No review waiting on the selected day" ; :view "known" ;
+  rdfs:comment "No counted notice stands against the entry, or a later version has replaced it. It says the open list does not hold this entry. It does not judge the decision." ;
+  owl:equivalentClass [ a owl:Class ; owl:intersectionOf ( :Entry
+    [ a owl:Class ; owl:unionOf ( :NoTriggerByCutoff :ReplacedByCutoff ) ] ) ] .
+
+# Leak guard for the selected day. A second guard, written per entry by the build, holds on every day.
+:RestsOnFuture a owl:Class ; rdfs:label "Rests on a finding not yet public" ; owl:disjointWith :OpenEntry ; :view "helper" ;
+  owl:equivalentClass [ a owl:Restriction ; owl:onProperty :reliesOn ; owl:someValuesFrom :NotYetPublic ] .
+
+# Independent support. Two reports of one trial are not two bodies of evidence.
+:StillSupported a owl:Class ; rdfs:label "Review triggered, with an independent basis left untouched" ; :view "known" ;
+  owl:equivalentClass [ a owl:Class ; owl:intersectionOf ( :ReviewByCutoff
+    [ a owl:Restriction ; owl:onProperty :reliesOn ; owl:someValuesFrom [ a owl:Class ; owl:intersectionOf (
+      :UnrevisedByCutoff
+      [ a owl:Restriction ; owl:onProperty :independentOf ; owl:someValuesFrom :RevisedByCutoff ] ) ] ] ) ] .
+:SpentBasis a owl:Class ; rdfs:label "Finding proven to give no independent support on the selected day" ; :view "known" ;
+  rdfs:comment "Not yet public, itself revised by a counted notice, or independent of no finding that a counted notice revises." ;
+  owl:equivalentClass [ a owl:Class ; owl:intersectionOf ( :Finding [ a owl:Class ; owl:unionOf (
+    :NotYetPublic
+    [ a owl:Restriction ; owl:onProperty :revisedBy ; owl:someValuesFrom :StandingChange ]
+    [ a owl:Restriction ; owl:onProperty :independentOf ; owl:allValuesFrom [ a owl:Class ; owl:unionOf (
+      :NotYetPublic [ a owl:Restriction ; owl:onProperty :revisedBy ; owl:allValuesFrom :ExcludedChange ] ) ] ] ) ] ) ] .
+:NotSupported a owl:Class ; rdfs:label "Proven to have no untouched independent basis" ; :view "known" ;
+  owl:disjointWith :StillSupported ;
+  owl:equivalentClass [ a owl:Class ; owl:intersectionOf ( :Entry [ a owl:Class ; owl:unionOf (
+    :NoTriggerByCutoff
+    [ a owl:Restriction ; owl:onProperty :reliesOn ; owl:allValuesFrom :SpentBasis ] ) ] ) ] .
+
+# ---------------------------------------------------------------------------------------------
+# 4b. KNOWN about states: what the records shown by the selected day said was in force. A state counts as begun
+#     once the approval that began it has been shown, and as ended once the approval that ended it has been shown.
+#     An approval can have several records, one per source that shows it; the earliest shown one counts.
+#     A state whose first day the file does not hold names the approval it is known from (:knownFrom) and counts
+#     as shown from that approval's shown day. Where the file names neither, the state's own first day or end day
+#     is used: a stated convention, which in this file applies to invented cases only.
+# ---------------------------------------------------------------------------------------------
+:ShownBegun a owl:Class ; rdfs:label "State whose beginning had been shown by the selected day" ; :view "known" ;
+  owl:equivalentClass [ a owl:Class ; owl:intersectionOf ( :State [ a owl:Class ; owl:unionOf (
+    [ a owl:Restriction ; owl:onProperty :beganWith ; owl:someValuesFrom :ListedByCutoff ]
+    [ a owl:Restriction ; owl:onProperty :knownFrom ; owl:someValuesFrom :ListedByCutoff ]
+    [ a owl:Class ; owl:intersectionOf (
+      [ a owl:Restriction ; owl:onProperty :beganWith ; owl:allValuesFrom owl:Nothing ]
+      [ a owl:Restriction ; owl:onProperty :knownFrom ; owl:allValuesFrom owl:Nothing ]
+      [ a owl:Restriction ; owl:onProperty :begins ; owl:someValuesFrom :InPeriod ] ) ] ) ] ) ] .
+:ShownNotBegun a owl:Class ; rdfs:label "State whose beginning had not been shown by the selected day" ; :view "looking back" ;
+  rdfs:comment "Every record of the approval that began it is proven not yet shown. Proven from the closed list the build writes. This is a looking-back answer: it needs a record that arrived after the selected day, and a reader on the day could not have named the state at all." ;
+  owl:equivalentClass [ a owl:Class ; owl:intersectionOf ( :State [ a owl:Class ; owl:unionOf (
+    [ a owl:Class ; owl:intersectionOf (
+      [ a owl:Restriction ; owl:onProperty :beganWith ; owl:someValuesFrom owl:Thing ]
+      [ a owl:Restriction ; owl:onProperty :beganWith ; owl:allValuesFrom :NotYetRecorded ] ) ]
+    [ a owl:Class ; owl:intersectionOf (
+      [ a owl:Restriction ; owl:onProperty :beganWith ; owl:allValuesFrom owl:Nothing ]
+      [ a owl:Restriction ; owl:onProperty :begins ; owl:someValuesFrom :AfterCutoff ] ) ] ) ] ) ] .
+:ShownEnded a owl:Class ; rdfs:label "State whose end had been shown by the selected day" ; :view "known" ;
+  owl:equivalentClass [ a owl:Class ; owl:intersectionOf ( :State [ a owl:Class ; owl:unionOf (
+    [ a owl:Restriction ; owl:onProperty :endedWith ; owl:someValuesFrom :ListedByCutoff ]
+    [ a owl:Class ; owl:intersectionOf (
+      [ a owl:Restriction ; owl:onProperty :endedWith ; owl:allValuesFrom owl:Nothing ]
+      [ a owl:Restriction ; owl:onProperty :ends ; owl:someValuesFrom :InPeriod ] ) ] ) ] ) ] .
+:ShownInForce a owl:Class ; rdfs:label "State in force as far as the shown records said" ; :view "known" ;
+  rdfs:comment "Its beginning had been shown and its end had not. On a day when an approval has been signed and not yet shown, this class and HoldsAtCutoff disagree: that gap is what a reader could not yet see." ;
+  owl:equivalentClass [ a owl:Class ; owl:intersectionOf ( :ShownBegun [ a owl:Class ; owl:unionOf ( :OpenEnded
+    [ a owl:Class ; owl:intersectionOf (
+      [ a owl:Restriction ; owl:onProperty :endedWith ; owl:someValuesFrom owl:Thing ]
+      [ a owl:Restriction ; owl:onProperty :endedWith ; owl:allValuesFrom :NotYetRecorded ] ) ]
+    [ a owl:Class ; owl:intersectionOf (
+      [ a owl:Restriction ; owl:onProperty :endedWith ; owl:allValuesFrom owl:Nothing ]
+      [ a owl:Restriction ; owl:onProperty :ends ; owl:someValuesFrom :AfterCutoff ] ) ] ) ] ) ] .
+# An entry against the state it describes, from shown records alone.
+:DescribesShownEnded a owl:Class ; rdfs:label "Entry whose described status the shown records have ended" ; :view "known" ;
+  owl:equivalentClass [ a owl:Class ; owl:intersectionOf ( :OpenEntry
+    [ a owl:Restriction ; owl:onProperty :describes ; owl:someValuesFrom :ShownEnded ] ) ] .
+:DescribesShownLive a owl:Class ; rdfs:label "Entry proven not to describe a status shown as ended" ; :view "known" ;
+  owl:equivalentClass [ a owl:Class ; owl:intersectionOf ( :Entry [ a owl:Class ; owl:unionOf (
+    [ a owl:Restriction ; owl:onProperty :entryOn ; owl:someValuesFrom :AfterCutoff ]
+    [ a owl:Restriction ; owl:onProperty :describes ; owl:someValuesFrom :ShownInForce ] ) ] ) ] .
+:ShownUnannounced a owl:Class ; rdfs:label "Shown as ended, not yet announced" ; :view "known" ;
+  rdfs:comment "A shown approval has ended the status this entry describes, and no counted notice has said so. Unlike ChangedUnannounced, it uses only records shown by the selected day: it is what a reader could act on that day." ;
+  owl:equivalentClass [ a owl:Class ; owl:intersectionOf ( :DescribesShownEnded :NoTriggerByCutoff ) ] .
+:NotShownUnannounced a owl:Class ; rdfs:label "Proven not shown as ended without a notice" ; :view "known" ;
+  owl:equivalentClass [ a owl:Class ; owl:intersectionOf ( :Entry [ a owl:Class ; owl:unionOf ( :DescribesShownLive
+    [ a owl:Class ; owl:intersectionOf ( :ReviewByCutoff
+      [ a owl:Restriction ; owl:onProperty :describes ; owl:someValuesFrom :ShownBegun ] ) ] ) ] ) ] .
+
+# ---------------------------------------------------------------------------------------------
+# 4c. KNOWN about products that share an active ingredient. An outside record does the joining: FDA's substance
+#     record (UNII) for the ingredient, typed with Biolink's classes. A notice that revises a finding about one
+#     product marks every product in the file that points to the same ingredient record. It joins by ingredient,
+#     not by class: a class-wide announcement does not mark a product with a different ingredient. It is a flag
+#     to look, not a review of that product's entries.
+:ingredientOf a owl:ObjectProperty ; owl:inverseOf bl:has_active_ingredient ; rdfs:label "active ingredient of" ;
+  rdfs:comment "Inverse of has active ingredient: the products in this file that point to the ingredient record. The build closes the list for each record." .
+:subjectOf a owl:ObjectProperty ; owl:inverseOf :aboutDrug ; rdfs:label "subject of" ;
+  rdfs:comment "Inverse of about drug: every record, finding, entry and state about this drug. For each drug that names an ingredient record the build closes the list of findings." .
+:SameIngredientRevised a owl:Class ; rdfs:label "Shares an active ingredient with a product one of whose findings a counted notice revises" ; :view "known" ;
+  rdfs:comment "The product itself counts. Proven from the ingredient records and the notices public and shown by the selected day." ;
+  owl:equivalentClass [ a owl:Class ; owl:intersectionOf ( :Drug
+    [ a owl:Restriction ; owl:onProperty bl:has_active_ingredient ; owl:someValuesFrom
+      [ a owl:Restriction ; owl:onProperty :ingredientOf ; owl:someValuesFrom
+        [ a owl:Restriction ; owl:onProperty :subjectOf ; owl:someValuesFrom :RevisedByCutoff ] ] ] ) ] .
+:NoSameIngredientRevised a owl:Class ; rdfs:label "No counted notice revises a finding about any product sharing an active ingredient" ; :view "known" ;
+  rdfs:comment "Proven from three closed lists the build writes: the ingredient records a drug names, the drugs that name each record, and the findings about each of those drugs. A drug with no ingredient record on file is in neither class: unknown. It says the file holds no such notice; it clears nothing clinically." ;
+  owl:equivalentClass [ a owl:Class ; owl:intersectionOf ( :Drug
+    [ a owl:Restriction ; owl:onProperty bl:has_active_ingredient ; owl:someValuesFrom owl:Thing ]
+    [ a owl:Restriction ; owl:onProperty bl:has_active_ingredient ; owl:allValuesFrom
+      [ a owl:Restriction ; owl:onProperty :ingredientOf ; owl:allValuesFrom
+        [ a owl:Restriction ; owl:onProperty :subjectOf ; owl:allValuesFrom
+          [ a owl:Class ; owl:unionOf ( [ a owl:Class ; owl:complementOf :Finding ]
+            [ a owl:Restriction ; owl:onProperty :revisedBy ; owl:allValuesFrom :ExcludedChange ] ) ] ] ] ] ) ] .
+
+# ---------------------------------------------------------------------------------------------
+# 5. IN EFFECT on the selected day. What was true that day, from signed records as the file now holds them.
+#    A corrected record plays no part here: only current records count. So whether an approval record itself
+#    counts as in effect (EffectiveByCutoff) can change when a later correction arrives: a correction says the
+#    earlier record was wrong. Answers about states and entries do not use corrected records at all.
+# ---------------------------------------------------------------------------------------------
+:EffectiveByCutoff a owl:Class ; rdfs:label "Approval in effect on or before the selected day" ; :view "in effect" ;
+  rdfs:comment "Includes approvals later replaced by another approval. Says nothing about when the public could see it." ;
+  owl:equivalentClass [ a owl:Class ; owl:intersectionOf ( :Approval :CurrentRecord
+    [ a owl:Restriction ; owl:onProperty :effectiveOn ; owl:someValuesFrom :InPeriod ] ) ] .
+:NotYetEffective a owl:Class ; rdfs:label "Approval not in effect by the selected day" ; :view "in effect" ;
+  owl:equivalentClass [ a owl:Class ; owl:intersectionOf ( :Approval :CurrentRecord
+    [ a owl:Restriction ; owl:onProperty :effectiveOn ; owl:someValuesFrom :AfterCutoff ] ) ] .
+:HoldsAtCutoff a owl:Class ; rdfs:label "State in force on the selected day" ; :view "in effect" ;
+  owl:equivalentClass [ a owl:Class ; owl:intersectionOf ( :State
+    [ a owl:Restriction ; owl:onProperty :begins ; owl:someValuesFrom :InPeriod ]
+    [ a owl:Class ; owl:unionOf ( :OpenEnded
+      [ a owl:Restriction ; owl:onProperty :ends ; owl:someValuesFrom :AfterCutoff ] ) ] ) ] .
+:ExpiredByCutoff a owl:Class ; rdfs:label "State ended by the selected day" ; :view "in effect" ;
+  owl:equivalentClass [ a owl:Class ; owl:intersectionOf ( :State
+    [ a owl:Restriction ; owl:onProperty :ends ; owl:someValuesFrom :InPeriod ] ) ] .
+:NotYetBegun a owl:Class ; rdfs:label "State not begun by the selected day" ; :view "in effect" ;
+  owl:equivalentClass [ a owl:Class ; owl:intersectionOf ( :State
+    [ a owl:Restriction ; owl:onProperty :begins ; owl:someValuesFrom :AfterCutoff ] ) ] .
+[] a owl:AllDisjointClasses ; owl:members ( :HoldsAtCutoff :ExpiredByCutoff :NotYetBegun ) .
+# One status at a time: two states on one line cannot both be in force.
+:StatusLine rdfs:subClassOf [ a owl:Restriction ; owl:onProperty :hasState ;
+  owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ; owl:onClass :HoldsAtCutoff ] .
+
+# An entry against the state it describes.
+:DescribesEndedState a owl:Class ; rdfs:label "Entry whose described status has ended" ; :view "in effect" ;
+  owl:equivalentClass [ a owl:Class ; owl:intersectionOf ( :OpenEntry
+    [ a owl:Restriction ; owl:onProperty :describes ; owl:someValuesFrom :ExpiredByCutoff ] ) ] .
+:DescribesLiveState a owl:Class ; rdfs:label "Entry proven not to describe an ended status" ; :view "in effect" ;
+  owl:equivalentClass [ a owl:Class ; owl:intersectionOf ( :Entry [ a owl:Class ; owl:unionOf (
+    [ a owl:Restriction ; owl:onProperty :entryOn ; owl:someValuesFrom :AfterCutoff ]
+    [ a owl:Restriction ; owl:onProperty :describes ; owl:someValuesFrom
+      [ a owl:Class ; owl:unionOf ( :HoldsAtCutoff :NotYetBegun ) ] ] ) ] ) ] .
+# The two gaps between what is announced and what is in effect. The order can run either way.
+:AnnouncedAhead a owl:Class ; rdfs:label "Under review while the status it describes is still in force" ; :view "in effect" ;
+  rdfs:comment "A counted public notice has called the entry into question while the status it describes is still in force. The class does not ask whether the approval that carries the notice out has been signed: if that approval leaves this status in place, the entry stays here until a curator closes the review. No real record in this file does that." ;
+  owl:equivalentClass [ a owl:Class ; owl:intersectionOf ( :ReviewByCutoff
+    [ a owl:Restriction ; owl:onProperty :describes ; owl:someValuesFrom :HoldsAtCutoff ] ) ] .
+:NotAnnouncedAhead a owl:Class ; rdfs:label "Proven not announced ahead" ; :view "in effect" ;
+  owl:equivalentClass [ a owl:Class ; owl:intersectionOf ( :Entry
+    [ a owl:Restriction ; owl:onProperty :describes ; owl:someValuesFrom :State ]
+    [ a owl:Class ; owl:unionOf ( :NoTriggerByCutoff
+      [ a owl:Restriction ; owl:onProperty :describes ; owl:someValuesFrom
+        [ a owl:Class ; owl:unionOf ( :ExpiredByCutoff :NotYetBegun ) ] ] ) ] ) ] .
+:ChangedUnannounced a owl:Class ; rdfs:label "In effect, not yet announced" ; :view "in effect" ;
+  rdfs:comment "The status the entry describes has ended, and no counted public notice has said so." ;
+  owl:equivalentClass [ a owl:Class ; owl:intersectionOf ( :DescribesEndedState :NoTriggerByCutoff ) ] .
+:NotChangedUnannounced a owl:Class ; rdfs:label "Proven not changed unannounced" ; :view "in effect" ;
+  owl:equivalentClass [ a owl:Class ; owl:intersectionOf ( :Entry
+    [ a owl:Restriction ; owl:onProperty :describes ; owl:someValuesFrom :State ]
+    [ a owl:Class ; owl:unionOf ( :DescribesLiveState :ReviewByCutoff ) ] ) ] .
+
+# ---------------------------------------------------------------------------------------------
+# 6. LOOKING BACK. These need a record that arrived after the selected day. On the day itself: unknown.
+# ---------------------------------------------------------------------------------------------
+:EffectiveUnrecorded a owl:Class ; rdfs:label "In effect, not yet shown by the source" ; :view "looking back" ;
+  rdfs:comment "Signed by the selected day; its source showed it only later. Take the later record away and this answer becomes unknown, which is what a reader knew on the day." ;
+  owl:equivalentClass [ a owl:Class ; owl:intersectionOf ( :Approval :CurrentRecord
+    [ a owl:Restriction ; owl:onProperty :effectiveOn ; owl:someValuesFrom :InPeriod ]
+    [ a owl:Restriction ; owl:onProperty :recordedOn ; owl:someValuesFrom :AfterCutoff ] ) ] .
+:ListedByCutoff a owl:Class ; rdfs:label "Approval shown by its source by the selected day" ; :view "known" ;
+  rdfs:comment "A date test alone. Whether the record was later corrected is a separate question (StandingRecord, SupersededRecord), so a correction that arrives later cannot change this answer for an earlier day." ;
+  owl:equivalentClass [ a owl:Class ; owl:intersectionOf ( :Approval :RecordedByCutoff ) ] .
+:SlowListing a owl:Class ; rdfs:label "Listed 30 days or more after signature" ; :view "looking back" ;
+  rdfs:comment "A duration with a rule on its length, as the record itself states it." ;
+  owl:equivalentClass [ a owl:Class ; owl:intersectionOf ( :Approval :CurrentRecord
+    [ a owl:Restriction ; owl:onProperty :daysToListing ; owl:someValuesFrom
+      [ a rdfs:Datatype ; owl:onDatatype xsd:integer ; owl:withRestrictions ( [ xsd:minInclusive 30 ] ) ] ] ) ] .
+
+# ---------------------------------------------------------------------------------------------
+# 6b. Definitions for the terms above whose statements carry no comment of their own.
+# ---------------------------------------------------------------------------------------------
+:InPeriod rdfs:comment "The selected day and every day proven earlier than it. A day known only within limits is here when its latest possible day is." .
+:PublicByCutoff rdfs:comment "Its public day is on or before the selected day." .
+:RecordedByCutoff rdfs:comment "The day its source first showed it is on or before the selected day." .
+:NotYetRecorded rdfs:comment "The day its source first showed it is proven later than the selected day." .
+:SupersededRecord rdfs:comment "A correction of this record had been recorded by the selected day, so a reader that day already had the corrected version." .
+:StandingChange rdfs:comment "A notice that was public and shown by the selected day, with every correction of it recorded later. Only such a notice can trigger a review." .
+:RevisedByCutoff rdfs:comment "A public finding that a counted notice revises on the selected day." .
+:UnrevisedByCutoff rdfs:comment "A public finding for which every notice that revises it is proven not to count on the selected day. Proven from the closed list of notices the build writes for each finding." .
+:OpenEntry rdfs:comment "A committee entry whose first day is on or before the selected day." .
+:RestsOnFuture rdfs:comment "An entry that relies on a finding proven not yet public on the selected day. No open entry may be one." .
+:StillSupported rdfs:comment "A reviewed entry that also relies on a public finding no counted notice has touched, and which is recorded as independent of a finding that a counted notice revises." .
+:NotSupported rdfs:comment "Proven from closed lists: either no counted notice stands against the entry, or every finding it relies on is proven to give no independent support." .
+:NotYetEffective rdfs:comment "A current approval whose signature day is proven later than the selected day." .
+:HoldsAtCutoff rdfs:comment "The state began on or before the selected day and either has no end in this file or ends later." .
+:ShownBegun rdfs:comment "The approval that began the state had been shown by the selected day; or the file names none and the state's first day had come." .
+:ShownNotBegun rdfs:comment "The approval that began the state is proven not yet shown; or the file names none and the state's first day is proven later." .
+:ShownEnded rdfs:comment "The approval that ended the state had been shown by the selected day; or the file names none and the state's end day had come." .
+:DescribesShownEnded rdfs:comment "An open entry that writes down a status which the records shown by the selected day had ended." .
+:DescribesShownLive rdfs:comment "The entry is not yet open, or the status it writes down is in force as far as the shown records say. A status whose beginning has not been shown gives no answer here: on that day a reader did not know of it." .
+:NotShownUnannounced rdfs:comment "Either the shown records have not ended the status the entry describes, or a counted notice already stands against the entry and the status is one the shown records know." .
+:ExpiredByCutoff rdfs:comment "The state's end day is on or before the selected day. The end day itself no longer belongs to the state." .
+:NotYetBegun rdfs:comment "The state's first day is proven later than the selected day." .
+:DescribesEndedState rdfs:comment "An open entry that writes down a status which, by the signed record, had ended by the selected day." .
+:DescribesLiveState rdfs:comment "The entry is not yet open, or the status it writes down is in force or has not begun." .
+:NotAnnouncedAhead rdfs:comment "The entry describes a status, and either no counted notice stands against it or that status is not in force." .
+:NotChangedUnannounced rdfs:comment "The entry describes a status, and either that status has not ended or a counted notice already stands against the entry." .
+:ListedByCutoff rdfs:comment "An approval that its source showed on or before the selected day, whether or not a later record corrects it." .
+:later rdfs:comment "Inverse of earlier than. Derived, never asserted." .
+:marksQuery rdfs:comment "Ties every selected day to the one question being asked, so that two selected days are a contradiction." .
+:aboutDrug rdfs:comment "The drug or drug product a record, finding, entry or state concerns." .
+:endpoint rdfs:comment "The clinical outcome a finding is about." .
+:fromTrial rdfs:comment "The study a finding was drawn from. Two findings from one study cannot be recorded as independent." .
+:revisedBy rdfs:comment "Inverse of revises: the notices that change the regulator's view of this finding." .
+:correctedBy rdfs:comment "Inverse of corrects: the later records that replace this one. The build closes the list for every record." .
+:presents rdfs:comment "The finding a dated appearance of a report sets out." .
+:onLine rdfs:comment "The one status line a state belongs to. A line has one status at a time." .
+:hasState rdfs:comment "Inverse of on line: the states a status line has had. At most one is in force on any selected day." .
+:status rdfs:comment "The status in plain words, as the label or program stood." .
+:beganWith rdfs:comment "The approval whose signature began this state." .
+:endedWith rdfs:comment "The approval whose signature ended this state." .
+:labelPlacement rdfs:comment "Whether the label approved by this letter carries the boxed warning: present or removed. Lets a plain query read the history without a reasoner." .
+
+# === RECORDS ===
+# ---------------------------------------------------------------------------------------------
+# 7. Rosiglitazone (Avandia), 2007 to 2015. Curated by AI agents from the cited documents.
+# ---------------------------------------------------------------------------------------------
+:rosiglitazone a owl:NamedIndividual, :Drug ; rdfs:label "rosiglitazone (Avandia)" ;
+  bl:has_active_ingredient <https://drugs.ncats.io/drug/05V02F2KDG> .
+<https://drugs.ncats.io/drug/05V02F2KDG> a owl:NamedIndividual, bl:MolecularEntity ; rdfs:label "rosiglitazone (FDA substance record, UNII 05V02F2KDG)" ;
+  rdfs:comment "The active moiety the Avandia, Avandamet and Avandaryl labels print." ;
+  skos:exactMatch <https://bioregistry.io/rxnorm:84108>, obo:CHEBI_50122, mesh:D000077154 .
+:avandamet a owl:NamedIndividual, :Drug ; rdfs:label "rosiglitazone and metformin (Avandamet)" ;
+  rdfs:comment "Named in FDA's letters with Avandia, as AVANDAMET (rosiglitazone maleate and metformin hydrochloride). Its two ingredient records are the active moieties its DailyMed label prints. The file holds no finding or entry about it: it is here so that a notice about rosiglitazone can be seen to reach it." ;
+  bl:has_active_ingredient <https://drugs.ncats.io/drug/05V02F2KDG>, <https://drugs.ncats.io/drug/9100L32L2N> ;
+  dct:source <https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2013/021071Orig1s044,021410Orig1s032,021700Orig1s015ltr.pdf>,
+    <https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e77a8504-b49f-4343-beaf-6e4c2c59ab45> .
+<https://drugs.ncats.io/drug/9100L32L2N> a owl:NamedIndividual, bl:MolecularEntity ; rdfs:label "metformin (FDA substance record, UNII 9100L32L2N)" ;
+  rdfs:comment "As the Avandamet label on DailyMed prints it: METFORMIN HYDROCHLORIDE (UNII: 786Z46389E) (METFORMIN - UNII:9100L32L2N). Read December 31, 2026." .
+:avandaryl a owl:NamedIndividual, :Drug ; rdfs:label "rosiglitazone and glimepiride (Avandaryl)" ;
+  rdfs:comment "Named in FDA's letters with Avandia, as AVANDARYL (rosiglitazone maleate and glimepiride). Its two ingredient records are the active moieties its DailyMed label prints. The file holds no finding or entry about it." ;
+  bl:has_active_ingredient <https://drugs.ncats.io/drug/05V02F2KDG>, <https://drugs.ncats.io/drug/6KY687524K> ;
+  dct:source <https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2013/021071Orig1s044,021410Orig1s032,021700Orig1s015ltr.pdf>,
+    <https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b019bfc3-5a3b-4b8f-9962-d885447639db> .
+<https://drugs.ncats.io/drug/6KY687524K> a owl:NamedIndividual, bl:MolecularEntity ; rdfs:label "glimepiride (FDA substance record, UNII 6KY687524K)" ;
+  rdfs:comment "As the Avandaryl label on DailyMed prints it: GLIMEPIRIDE (UNII: 6KY687524K). Read December 31, 2026." .
+:RECORD a owl:NamedIndividual, :Trial ; rdfs:label "RECORD" ;
+  skos:exactMatch <https://bioregistry.io/clinicaltrials:NCT00379769> ; rdfs:seeAlso <https://pubmed.ncbi.nlm.nih.gov/19501900/> .
+:mi a owl:NamedIndividual, :Endpoint ; rdfs:label "Myocardial infarction" ; skos:exactMatch mesh:D009203, obo:HP_0001658 .
+:hf a owl:NamedIndividual, :Endpoint ; rdfs:label "Congestive heart failure" ; skos:exactMatch mesh:D006333, obo:HP_0001635 .
+:ischemia a owl:NamedIndividual, :Endpoint ; rdfs:label "Myocardial ischemia" ; skos:exactMatch mesh:D017202 .
+[] a owl:AllDifferent ; owl:distinctMembers ( :mi :hf :ischemia :limbLoss ) .
+
+# Earlier evidence, 2007 to 2010.
+:pooledMI a owl:NamedIndividual, :Finding ; :aboutDrug :rosiglitazone ; :endpoint :mi ; :publicOn :d20070521 ;
+  rdfs:label "Nissen and Wolski, 42 trials, MI odds ratio 1.43 (95% CI 1.03–1.98)" ;
+  dct:source <https://www.nejm.org/doi/pdf/10.1056/NEJMoa072761> .
+:onlineAppearance a owl:NamedIndividual, :ReportAppearance ; :publicOn :d20070521 ; :presents :pooledMI ;
+  rdfs:label "Published online, May 21, 2007" ; dct:source <https://www.nejm.org/doi/pdf/10.1056/NEJMoa072761> .
+:issueAppearance a owl:NamedIndividual, :ReportAppearance ; :publicOn :d20070614 ; :presents :pooledMI ;
+  rdfs:label "Printed in the issue of June 14, 2007" ; dct:source <https://pubmed.ncbi.nlm.nih.gov/17517853/> .
+:onlineAppearance owl:differentFrom :issueAppearance .
+:label2007 a owl:NamedIndividual, :Approval ; :aboutDrug :rosiglitazone ; :effectiveOn :d20071114 ; :recordedOn :d20071119 ;
+  rdfs:label "Approval of November 14, 2007 (supplement 31): the label read for the 2007 box" ;
+  rdfs:comment "Both days are from the Drugs@FDA data file: action date November 14, letter and label dated November 19, 2007." ;
+  dct:source <https://www.accessdata.fda.gov/drugsatfda_docs/label/2007/021071s031lbl.pdf> .
+:label2007aug a owl:NamedIndividual, :Approval ; :aboutDrug :rosiglitazone ; :effectiveOn :d20070814 ; :recordedOn :d20070817 ;
+  rdfs:label "Approval of August 14, 2007 (supplement 28): the first Avandia label with a boxed warning" ;
+  rdfs:comment "Its box is headed WARNING: CONGESTIVE HEART FAILURE. The label approved in April 2007 (supplement 23) carries no such heading. Days from the Drugs@FDA data file: action date August 14, letter dated August 17, 2007. The letter was not read. Label read December 31, 2026." ;
+  dct:source <https://www.accessdata.fda.gov/drugsatfda_docs/label/2007/021071s028lbl.pdf> .
+:label2011feb a owl:NamedIndividual, :Approval ; :aboutDrug :rosiglitazone ; :effectiveOn :d20110203 ; :recordedOn :d20110203 ;
+  rdfs:label "Approval letter signed February 3, 2011 (supplement 38): the box renamed, and use limited to certain patients" ;
+  :quote "Modify the title of the Boxed Warning from: WARNING: CONGESTIVE HEART FAILURE AND MYOCARDIAL ISCHEMIA To: WARNING: CONGESTIVE HEART FAILURE AND MYOCARDIAL INFARCTION" ;
+  rdfs:comment "The quotation is from the list of changes at the front of the label file. This is the first Avandia label whose box names myocardial infarction, and the first that limits use to patients already taking Avandia or not controlled on other medicines; its list of recent changes dates the Boxed Warning and Indications and Usage (1) to 02/2011. The restricted access program came later, with the letter of May 18, 2011. The Drugs@FDA data file dates the letter February 3, 2011, the signature day, and the label February 4. The same letter covers Avandamet and Avandaryl. Read December 31, 2026." ;
+  dct:source <https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2011/021071s038,021410s026,021700s010ltr.pdf>,
+    <https://www.accessdata.fda.gov/drugsatfda_docs/label/2011/021071s038,021410s026,021700s010lbl.pdf> .
+:labelHF a owl:NamedIndividual, :Finding ; :aboutDrug :rosiglitazone ; :endpoint :hf ; :publicOn :d20071119 ; :statedIn :label2007 ;
+  rdfs:label "Heart failure in November 2007 box" ;
+  dct:source <https://www.accessdata.fda.gov/drugsatfda_docs/label/2007/021071s031lbl.pdf> .
+:labelIschemia a owl:NamedIndividual, :Finding ; :aboutDrug :rosiglitazone ; :endpoint :ischemia ; :publicOn :d20071119 ; :statedIn :label2007 ;
+  rdfs:label "Ischemia in November 2007 box" ;
+  dct:source <https://www.accessdata.fda.gov/drugsatfda_docs/label/2007/021071s031lbl.pdf> .
+:restrictionPlan a owl:NamedIndividual, :Change ; :aboutDrug :rosiglitazone ; :publicOn :d20100923 ; :recordedOn :d20100923 ;
+  :historicalContext :pooledMI, :labelIschemia ;
+  rdfs:label "FDA announcement of September 23, 2010: restrictions, and an independent re-reading of RECORD required" ;
+  dct:source <https://www.sec.gov/Archives/edgar/data/1131399/000119163810001141/gsk201009236k.htm> .
+
+# The 2011 file: three separate rationales, three entries. Each finding is read from the approval of May 18, 2011,
+# which Drugs@FDA dates May 24: the findings are public, and the entries open, on the day it was shown.
+:accessBasis a owl:NamedIndividual, :Finding ; :aboutDrug :rosiglitazone ; :endpoint :ischemia ; :publicOn :d20110524 ; :statedIn :initial ;
+  rdfs:label "FDA's 2011 rationale for restricted access: a potential increased risk of ischemic cardiovascular events" ;
+  :historicalContext :restrictionPlan, :pooledMI ;
+  :quote "we have become aware of the potential for an increased risk of ischemic cardiovascular events associated with the use of rosiglitazone. This risk was most recently evaluated in a 2010 FDA meta-analysis of 52 trials, a reanalysis of existing data about cardiovascular safety, and an observational study of Centers for Medicare and Medicaid Services (CMS) data." ;
+  rdfs:comment "The passage is from FDA's approval letter of May 18, 2011. FDA rested the restriction on its own 2010 analyses, not on the 2007 pooled analysis alone." ;
+  dct:source <https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2011/021071s039%2C021410s027%2C021700s011ltr.pdf> .
+:boxBasis a owl:NamedIndividual, :Finding ; :aboutDrug :rosiglitazone ; :endpoint :hf ; :publicOn :d20110524 ; :statedIn :initial ;
+  rdfs:label "Heart failure warning in May 2011 label" ; :historicalContext :labelHF ;
+  dct:source <https://www.accessdata.fda.gov/drugsatfda_docs/label/2011/021071s039lbl.pdf> .
+:limitBasis a owl:NamedIndividual, :Finding ; :aboutDrug :rosiglitazone ; :publicOn :d20110524 ; :statedIn :initial ;
+  rdfs:label "May 2011 label, section 1: use limited to patients already taking Avandia, or not controlled on other medicines and not taking the one other medicine of its class" ;
+  :quote "this drug is indicated as an adjunct to diet and exercise to improve glycemic control in adults with type 2 diabetes mellitus who either are: • already taking AVANDIA, or • not already taking AVANDIA and are unable to achieve adequate glycemic control on other diabetes medications and, in consultation with their healthcare provider, have decided not to take [the other medicine of this class, named in the label] for medical reasons." ;
+  rdfs:comment "The words in square brackets in the quotation are ours; the label names the medicine and its brand." ;
+  rdfs:comment "Read from the May 2011 label, the one the entry was written from. The same words first appeared in the label approved February 3, 2011 (:label2011feb), which is the day the limit itself began." ;
+  :evidenceType obo:ECO_0006151 ;
+  dct:source <https://www.accessdata.fda.gov/drugsatfda_docs/label/2011/021071s039lbl.pdf> .
+:access a owl:NamedIndividual, :Entry ; :entryOn :d20110524 ; :aboutDrug :rosiglitazone ; :reliesOn :accessBasis ;
+  :describes :remsRestricted ; rdfs:label "A — special access controls" .
+:useLimit a owl:NamedIndividual, :Entry ; :entryOn :d20110524 ; :aboutDrug :rosiglitazone ; :reliesOn :limitBasis ;
+  :describes :useLimited ; rdfs:label "L — limit on which patients may take it" .
+:warning a owl:NamedIndividual, :Entry ; :entryOn :d20110524 ; :aboutDrug :rosiglitazone ; :reliesOn :boxBasis ;
+  :describes :boxNamesHF ; rdfs:label "B — heart failure warning" .
+:warning14 a owl:NamedIndividual, :Entry ; :entryOn :d20140508 ; :aboutDrug :rosiglitazone ;
+  :reliesOn :boxBasis, :hfReport ; :revisionOf :warning ; :describes :boxNamesHF ;
+  rdfs:label "B — heart failure warning, version of May 2014" .
+# Later versions of A and L, entered on the day the approval of May 7, 2014 was shown. Like every entry they are
+# illustrative: the file holds no real committee's decisions. Each rests on what that approval states.
+:accessBasis14 a owl:NamedIndividual, :Finding ; :aboutDrug :rosiglitazone ; :publicOn :d20140508 ; :statedIn :modified ;
+  rdfs:label "FDA's 2014 finding: certification and restricted dispensing no longer necessary" ;
+  :quote "We have also determined that elements to assure safe use that require that healthcare providers who prescribe rosiglitazone for outpatient or long-term care use are specially certified, that rosiglitazone be dispensed only by specially certified pharmacies, and that rosiglitazone be dispensed only to patients with evidence or other documentation of safe use conditions are no longer necessary to ensure the benefits of the drug outweigh the risks." ;
+  dct:source <https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2014/021071Orig1s047%2Cs048%2Cs049ltr.pdf> .
+:limitBasis14 a owl:NamedIndividual, :Finding ; :aboutDrug :rosiglitazone ; :publicOn :d20140508 ; :statedIn :modified ;
+  rdfs:label "May 2014 label, section 1: the limit on which patients may take it removed" ;
+  :quote "Indications and Usage, patient population restrictions removal (1) 05/2014" ;
+  :evidenceType obo:ECO_0006151 ;
+  dct:source <https://www.accessdata.fda.gov/drugsatfda_docs/label/2014/021071s047s048s049lbl.pdf> .
+:access14 a owl:NamedIndividual, :Entry ; :entryOn :d20140508 ; :aboutDrug :rosiglitazone ; :reliesOn :accessBasis14 ;
+  :revisionOf :access ; :describes :remsModified ; rdfs:label "A — access controls, version of May 2014: training only" .
+:useLimit14 a owl:NamedIndividual, :Entry ; :entryOn :d20140508 ; :aboutDrug :rosiglitazone ; :reliesOn :limitBasis14 ;
+  :revisionOf :useLimit ; :describes :useOpen ; rdfs:label "L — who may take it, version of May 2014: no limit" .
+:recordFinal a owl:NamedIndividual, :Finding ; :aboutDrug :rosiglitazone ; :fromTrial :RECORD ; :publicOn :recordFinalFirst ;
+  rdfs:label "RECORD final report (Home et al., Lancet 2009; 373: 2125-35)" ;
+  rdfs:comment "The trial's final report. Secondary sources give its online day as June 5 or June 6, 2009 and its print issue as June 20, 2009, and quote its abstract with the same heart failure counts the 2014 label prints. PubMed and the journal could not be opened from this build, so those details are second-hand and the file does not assert them." ;
+  dct:source <https://pubmed.ncbi.nlm.nih.gov/19501900/> .
+:recordFinalFirst a owl:NamedIndividual, :Day ; :notAfter :d20110524 ;
+  rdfs:label "first public day of RECORD's final report" ;
+  rdfs:comment "Not after May 24, 2011: the Avandia label approved May 18, 2011 and shown that day cites the report in its reference list (reference 8, Lancet 2009; 373: 2125-35). That is the limit this file can prove at an FDA source. A real day known only within limits." .
+
+# 2013 to 2015: a re-reading of one trial changes the policy rationale, not the heart failure warning.
+# The approval letters carry two days: signed, and the date the Drugs@FDA data file gives the letter.
+:miReview a owl:NamedIndividual, :Finding ; :aboutDrug :rosiglitazone ; :endpoint :mi ; :fromTrial :RECORD ; :publicOn :miReviewFirst ;
+  rdfs:label "Duke MI reevaluation, HR 1.13 (0.80–1.59)" ; dct:source <https://pubmed.ncbi.nlm.nih.gov/23895806/> .
+:miReviewFirst a owl:NamedIndividual, :Day ; :notAfter :d20130605 ;
+  rdfs:label "first public day of the Duke re-reading" ;
+  rdfs:comment "Not after June 5, 2013, the electronic publication day in the PubMed record. Whether the results were public earlier was not established at source, so the file holds a limit, not a day. A real day known only within limits." .
+:notice a owl:NamedIndividual, :Change ; :aboutDrug :rosiglitazone ; :publicOn :d20131125 ; :recordedOn :d20131125 ;
+  :revises :accessBasis, :limitBasis ; :informedBy :miReview ;
+  rdfs:label "FDA release of November 25, 2013: FDA requires removal of certain restrictions on the diabetes drug Avandia" ;
+  rdfs:comment "FDA no longer serves this release (page not found on December 31, 2026). Its title and date survive in the reference list of a 2014 review (reference 17 of the article linked here), and its full text survives in a republished copy, also linked here, whose title differs from FDA's by one word. FDA's Drug Safety Communication of the same day is gone too. The links below quote the republished release, dated the day itself, and FDA's own letters of March 21 and May 7, 2014, which confirm what the November letter required. The file has no separate day for when a link became knowable: a link counts from its notice's day." ;
+  rdfs:seeAlso <https://pmc.ncbi.nlm.nih.gov/articles/PMC4002287/>, <https://prod.rxwiki.com/fda-alerts/fda-requires-removal-certain-restrictions-diabetes-medication-avandia> ;
+  dct:source <https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2014/021071Orig1s047%2Cs048%2Cs049ltr.pdf>, <https://www.accessdata.fda.gov/drugsatfda_docs/nda/2014/021071Orig1s048.pdf> .
+:hfReport a owl:NamedIndividual, :Finding ; :aboutDrug :rosiglitazone ; :fromTrial :RECORD ; :endpoint :hf ; :publicOn :d20140508 ; :statedIn :modified ;
+  rdfs:label "May 2014 label reports RECORD heart failure counts" ; :historicalContext :recordFinal ;
+  rdfs:comment "This finding is the label's statement, dated by the label: 61 of 2,220 on Avandia against 29 of 2,227 on control, hazard ratio 2.10 (1.35 to 3.27). No earlier Avandia label on Drugs@FDA or DailyMed prints these counts. The trial's own report is older (:recordFinal), so the counts were not new knowledge in 2014; what was new was the label carrying them." ;
+  dct:source <https://www.accessdata.fda.gov/drugsatfda_docs/label/2014/021071s047s048s049lbl.pdf> .
+:initial a owl:NamedIndividual, :Approval ; :aboutDrug :rosiglitazone ; :effectiveOn :d20110518 ; :recordedOn :d20110524 ;
+  rdfs:label "Approval letter signed May 18, 2011: restricted access program (REMS) approved" ;
+  dct:source <https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2011/021071s039%2C021410s027%2C021700s011ltr.pdf> .
+:mod2011 a owl:NamedIndividual, :Approval ; :aboutDrug :rosiglitazone ; :effectiveOn :d20111113 ; :recordedOn :d20111121 ;
+  rdfs:label "Approval letter signed November 13, 2011: REMS modification, a message added to the program website" ;
+  :quote "Your proposed modification to the REMS consists of a revised communication plan adding a message to the REMS website to communicate the requirement for patients to be enrolled in the Rosiglitazone REMS Program in order to continue to receive Avandia medicines, and maintaining that message on the website through the first quarter of 2012." ;
+  dct:source <https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2011/021071s040,021410s029,021700s012ltr.pdf> .
+:mod2012 a owl:NamedIndividual, :Approval ; :aboutDrug :rosiglitazone ; :effectiveOn :d20120530 ; :recordedOn :d20120604 ;
+  rdfs:label "Approval letter signed May 30, 2012: REMS modification, enrollment forms changed and the communication plan dropped" ;
+  :quote "the addition of a new patient enrollment form for Veterans Administration (VA) patients to accommodate the unique processes and requirements of the VA, and a request to eliminate the requirement for the communication plan as an element of the REMS" ;
+  dct:source <https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2012/021071s041,021410s030,021700s013ltr.pdf> .
+:shared2013 a owl:NamedIndividual, :Approval ; :aboutDrug :rosiglitazone ; :effectiveOn :d20130125 ; :recordedOn :d20130130 ;
+  rdfs:label "Approval letter signed January 25, 2013: the program converted to a single shared program that includes a generic" ;
+  :quote "conversion of the approved REMS for AVANDIA (rosiglitazone maleate), AVANDAMET (rosiglitazone maleate and metformin hydrochloride), and AVANDARYL (rosiglitazone maleate and glimepiride) to a single shared REMS program that includes generic rosiglitazone-containing medicines" ;
+  dct:source <https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2013/021071Orig1s044,021410Orig1s032,021700Orig1s015ltr.pdf> .
+:modified2013 a owl:NamedIndividual, :Approval ; :aboutDrug :rosiglitazone ; :effectiveOn :d20130916 ; :recordedOn :d20130919 ;
+  rdfs:label "Approval letter signed September 16, 2013: package insert and Medication Guide revised for a new tablet imprint" ;
+  :quote "a revised package insert and Medication Guide to change the description of the tablets to reflect a change in the imprint on the tablets" ;
+  rdfs:comment "FDA's letter of May 7, 2014 counts this as the most recent REMS modification before it: the Medication Guide was then an element of the program." ;
+  :sourceConflict "This letter says the REMS for Avandia was originally approved on May 8, 2011. The approval letter itself is signed May 18, 2011, and FDA's other letters say May 18." ;
+  dct:source <https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2013/021071Orig1s045,021410Orig1s034,021700Orig1s016ltr.pdf> .
+:modified a owl:NamedIndividual, :Approval ; :aboutDrug :rosiglitazone ; :effectiveOn :d20140507 ; :recordedOn :d20140508 ;
+  :implements :notice ; rdfs:label "Approval letter signed May 7, 2014: certification and restricted dispensing removed; label revised" ;
+  dct:source <https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2014/021071Orig1s047%2Cs048%2Cs049ltr.pdf> .
+:ended a owl:NamedIndividual, :Approval ; :aboutDrug :rosiglitazone ; :effectiveOn :d20151216 ; :recordedOn :d20151217 ;
+  rdfs:label "Approval letter signed December 16, 2015: the remaining program (REMS) ended" ;
+  dct:source <https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2015/021071Orig1s050%2C021410Orig1s039%2C021700Orig1s022ltr.pdf> .
+:modifiedDailyMed a owl:NamedIndividual, :Approval ; :aboutDrug :rosiglitazone ; :effectiveOn :d20140507 ; :recordedOn :d20140512 ;
+  :sameActAs :modified ; :implements :notice ;
+  rdfs:label "DailyMed version 6 of the Avandia label, published May 12, 2014: the label approved May 7, 2014" ;
+  rdfs:comment "DailyMed gives each label version a Published date. Version 6 is the first in this set whose box is headed WARNING: CONGESTIVE HEART FAILURE alone, and the first to print RECORD's heart failure counts. It is a record of the label only, so it is named on the label's states and not on the program's. Read December 31, 2026." ;
+  dct:source <https://dailymed.nlm.nih.gov/dailymed/archives/index.cfm?query=ec682aec-e98f-41a1-9d21-eb7580ea3a8a&date=> .
+
+# The curated link that decides the worked example. First FDA's release of the day itself, from a republished copy
+# (FDA no longer serves its own). Then FDA's own approval letter of May 7, 2014, which names the letter of
+# November 25, 2013 as a REMS modification notice and finds the restrictions no longer necessary.
+[] a owl:Axiom ; owl:annotatedSource :notice ; owl:annotatedProperty :revises ; owl:annotatedTarget :accessBasis ;
+  dct:source <https://prod.rxwiki.com/fda-alerts/fda-requires-removal-certain-restrictions-diabetes-medication-avandia> ; dct:date "2013-11-25" ;
+  bl:agent_type <https://w3id.org/biolink/vocab/AgentTypeEnum#automated_agent> ; bl:knowledge_level <https://w3id.org/biolink/vocab/KnowledgeLevelEnum#knowledge_assertion> ;
+  rdfs:comment "Republished copy of FDA's press release, read December 31, 2026. FDA's own copy is no longer served." ;
+  :quote "Given these new results, our level of concern is considerably reduced; thus, we are requiring the removal of certain prescribing restrictions.",
+    "Once the changes to the REMS are finalized, health care professionals, pharmacists, and patients will no longer be required to enroll in the rosiglitazone REMS program to prescribe, dispense, or receive rosiglitazone medicines." .
+[] a owl:Axiom ; owl:annotatedSource :notice ; owl:annotatedProperty :revises ; owl:annotatedTarget :limitBasis ;
+  dct:source <https://prod.rxwiki.com/fda-alerts/fda-requires-removal-certain-restrictions-diabetes-medication-avandia> ; dct:date "2013-11-25" ;
+  bl:agent_type <https://w3id.org/biolink/vocab/AgentTypeEnum#automated_agent> ; bl:knowledge_level <https://w3id.org/biolink/vocab/KnowledgeLevelEnum#knowledge_assertion> ;
+  rdfs:comment "Republished copy of FDA's press release, read December 31, 2026. FDA's letters of 2014 do not mention the indication; the label approved on May 7, 2014 lists the change itself: Indications and Usage, patient population restrictions removal (1) 05/2014." ;
+  :quote "Once the changes are final, rosiglitazone's indication for use will no longer be limited to certain patients." .
+[] a owl:Axiom ; owl:annotatedSource :notice ; owl:annotatedProperty :revises ; owl:annotatedTarget :accessBasis ;
+  dct:source <https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2014/021071Orig1s047%2Cs048%2Cs049ltr.pdf> ; dct:date "2014-05-07" ;
+  bl:agent_type <https://w3id.org/biolink/vocab/AgentTypeEnum#automated_agent> ; bl:knowledge_level <https://w3id.org/biolink/vocab/KnowledgeLevelEnum#knowledge_assertion> ;
+  :quote "propose modifications to the approved Rosiglitazone REMS Program, consistent with our November 25, 2013, Safety Labeling Change Notification and REMS Modification Notification letter",
+    "Your proposed modifications to the REMS consist of the changes outlined in the November 25, 2013 letter, including removal of the Medication Guide as an element of the REMS and modification of the elements to assure safe use.",
+    "We have also determined that elements to assure safe use that require that healthcare providers who prescribe rosiglitazone for outpatient or long-term care use are specially certified, that rosiglitazone be dispensed only by specially certified pharmacies, and that rosiglitazone be dispensed only to patients with evidence or other documentation of safe use conditions are no longer necessary to ensure the benefits of the drug outweigh the risks." .
+# What the notice drew on: the re-reading of RECORD. From FDA's letter of March 21, 2014, which concerns the label.
+[] a owl:Axiom ; owl:annotatedSource :notice ; owl:annotatedProperty :informedBy ; owl:annotatedTarget :miReview ;
+  dct:source <https://www.accessdata.fda.gov/drugsatfda_docs/nda/2014/021071Orig1s048.pdf> ; dct:date "2014-03-21" ;
+  bl:agent_type <https://w3id.org/biolink/vocab/AgentTypeEnum#automated_agent> ; bl:knowledge_level <https://w3id.org/biolink/vocab/KnowledgeLevelEnum#knowledge_assertion> ;
+  :quote "On November 25, 2013, we sent a letter invoking our authority under section 505(o)(4) of the FDCA to require safety related label changes to the labeling of Avandia, Avandamet and Avandaryl to address the risk of ischemic cardiovascular events as assessed by the readjudicated results of the Rosiglitazone Evaluated for Cardiovascular Outcomes and Regulation of Glycemia in Diabetes (RECORD) trial" .
+
+# States. Restricted access, and the heart attack text in the box.
+:avandiaProgramme a owl:NamedIndividual, :StatusLine ; rdfs:label "Access to rosiglitazone under the REMS" .
+:remsRestricted a owl:NamedIndividual, :State ; :aboutDrug :rosiglitazone ; :onLine :avandiaProgramme ;
+  :status "restricted access: for outpatient or long-term care use, specially certified prescribers, specially certified pharmacies, and patients with documentation of safe use" ; time:hasTime :remsRestrictedSpan ;
+  :beganWith :initial ; :endedWith :modified ;
+  rdfs:comment "Four letters between May 18, 2011 and May 7, 2014 modified the program: November 13, 2011; May 30, 2012; January 25, 2013; September 16, 2013. All four were read, and none states a change in who may prescribe or dispense. The REMS documents themselves are not in FDA's posted letter files, so this rests on the letters. FDA's letter of May 7, 2014 is the one that finds certification and restricted dispensing no longer necessary." ;
+  rdfs:comment "Approved is not the same as binding on every pharmacy. FDA's safety communication of May 18, 2011 said: 'After November 18, 2011, rosiglitazone medicines will no longer be available through retail pharmacies.' So for six months the program was in effect while retail supply ran out. This file dates the state from the signature and holds no separate state for the retail cutoff. FDA no longer serves that communication; the sentence is from a republished copy." ;
+  rdfs:seeAlso <https://prod.rxwiki.com/fda-alerts/avandia-avandamet-and-avandaryl-get-restricted-access> .
+:remsRestrictedSpan a owl:NamedIndividual, :Span ; time:hasBeginning :d20110518 ; time:hasEnd :d20140507 .
+:remsModified a owl:NamedIndividual, :State ; :aboutDrug :rosiglitazone ; :onLine :avandiaProgramme ;
+  :status "training-only program: no certification, no restricted dispensing" ; time:hasTime :remsModifiedSpan ;
+  :beganWith :modified ; :endedWith :ended .
+:remsModifiedSpan a owl:NamedIndividual, :Span ; time:hasBeginning :d20140507 ; time:hasEnd :d20151216 .
+:remsEnded a owl:NamedIndividual, :State, :OpenEnded ; :aboutDrug :rosiglitazone ; :onLine :avandiaProgramme ;
+  :status "no REMS required" ; time:hasTime :remsEndedSpan ; :beganWith :ended .
+:remsEndedSpan a owl:NamedIndividual, :Span ; time:hasBeginning :d20151216 .
+:avandiaIndication a owl:NamedIndividual, :StatusLine ; rdfs:label "Who the Avandia label says may take it" .
+:useLimited a owl:NamedIndividual, :State ; :aboutDrug :rosiglitazone ; :onLine :avandiaIndication ;
+  :status "indicated only for patients already taking it, or not controlled on other medicines and not taking the one other medicine of its class" ;
+  time:hasTime :useLimitedSpan ; :beganWith :label2011feb ; :endedWith :modified, :modifiedDailyMed ;
+  rdfs:comment "The limit began with the label approved February 3, 2011, three and a half months before the restricted access program. The label before it (supplement 34, October 2008) carried no such limit: its section 1 read 'AVANDIA is indicated as an adjunct to diet and exercise to improve glycemic control in adults with type 2 diabetes mellitus.'" ;
+  dct:source <https://www.accessdata.fda.gov/drugsatfda_docs/label/2011/021071s038,021410s026,021700s010lbl.pdf>,
+    <https://www.accessdata.fda.gov/drugsatfda_docs/label/2011/021071s039lbl.pdf> .
+:useLimitedSpan a owl:NamedIndividual, :Span ; time:hasBeginning :d20110203 ; time:hasEnd :d20140507 .
+:useOpen a owl:NamedIndividual, :State, :OpenEnded ; :aboutDrug :rosiglitazone ; :onLine :avandiaIndication ;
+  :status "indicated for adults with type 2 diabetes, with no limit on which patients" ; time:hasTime :useOpenSpan ; :beganWith :modified, :modifiedDailyMed ;
+  rdfs:comment "The May 2014 label lists the change itself: Indications and Usage, patient population restrictions removal (1) 05/2014." ;
+  dct:source <https://www.accessdata.fda.gov/drugsatfda_docs/label/2014/021071s047s048s049lbl.pdf> .
+:useOpenSpan a owl:NamedIndividual, :Span ; time:hasBeginning :d20140507 .
+:avandiaBox a owl:NamedIndividual, :StatusLine ; rdfs:label "Boxed warning on the Avandia label" .
+:boxHFfirst a owl:NamedIndividual, :State ; :aboutDrug :rosiglitazone ; :onLine :avandiaBox ;
+  :status "box names heart failure only (the first box, 2007)" ; time:hasTime :boxHFfirstSpan ; :beganWith :label2007aug ; :endedWith :label2007 ;
+  rdfs:comment "Heading of the August 2007 box: WARNING: CONGESTIVE HEART FAILURE." ;
+  dct:source <https://www.accessdata.fda.gov/drugsatfda_docs/label/2007/021071s028lbl.pdf> .
+:boxHFfirstSpan a owl:NamedIndividual, :Span ; time:hasBeginning :d20070814 ; time:hasEnd :d20071114 .
+:boxHFandIschemia a owl:NamedIndividual, :State ; :aboutDrug :rosiglitazone ; :onLine :avandiaBox ;
+  :status "box names heart failure and myocardial ischemia" ; time:hasTime :boxHFandIschemiaSpan ; :beganWith :label2007 ; :endedWith :label2011feb ;
+  rdfs:comment "Heading of the November 2007 box: WARNING: CONGESTIVE HEART FAILURE AND MYOCARDIAL ISCHEMIA. The labels of January, July and October 2008 keep it." ;
+  dct:source <https://www.accessdata.fda.gov/drugsatfda_docs/label/2007/021071s031lbl.pdf> .
+:boxHFandIschemiaSpan a owl:NamedIndividual, :Span ; time:hasBeginning :d20071114 ; time:hasEnd :d20110203 .
+:boxHFandMI a owl:NamedIndividual, :State ; :aboutDrug :rosiglitazone ; :onLine :avandiaBox ;
+  :status "box names heart failure and myocardial infarction" ; time:hasTime :boxHFandMISpan ; :beganWith :label2011feb ; :endedWith :modified, :modifiedDailyMed ;
+  rdfs:comment "Heading of the box from the label approved February 3, 2011: WARNING: CONGESTIVE HEART FAILURE AND MYOCARDIAL INFARCTION. The May 2011 label keeps it." ;
+  dct:source <https://www.accessdata.fda.gov/drugsatfda_docs/label/2011/021071s038,021410s026,021700s010lbl.pdf>,
+    <https://www.accessdata.fda.gov/drugsatfda_docs/label/2011/021071s039lbl.pdf> .
+:boxHFandMISpan a owl:NamedIndividual, :Span ; time:hasBeginning :d20110203 ; time:hasEnd :d20140507 .
+:boxHFonly a owl:NamedIndividual, :State, :OpenEnded ; :aboutDrug :rosiglitazone ; :onLine :avandiaBox ;
+  :status "box names heart failure only" ; time:hasTime :boxHFonlySpan ; :beganWith :modified, :modifiedDailyMed ;
+  rdfs:comment "Heading of the May 2014 box: WARNING: CONGESTIVE HEART FAILURE. The heart attack signal stayed in section 5.2 of the label." ;
+  dct:source <https://www.accessdata.fda.gov/drugsatfda_docs/label/2014/021071s047s048s049lbl.pdf> .
+:boxHFonlySpan a owl:NamedIndividual, :Span ; time:hasBeginning :d20140507 .
+:avandiaHFWarning a owl:NamedIndividual, :StatusLine ; rdfs:label "Heart failure in the Avandia boxed warning" .
+:boxNamesHF a owl:NamedIndividual, :State, :OpenEnded ; :aboutDrug :rosiglitazone ; :onLine :avandiaHFWarning ;
+  :status "box warns of congestive heart failure" ; time:hasTime :boxNamesHFSpan ; :beganWith :label2007aug ;
+  rdfs:comment "In every Avandia box from the label approved August 14, 2007 on, through the May 2014 label." ;
+  dct:source <https://www.accessdata.fda.gov/drugsatfda_docs/label/2007/021071s028lbl.pdf>,
+    <https://www.accessdata.fda.gov/drugsatfda_docs/label/2011/021071s039lbl.pdf>,
+    <https://www.accessdata.fda.gov/drugsatfda_docs/label/2014/021071s047s048s049lbl.pdf> .
+:boxNamesHFSpan a owl:NamedIndividual, :Span ; time:hasBeginning :d20070814 .
+
+# ---------------------------------------------------------------------------------------------
+# 8. Canagliflozin (Invokana), 2017 to 2020. Here the approval came first and the announcement second:
+#    signed August 18, dated August 19 in Drugs@FDA, announced August 26.
+# ---------------------------------------------------------------------------------------------
+:canagliflozin a owl:NamedIndividual, :Drug ; rdfs:label "canagliflozin (Invokana)" ;
+  bl:has_active_ingredient <https://drugs.ncats.io/drug/0SAC974Z85> .
+<https://drugs.ncats.io/drug/0SAC974Z85> a owl:NamedIndividual, bl:MolecularEntity ; rdfs:label "canagliflozin (FDA substance record, UNII 0SAC974Z85)" ;
+  skos:exactMatch <https://bioregistry.io/rxnorm:1373458>, obo:CHEBI_73274, mesh:D000068896 .
+:CANVAS a owl:NamedIndividual, :Trial ; rdfs:label "CANVAS Program (CANVAS and CANVAS-R)" ;
+  skos:exactMatch <https://bioregistry.io/clinicaltrials:NCT01032629>, <https://bioregistry.io/clinicaltrials:NCT01989754> ;
+  rdfs:seeAlso <https://pubmed.ncbi.nlm.nih.gov/28605608/> .
+:limbLoss a owl:NamedIndividual, :Endpoint ; rdfs:label "Lower limb amputation" ; skos:closeMatch mesh:D000671 ;
+  rdfs:comment "Recorded as a clinical outcome of treatment. The MeSH term names the procedure, so the link is close, not exact. The Human Phenotype Ontology has no term for it." .
+:placementBasis a owl:NamedIndividual, :Finding ; :aboutDrug :canagliflozin ; :publicOn :d20170728 ; :statedIn :originalBox ; :endpoint :limbLoss ;
+  rdfs:label "2017 label has a boxed warning" ;
+  dct:source <https://www.accessdata.fda.gov/drugsatfda_docs/label/2017/204042s026lbl.pdf> .
+:riskBasis a owl:NamedIndividual, :Finding ; :aboutDrug :canagliflozin ; :publicOn :d20170728 ; :statedIn :originalBox ; :endpoint :limbLoss ;
+  rdfs:label "2017 label section 5.1 identifies increased risk" ;
+  dct:source <https://www.accessdata.fda.gov/drugsatfda_docs/label/2017/204042s026lbl.pdf> .
+:sizeBasis a owl:NamedIndividual, :Finding ; :aboutDrug :canagliflozin ; :publicOn :d20170728 ; :statedIn :originalBox ; :endpoint :limbLoss ;
+  :fromTrial :CANVAS ; rdfs:label "2017 label gives the size of the risk: approximately 2-fold" ;
+  dct:source <https://www.accessdata.fda.gov/drugsatfda_docs/label/2017/204042s026lbl.pdf> .
+:boxPlacement a owl:NamedIndividual, :Entry ; :entryOn :d20170728 ; :aboutDrug :canagliflozin ; :reliesOn :placementBasis ;
+  :describes :boxPresent ; rdfs:label "C — the warning sits in a box" .
+:riskMention a owl:NamedIndividual, :Entry ; :entryOn :d20170728 ; :aboutDrug :canagliflozin ; :reliesOn :riskBasis ;
+  :describes :riskWarned ; rdfs:label "D — the label names an increased risk, whatever its size or position" .
+:riskSize a owl:NamedIndividual, :Entry ; :entryOn :d20170728 ; :aboutDrug :canagliflozin ; :reliesOn :sizeBasis ;
+  :describes :sizeTwofold ; rdfs:label "E — the risk is about twofold" .
+:originalBox a owl:NamedIndividual, :Approval ; :aboutDrug :canagliflozin ; :effectiveOn :d20170725 ; :recordedOn :d20170728 ;
+  :labelPlacement "present" ; rdfs:label "Approval letter signed July 25, 2017: label with a boxed warning about amputation" ;
+  dct:source <https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2017/204042Orig1s026ltr.pdf> .
+:removeBox a owl:NamedIndividual, :Approval ; :aboutDrug :canagliflozin ; :effectiveOn :d20200818 ; :labelPlacement "removed" ;
+  :recordedOn :d20200819 ; rdfs:label "Approval letter signed August 18, 2020: boxed warning about amputation removed" ;
+  rdfs:comment "The Drugs@FDA data file dates the letter and the new label August 19, 2020: one day after signature, seven days before FDA's announcement." ;
+  dct:source <https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2020/204042Orig1s034ltr.pdf>,
+    <https://www.accessdata.fda.gov/drugsatfda_docs/label/2020/204042s034lbl.pdf> .
+:removeBoxDailyMed a owl:NamedIndividual, :Approval ; :aboutDrug :canagliflozin ; :effectiveOn :d20200818 ; :labelPlacement "removed" ;
+  :recordedOn :d20200825 ; :sameActAs :removeBox ; :implements :invBulletin ;
+  rdfs:label "DailyMed version 24 of the Invokana label, published August 25, 2020: the label approved August 18, 2020" ;
+  rdfs:comment "The first version in this set with no boxed warning. Its list of recent changes reads: Boxed Warning, Lower Limb Amputation Removed 08/2020. Published seven days after signature and one day before FDA's announcement. Read December 31, 2026." ;
+  dct:source <https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b9057d3b-b104-4f09-8a61-c61ef9d4a3f3> .
+:invBulletin a owl:NamedIndividual, :Change ; :aboutDrug :canagliflozin ; :publicOn :d20200826 ; :recordedOn :d20200826 ;
+  :revises :placementBasis, :sizeBasis ; rdfs:label "FDA Drug Safety Communication of August 26, 2020: boxed warning about amputation removed" ;
+  dct:source <https://www.fda.gov/drugs/drug-safety-and-availability/fda-removes-boxed-warning-about-risk-leg-and-foot-amputations-diabetes-medicine-canagliflozin> .
+:removeBox :implements :invBulletin .
+:invBulletin :quote "Collectively, these newly identified effects of canagliflozin on heart and kidney disease show significantly enhanced benefit of this medicine.",
+  "Based upon these considerations, we have concluded that the Boxed Warning should be removed. The amputation risk with canagliflozin remains and is still described in the Warnings and Precautions section of the prescribing information." .
+[] a owl:Axiom ; owl:annotatedSource :invBulletin ; owl:annotatedProperty :revises ; owl:annotatedTarget :placementBasis ;
+  dct:source <https://www.fda.gov/drugs/drug-safety-and-availability/fda-removes-boxed-warning-about-risk-leg-and-foot-amputations-diabetes-medicine-canagliflozin> ; dct:date "2020-08-26" ;
+  bl:agent_type <https://w3id.org/biolink/vocab/AgentTypeEnum#automated_agent> ; bl:knowledge_level <https://w3id.org/biolink/vocab/KnowledgeLevelEnum#knowledge_assertion> ;
+  :quote "we have removed the Boxed Warning about amputation risk from the diabetes medicine canagliflozin (Invokana, Invokamet, Invokamet XR) prescribing information" .
+[] a owl:Axiom ; owl:annotatedSource :invBulletin ; owl:annotatedProperty :revises ; owl:annotatedTarget :sizeBasis ;
+  dct:source <https://www.fda.gov/drugs/drug-safety-and-availability/fda-removes-boxed-warning-about-risk-leg-and-foot-amputations-diabetes-medicine-canagliflozin> ; dct:date "2020-08-26" ;
+  bl:agent_type <https://w3id.org/biolink/vocab/AgentTypeEnum#automated_agent> ; bl:knowledge_level <https://w3id.org/biolink/vocab/KnowledgeLevelEnum#knowledge_assertion> ;
+  :quote "Safety information from recent clinical trials also suggests that the risk of amputation, while still increased with canagliflozin, is lower than previously described, particularly when appropriately monitored." .
+:invokanaBox a owl:NamedIndividual, :StatusLine ; rdfs:label "Boxed warning on the Invokana label" .
+:boxPresent a owl:NamedIndividual, :State ; :aboutDrug :canagliflozin ; :onLine :invokanaBox ; :status "boxed warning present" ;
+  time:hasTime :boxPresentSpan ; :beganWith :originalBox ; :endedWith :removeBox .
+:boxPresentSpan a owl:NamedIndividual, :Span ; time:hasBeginning :d20170725 ; time:hasEnd :d20200818 .
+:boxRemoved a owl:NamedIndividual, :State, :OpenEnded ; :aboutDrug :canagliflozin ; :onLine :invokanaBox ; :status "boxed warning removed" ;
+  time:hasTime :boxRemovedSpan ; :beganWith :removeBox .
+:boxRemovedSpan a owl:NamedIndividual, :Span ; time:hasBeginning :d20200818 .
+:invokanaRiskSection a owl:NamedIndividual, :StatusLine ; rdfs:label "Amputation in section 5.1 of the Invokana label" .
+:riskWarned a owl:NamedIndividual, :State, :OpenEnded ; :aboutDrug :canagliflozin ; :onLine :invokanaRiskSection ;
+  :status "section 5.1 warns of an increased risk of lower limb amputation" ; time:hasTime :riskWarnedSpan ; :beganWith :originalBox ;
+  rdfs:comment "Section 5.1 is headed Lower Limb Amputation in the July 2017 label and in the August 2020 label." .
+:riskWarnedSpan a owl:NamedIndividual, :Span ; time:hasBeginning :d20170725 .
+:invokanaRiskWording a owl:NamedIndividual, :StatusLine ; rdfs:label "How the Invokana label words the size of the amputation risk" .
+:sizeTwofold a owl:NamedIndividual, :State ; :aboutDrug :canagliflozin ; :onLine :invokanaRiskWording ;
+  :status "label says: an approximately 2-fold increased risk" ; time:hasTime :sizeTwofoldSpan ;
+  :beganWith :originalBox ; :endedWith :removeBox ;
+  rdfs:comment "July 2017 label, box and section 5.1: An approximately 2-fold increased risk of lower limb amputations." .
+:sizeTwofoldSpan a owl:NamedIndividual, :Span ; time:hasBeginning :d20170725 ; time:hasEnd :d20200818 .
+:sizeAsRates a owl:NamedIndividual, :State, :OpenEnded ; :aboutDrug :canagliflozin ; :onLine :invokanaRiskWording ;
+  :status "label gives event rates and no multiple" ; time:hasTime :sizeAsRatesSpan ; :beganWith :removeBox ;
+  rdfs:comment "August 2020 label, section 5.1: An increased risk ... versus placebo was observed in CANVAS (5.9 vs 2.8 events per 1000 patient-years) and CANVAS-R (7.5 vs 4.2 events per 1000 patient-years). The words 2-fold do not appear in this label." .
+:sizeAsRatesSpan a owl:NamedIndividual, :Span ; time:hasBeginning :d20200818 .
+
+# Evidence types, where the Evidence and Conclusion Ontology has a fitting class.
+:miReview :evidenceType obo:ECO_0000180 . :hfReport :evidenceType obo:ECO_0006151 .
+:boxBasis :evidenceType obo:ECO_0006151 . :placementBasis :evidenceType obo:ECO_0006151 .
+:riskBasis :evidenceType obo:ECO_0006151 . :sizeBasis :evidenceType obo:ECO_0006151 .
+:labelHF :evidenceType obo:ECO_0006151 . :labelIschemia :evidenceType obo:ECO_0006151 .
+
+# Expected answers for these two histories.
+:access :keyed "2013-11-24 review no", "2013-11-25 review yes", "2020-08-26 review yes",
+  "2013-11-24 ahead no", "2013-11-25 ahead yes", "2014-05-06 ahead yes", "2014-05-07 ahead no",
+  "2014-05-06 stale no", "2014-05-07 stale yes", "2014-05-07 silent no" .
+:warning :keyed "2013-11-25 review no", "2020-08-26 review no", "2014-05-07 stale no", "2014-05-07 silent no", "2011-05-18 stale no" .
+:warning14 :keyed "2014-05-07 stale no", "2015-12-16 stale no" .
+:boxPlacement :keyed "2020-08-25 review no", "2020-08-26 review yes",
+  "2020-08-17 stale no", "2020-08-18 stale yes",
+  "2020-08-17 silent no", "2020-08-18 silent yes", "2020-08-25 silent yes", "2020-08-26 silent no" .
+:riskMention :keyed "2020-08-26 review no", "2020-08-18 stale no", "2020-08-26 stale no", "2020-08-18 silent no" .
+:riskSize :keyed "2020-08-25 review no", "2020-08-26 review yes",
+  "2020-08-17 stale no", "2020-08-18 stale yes",
+  "2020-08-17 silent no", "2020-08-18 silent yes", "2020-08-25 silent yes", "2020-08-26 silent no" .
+:sizeTwofold :keyed "2020-08-17 holds yes", "2020-08-18 holds no" .
+:sizeAsRates :keyed "2020-08-17 holds no", "2020-08-18 holds yes" .
+:riskWarned :keyed "2020-08-26 holds yes" .
+:remsRestricted :keyed "2010-09-23 holds no", "2011-12-01 holds yes", "2013-01-25 holds yes", "2013-09-16 holds yes",
+  "2014-05-06 holds yes", "2014-05-07 holds no" .
+:remsEnded :keyed "2015-12-16 holds yes" .
+# The file does not hold the first day of this box, only that it was there by May 18, 2011: earlier days are unknown.
+# Edition 2.3.0: the February 2011 and August 2007 labels were read, so three first days that were held only
+# within limits are now exact. The lines for :boxHFandMI, :useLimited, :boxHFandIschemia, :boxHFfirst, :boxNamesHF
+# and the two 2007 and 2011 approvals were written from the dates before that edition was first run.
+:boxHFandMI :keyed "2010-09-23 holds no", "2011-02-02 holds no", "2011-02-03 holds yes", "2011-05-17 holds yes", "2011-05-18 holds yes", "2014-05-06 holds yes", "2014-05-07 holds no",
+  "2011-02-02 shown no", "2011-02-03 shown yes" .
+:boxHFandIschemia :keyed "2007-11-13 holds no", "2007-11-14 holds yes", "2011-02-02 holds yes", "2011-02-03 holds no",
+  "2007-11-14 shown no", "2007-11-19 shown yes", "2011-02-02 shown yes", "2011-02-03 shown no" .
+:boxHFfirst :keyed "2007-08-14 holds yes", "2007-11-13 holds yes", "2007-11-14 holds no", "2007-08-14 shown no", "2007-08-17 shown yes", "2007-11-14 shown yes", "2007-11-19 shown no" .
+:boxNamesHF :keyed "2007-08-13 holds no", "2007-08-14 holds yes", "2007-08-14 shown no", "2007-08-17 shown yes", "2014-05-08 shown yes" .
+:label2007aug :keyed "2007-08-13 unlisted no", "2007-08-14 unlisted yes", "2007-08-17 unlisted no" .
+:label2011feb :keyed "2011-02-02 unlisted no", "2011-02-03 unlisted no" .
+:boxHFonly :keyed "2014-05-07 holds yes" .
+:boxPresent :keyed "2020-08-17 holds yes", "2020-08-18 holds no" .
+:boxRemoved :keyed "2020-08-17 holds no", "2020-08-18 holds yes" .
+# KNOWN about the same states and entries (section 4b), written from the dates before this edition was first run.
+# A state is shown as in force from the day its approval was shown to the day the approval that ended it was shown.
+:remsRestricted :keyed "2011-05-17 holds no", "2011-05-18 holds yes", "2011-11-13 holds yes", "2012-05-30 holds yes",
+  "2011-05-18 shown no", "2011-05-24 shown yes", "2014-05-07 shown yes", "2014-05-08 shown no" .
+:remsModified :keyed "2014-05-07 shown no", "2014-05-08 shown yes", "2015-12-16 shown yes", "2015-12-17 shown no" .
+:remsEnded :keyed "2015-12-16 shown no", "2015-12-17 shown yes" .
+:useLimited :keyed "2010-09-23 holds no", "2011-02-02 holds no", "2011-02-03 holds yes", "2011-05-18 holds yes", "2014-05-06 holds yes", "2014-05-07 holds no",
+  "2010-09-23 shown no", "2011-02-03 shown yes", "2011-05-18 shown yes", "2014-05-07 shown yes", "2014-05-08 shown no" .
+:useOpen :keyed "2014-05-06 holds no", "2014-05-07 holds yes", "2014-05-07 shown no", "2014-05-08 shown yes" .
+:boxHFandMI :keyed "2014-05-07 shown yes", "2014-05-08 shown no" .
+:boxPresent :keyed "2017-07-25 shown no", "2017-07-28 shown yes", "2020-08-17 shown yes", "2020-08-18 shown yes", "2020-08-19 shown no" .
+:boxRemoved :keyed "2020-08-18 shown no", "2020-08-19 shown yes" .
+:sizeTwofold :keyed "2020-08-18 shown yes", "2020-08-19 shown no" .
+:access :keyed "2011-05-18 review no", "2011-05-24 review no",
+  "2014-05-07 outdated no", "2014-05-08 outdated yes", "2014-05-08 quiet no" .
+:useLimit :keyed "2013-11-24 review no", "2013-11-25 review yes", "2013-11-25 ahead yes", "2014-05-06 ahead yes", "2014-05-07 ahead no",
+  "2014-05-06 stale no", "2014-05-07 stale yes", "2014-05-07 outdated no", "2014-05-08 outdated yes" .
+:warning :keyed "2014-05-08 outdated no", "2014-05-08 quiet no" .
+:boxPlacement :keyed "2020-08-17 outdated no", "2020-08-18 outdated no", "2020-08-19 outdated yes",
+  "2020-08-18 quiet no", "2020-08-19 quiet yes", "2020-08-25 quiet yes", "2020-08-26 quiet no" .
+:riskSize :keyed "2020-08-18 outdated no", "2020-08-19 outdated yes", "2020-08-19 quiet yes", "2020-08-26 quiet no" .
+:riskMention :keyed "2020-08-19 outdated no", "2020-08-19 quiet no" .
+:initial :keyed "2011-05-17 unlisted no", "2011-05-18 unlisted yes", "2011-05-24 unlisted no" .
+:mod2011 :keyed "2011-11-13 unlisted yes", "2011-11-21 unlisted no" .
+:mod2012 :keyed "2012-05-30 unlisted yes", "2012-06-04 unlisted no" .
+:originalBox :keyed "2017-07-25 unlisted yes", "2017-07-28 unlisted no" .
+:notice :keyed "2013-11-24 standing no", "2013-11-25 standing yes" .
+# In effect and not yet shown anywhere: one day for the Invokana letter, one day for the Avandia letter.
+:removeBox :keyed "2020-08-17 unlisted no", "2020-08-18 unlisted yes", "2020-08-19 unlisted no", "2020-08-26 unlisted no" .
+:modified :keyed "2014-05-06 unlisted no", "2014-05-07 unlisted yes", "2014-05-08 unlisted no" .
+
+# ---------------------------------------------------------------------------------------------
+# 9. Estradiol patch (Vivelle-Dot), 2024 to 2026. Announced 354 days ahead; then four sources date the one
+#    approval on four days: FDA's page October 30, its labeling database November 3, its letter November 4,
+#    DailyMed November 5.
+#    The approval :feed1352 and the drug :feed1352drug are FDA's own feed row, loaded by script (section 11).
+#    The records in this section were curated by AI agents from the cited documents.
+# ---------------------------------------------------------------------------------------------
+:vdLabel2024 a owl:NamedIndividual, :Approval ; :aboutDrug :feed1352drug ; :effectiveOn :d20240215 ; :recordedOn :d20240216 ;
+  rdfs:label "Approval of February 15, 2024 (supplement 43): the label read for the 2024 box" ;
+  rdfs:comment "Both days are from the Drugs@FDA data file: action date February 15, letter dated February 16, 2024. The letter was not read." ;
+  dct:source <https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/020538s043lbl.pdf> .
+:vdBoxThree a owl:NamedIndividual, :Finding ; :aboutDrug :feed1352drug ; :publicOn :d20240216 ; :statedIn :vdLabel2024 ;
+  rdfs:label "February 2024 label: the box names cardiovascular disorders, probable dementia and breast cancer" ;
+  :evidenceType obo:ECO_0006151 ;
+  dct:source <https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/020538s043lbl.pdf> .
+:vdBoxEndometrial a owl:NamedIndividual, :Finding ; :aboutDrug :feed1352drug ; :publicOn :d20240216 ; :statedIn :vdLabel2024 ;
+  rdfs:label "February 2024 label: the box names endometrial cancer with unopposed estrogen" ;
+  :evidenceType obo:ECO_0006151 ;
+  dct:source <https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/020538s043lbl.pdf> .
+:vdBoxThree owl:differentFrom :vdBoxEndometrial .
+:hrtBox a owl:NamedIndividual, :Entry ; :entryOn :d20240216 ; :aboutDrug :feed1352drug ; :reliesOn :vdBoxThree ;
+  :describes :vdBoxFour ; rdfs:label "F — the box warns of cardiovascular disorders, breast cancer and probable dementia" .
+:hrtEndometrial a owl:NamedIndividual, :Entry ; :entryOn :d20240216 ; :aboutDrug :feed1352drug ; :reliesOn :vdBoxEndometrial ;
+  :describes :vdBoxEndo ; rdfs:label "G — the box warns of endometrial cancer with unopposed estrogen" .
+:hrtAnnouncement a owl:NamedIndividual, :Change ; :aboutDrug :feed1352drug ; :publicOn :d20251110 ; :recordedOn :d20251110 ;
+  :revises :vdBoxThree ; rdfs:label "HHS and FDA announce removal of boxed warnings from menopausal hormone therapy" ;
+  dct:source <https://www.fda.gov/news-events/press-announcements/hhs-advances-womens-health-removes-misleading-fda-warnings-hormone-replacement-therapy> .
+:feed1352 :implements :hrtAnnouncement ;
+  rdfs:comment "This row's 'shown' day, November 3, 2026, is the labeling database's update date. Three other sources date the same approval. FDA's page of updated hormone therapy labels linked the new label on October 30 (:vd2026fdaPage); the Drugs@FDA data file dates the label file October 30 and the letter November 4; DailyMed published the label on November 5 (:vd2026dailyMed). The file holds the page and the DailyMed publication each as its own record; the letter's date is in this note only. What was shown counts from the earliest: October 30, the day of signature." ;
+  dct:source <https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/020538Orig1s047ltr.pdf> .
+[] a owl:Axiom ; owl:annotatedSource :hrtAnnouncement ; owl:annotatedProperty :revises ; owl:annotatedTarget :vdBoxThree ;
+  dct:source <https://www.fda.gov/news-events/press-announcements/hhs-advances-womens-health-removes-misleading-fda-warnings-hormone-replacement-therapy> ; dct:date "2025-11-10" ;
+  bl:agent_type <https://w3id.org/biolink/vocab/AgentTypeEnum#automated_agent> ; bl:knowledge_level <https://w3id.org/biolink/vocab/KnowledgeLevelEnum#knowledge_assertion> ;
+  :quote "The agency is working with companies to update language in product labeling to remove references to risks of cardiovascular disease, breast cancer, and probable dementia. The FDA is not seeking to remove the boxed warning for endometrial cancer for systemic estrogen-alone products." .
+:vd2026fdaPage a owl:NamedIndividual, :Approval ; :aboutDrug :feed1352drug ; :effectiveOn :d20261030 ; :recordedOn :d20261030 ;
+  :sameActAs :feed1352 ; :implements :hrtAnnouncement ;
+  rdfs:label "FDA's page of menopausal hormone therapies with updated prescribing information, current as of October 30, 2026: it links the Vivelle-Dot label approved that day" ;
+  rdfs:comment "The page reads 'Content current as of: 10/30/2026' and links the label file of supplement 47. The Drugs@FDA data file dates that label file October 30 as well. Read December 31, 2026." ;
+  dct:source <https://www.fda.gov/drugs/drug-safety-and-availability/menopausal-hormone-therapies-updated-prescribing-information> .
+:vd2026dailyMed a owl:NamedIndividual, :Approval ; :aboutDrug :feed1352drug ; :effectiveOn :d20261030 ; :recordedOn :d20261105 ;
+  :sameActAs :feed1352 ; :implements :hrtAnnouncement ;
+  rdfs:label "DailyMed version 19 of the Vivelle-Dot label, published November 5, 2026: the label approved October 30, 2026" ;
+  rdfs:comment "The first version in this set whose box is headed WARNING: ENDOMETRIAL CANCER WITH UNOPPOSED ESTROGEN IN WOMEN WITH A UTERUS. Read December 31, 2026." ;
+  dct:source <https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5ccb77f9-d47b-4381-ad5c-5b92524e1c4a> .
+:minivelleDailyMed a owl:NamedIndividual, :Approval ; :aboutDrug :feed1345drug ; :effectiveOn :d20261030 ; :recordedOn :d20261116 ;
+  :sameActAs :feed1345 ;
+  rdfs:label "DailyMed version 22 of the Minivelle label, published November 16, 2026: the label approved October 30, 2026" ;
+  rdfs:comment "Seventeen days after signature. Version 21, published November 12, 2026, still carried the box that names four risks. The file holds no entry or state for Minivelle; this record gives the day a reader of DailyMed could first see its new box. Read December 31, 2026." ;
+  dct:source <https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6c5c47ab-28ee-11e1-bfc2-0800200c9a66> .
+:vivelleDotBox a owl:NamedIndividual, :StatusLine ; rdfs:label "Boxed warning on the Vivelle-Dot label" .
+:vdBoxFour a owl:NamedIndividual, :State ; :aboutDrug :feed1352drug ; :onLine :vivelleDotBox ;
+  :status "box names endometrial cancer, cardiovascular disorders, probable dementia and breast cancer" ;
+  time:hasTime :vdBoxFourSpan ; :knownFrom :vdLabel2024 ; :endedWith :feed1352, :vd2026fdaPage, :vd2026dailyMed ;
+  rdfs:comment "Heading of the February 2024 box: WARNING: ENDOMETRIAL CANCER, CARDIOVASCULAR DISORDERS, PROBABLE DEMENTIA, and BREAST CANCER. The box carried these warnings before 2024 as well. This file does not hold the day it began, so the first day is bounded, not assumed, and earlier days answer unknown." ;
+  dct:source <https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/020538s043lbl.pdf> .
+:vdBoxFourSpan a owl:NamedIndividual, :Span ; time:hasBeginning :vdBoxFourFirst ; time:hasEnd :d20261030 .
+:vdBoxFourFirst a owl:NamedIndividual, :Day ; :notAfter :d20240215 ;
+  rdfs:label "first day of the Vivelle-Dot box that names four risks" ;
+  rdfs:comment "Not after February 15, 2024. A day known only within limits." .
+:vdBoxOne a owl:NamedIndividual, :State, :OpenEnded ; :aboutDrug :feed1352drug ; :onLine :vivelleDotBox ;
+  :status "box names endometrial cancer only" ; time:hasTime :vdBoxOneSpan ; :beganWith :feed1352, :vd2026fdaPage, :vd2026dailyMed ;
+  rdfs:comment "Heading of the October 2026 box: WARNING: ENDOMETRIAL CANCER WITH UNOPPOSED ESTROGEN IN WOMEN WITH A UTERUS. The box was narrowed, not removed. The October 2026 label still lists breast cancer, active or past blood clots, stroke and heart attack as contraindications, and section 5.1 still warns of blood clots and stroke. The dementia subsection was removed; the trial result stays in sections 8.5 and 14." ;
+  dct:source <https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/020538s047lbl.pdf> .
+:vdBoxOneSpan a owl:NamedIndividual, :Span ; time:hasBeginning :d20261030 .
+:vivelleDotEndo a owl:NamedIndividual, :StatusLine ; rdfs:label "Endometrial cancer in the Vivelle-Dot boxed warning" .
+:vdBoxEndo a owl:NamedIndividual, :State, :OpenEnded ; :aboutDrug :feed1352drug ; :onLine :vivelleDotEndo ;
+  :status "box warns of endometrial cancer with unopposed estrogen" ; time:hasTime :vdBoxEndoSpan ; :knownFrom :vdLabel2024 ;
+  rdfs:comment "In the box of the February 2024 label and of the October 2026 label. The file does not hold the day it began." ;
+  dct:source <https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/020538s043lbl.pdf>,
+    <https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/020538s047lbl.pdf> .
+:vdBoxEndoSpan a owl:NamedIndividual, :Span ; time:hasBeginning :vdBoxEndoFirst .
+:vdBoxEndoFirst a owl:NamedIndividual, :Day ; :notAfter :d20240215 ;
+  rdfs:label "first day of the endometrial cancer warning in the Vivelle-Dot box" ;
+  rdfs:comment "Not after February 15, 2024. A day known only within limits." .
+:hrtBox :keyed "2025-11-09 review no", "2025-11-10 review yes", "2026-11-03 review yes",
+  "2025-11-09 ahead no", "2025-11-10 ahead yes", "2026-10-29 ahead yes", "2026-10-30 ahead no",
+  "2026-10-29 stale no", "2026-10-30 stale yes", "2026-10-30 silent no" .
+:hrtEndometrial :keyed "2025-11-10 review no", "2026-11-03 review no", "2026-10-30 stale no", "2026-10-30 silent no" .
+:vdBoxFour :keyed "2020-08-26 holds unknown", "2024-02-15 holds yes", "2026-10-29 holds yes", "2026-10-30 holds no" .
+:vdBoxOne :keyed "2026-10-29 holds no", "2026-10-30 holds yes" .
+:feed1352 :keyed "2026-10-29 unlisted no" .
+# KNOWN about the same states and entries, written from the dates before this edition was first run.
+# Edition 2.3.0: FDA's own page linked the new label on October 30, so the shown answers turn that day, not on
+# November 3. The three lines below were rewritten from the dates before that edition was first run.
+:vdBoxFour :keyed "2020-08-26 shown unknown", "2024-02-15 shown unknown", "2024-02-16 shown yes", "2026-10-29 shown yes", "2026-10-30 shown no", "2026-11-03 shown no" .
+:vdBoxEndo :keyed "2024-02-15 shown unknown", "2024-02-16 shown yes", "2026-11-03 shown yes" .
+:vdBoxOne :keyed "2026-10-29 shown no", "2026-10-30 shown yes", "2026-11-03 shown yes" .
+:hrtBox :keyed "2026-10-29 outdated no", "2026-10-30 outdated yes", "2026-11-03 outdated yes", "2026-10-30 quiet no", "2026-11-03 quiet no" .
+# Each source's own record: in effect, and not yet shown by that source.
+:vd2026fdaPage :keyed "2026-10-29 unlisted no", "2026-10-30 unlisted no" .
+:vd2026dailyMed :keyed "2026-10-30 unlisted yes", "2026-11-04 unlisted yes", "2026-11-05 unlisted no" .
+:minivelleDailyMed :keyed "2026-10-30 unlisted yes", "2026-11-12 unlisted yes", "2026-11-16 unlisted no" .
+:modifiedDailyMed :keyed "2014-05-06 unlisted no", "2014-05-07 unlisted yes", "2014-05-11 unlisted yes", "2014-05-12 unlisted no" .
+:removeBoxDailyMed :keyed "2020-08-17 unlisted no", "2020-08-18 unlisted yes", "2020-08-24 unlisted yes", "2020-08-25 unlisted no" .
+:hrtEndometrial :keyed "2026-11-03 outdated no", "2026-11-03 quiet no" .
+:vdLabel2024 :keyed "2024-02-15 unlisted yes", "2024-02-16 unlisted no" .
+
+# ---------------------------------------------------------------------------------------------
+# 9a. The committee's open list (section 4, closing a review). Written from the dates before the first run.
+#     A and L wait from the notice of November 25, 2013 until their later versions are entered on May 8, 2014.
+#     C and F have no later version in this file, so they are still waiting on its last day.
+:access :keyed "2013-11-24 waiting no", "2013-11-25 waiting yes", "2014-05-07 waiting yes", "2014-05-08 waiting no", "2026-11-03 waiting no" .
+:useLimit :keyed "2013-11-25 waiting yes", "2014-05-07 waiting yes", "2014-05-08 waiting no" .
+:warning :keyed "2013-11-25 waiting no", "2014-05-08 waiting no" .
+:access14 :keyed "2014-05-08 review no", "2014-05-08 waiting no", "2026-11-03 waiting no",
+  "2015-12-15 stale no", "2015-12-16 stale yes", "2015-12-16 outdated no", "2015-12-17 outdated yes" .
+:useLimit14 :keyed "2014-05-08 review no", "2014-05-08 waiting no", "2026-11-03 stale no" .
+:boxPlacement :keyed "2020-08-25 waiting no", "2020-08-26 waiting yes", "2026-11-03 waiting yes" .
+:hrtBox :keyed "2025-11-09 waiting no", "2025-11-10 waiting yes", "2026-11-03 waiting yes" .
+:hrtEndometrial :keyed "2026-11-03 waiting no" .
+
+# 9b. KNOWN about products that share an ingredient (section 4c). Written from the dates and the ingredient
+#     records before the first run. Minivelle and Vivelle point to the same estradiol record as Vivelle-Dot;
+#     Enjuvia's ingredient differs, so the class-wide announcement does not mark it; Opsynvi has no ingredient
+#     record on file: unknown. Avandamet and Avandaryl point to rosiglitazone's record and to one more each.
+:rosiglitazone :keyed "2013-11-24 ingredient no", "2013-11-25 ingredient yes" .
+:avandamet :keyed "2013-11-24 ingredient no", "2013-11-25 ingredient yes" .
+:avandaryl :keyed "2013-11-24 ingredient no", "2013-11-25 ingredient yes", "2020-08-26 ingredient yes" .
+:canagliflozin :keyed "2020-08-25 ingredient no", "2020-08-26 ingredient yes" .
+:feed1352drug :keyed "2025-11-09 ingredient no", "2025-11-10 ingredient yes", "2026-11-03 ingredient yes" .
+:feed1345drug :keyed "2025-11-09 ingredient no", "2025-11-10 ingredient yes", "2026-11-03 ingredient yes" .
+:feed1351drug :keyed "2025-11-09 ingredient no", "2025-11-10 ingredient yes" .
+:feed1338drug :keyed "2025-11-10 ingredient no", "2026-11-03 ingredient no" .
+:feed2084drug :keyed "2025-11-10 ingredient no" .
+:feed3108drug :keyed "2025-11-10 ingredient unknown" .
+
+# ---------------------------------------------------------------------------------------------
+# 10. One date on which two FDA sources disagree (Enjuvia). Both records are kept; the signed letter decides.
+#     :feed1338 is the database row as FDA shows it, loaded by script (section 11).
+# ---------------------------------------------------------------------------------------------
+:feed1338letter a owl:NamedIndividual, :Approval ; :aboutDrug :feed1338drug ; :effectiveOn :d20260212 ;
+  :recordedOn :d20260212 ; :corrects :feed1338 ;
+  rdfs:label "Signed approval letter, NDA 021443 S-014: approved, effective on the date of this letter" ;
+  dct:source <https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/021443Orig1s014ltr.pdf> ;
+  :sourceConflict "FDA's Safety-related Labeling Changes database dates this supplement November 14, 2025. The signed letter and Drugs@FDA date it February 12, 2026, and the letter says the application was received November 21, 2025. This file follows the signed letter and keeps the database row as a corrected record, so the 90 days the row implies are not counted as a listing delay." ;
+  rdfs:comment "The Drugs@FDA data file dates the letter and the label February 12, 2026, the signature day." ;
+  :keyed "2025-12-01 unlisted no", "2026-02-12 unlisted no", "2026-12-29 unlisted no" .
+:feed1338 owl:differentFrom :feed1338letter ;
+  :keyed "2026-02-11 standing no", "2026-02-12 standing no", "2026-12-29 standing no" .
+:feed1338letter :keyed "2026-02-11 standing no", "2026-02-12 standing yes", "2026-12-29 standing yes" .

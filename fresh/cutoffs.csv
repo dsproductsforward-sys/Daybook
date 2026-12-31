@@ -1,0 +1,19 @@
+cutoff,why
+2009-06-30,day before transition t1; before entries open
+2009-07-01,day of transition t1; before entries open
+2009-10-18,day before transition t2; before entries open
+2009-10-19,day of transition t2; before entries open
+2011-07-21,day before transition t3; before entries open
+2011-07-22,day of transition t3
+2012-01-19,day before notice n1; day before transition t4
+2012-01-20,day of notice n1; day of transition t4
+2012-12-10,day before notice n2; day before transition t5
+2012-12-11,day of notice n2; day of transition t5
+2014-09-18,day before notice n3; day before notice n4; day before transition t6; day before transition t7
+2014-09-19,day of notice n3; day of notice n4; day of transition t6; day of transition t7
+2015-03-08,day before notice n5
+2015-03-09,day of notice n5
+2016-12-15,day before notice n6; day before notice n7; day before notice n8; day before transition t8; day before transition t9
+2016-12-16,day of notice n6; day of notice n7; day of notice n8; day of transition t8; day of transition t9
+2018-05-31,day before notice n9; day before transition t10
+2018-06-01,day of notice n9; day of transition t10

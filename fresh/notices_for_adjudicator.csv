@@ -1,0 +1,10 @@
+id,public_day,document_id,text_locator
+n1,2012-01-20,ltr2012jan,ltr2012jan p1; lbl2012jan section 5.4 p3
+n2,2012-12-11,lbl2012dec,ltr2012dec p1; lbl2012dec section 5.4 p3
+n3,2014-09-19,lbl2014sep,ltr2014sep p1 (S-036); lbl2014sep section 5.1 p2-3
+n4,2014-09-19,ltr2014sep,ltr2014sep p2-3
+n5,2015-03-09,dsc2015,dsc2015 p1-2
+n6,2016-12-16,lbl2016dec,lbl2016dec p1 (Boxed Warning-Removed 12/2016)
+n7,2016-12-16,lbl2016dec,lbl2016dec section 5.1 p3-4; ltr2016dec p1
+n8,2016-12-16,ltr2016dec,ltr2016dec p3
+n9,2018-06-01,lbl2018jun,ltr2018jun p1; lbl2018jun section 5.5 p4

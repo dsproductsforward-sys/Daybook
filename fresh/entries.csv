@@ -1,0 +1,5 @@
+id,open_day,tracks,finding_ids,justification
+entryBox,2011-07-22,The FDA label for varenicline carries serious neuropsychiatric events in a boxed warning.,boxPlacement,ILLUSTRATIVE line. Rests on the box in lbl2011base p1-2. Tracks placement only.
+entryNps,2011-07-22,Serious neuropsychiatric events have been reported with varenicline; monitor and stop the drug if they occur.,npsRisk,"ILLUSTRATIVE line. Rests on section 5.1 in lbl2011base p2-3. Tracks the risk, not its placement."
+entryCv,2011-07-22,Certain cardiovascular events were more frequent with varenicline than placebo in patients with stable cardiovascular disease.,cvTrial,"ILLUSTRATIVE line. Rests on section 5.4 in lbl2011base p3. This rationale is not changed by the December 16, 2016 document."
+entryRems,2011-07-22,Varenicline is dispensed under a REMS consisting of a Medication Guide and assessments.,remsNeed,"ILLUSTRATIVE line. Rests on ltr2009rems p1, continued in ltr2011base p4."

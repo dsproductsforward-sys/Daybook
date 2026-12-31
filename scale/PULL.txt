@@ -1,0 +1,2 @@
+Pulled 2026-12-31T06:13:03Z from https://www.accessdata.fda.gov/scripts/cder/safetylabelingchanges/index.cfm?event=searchResult.page
+13131 rows

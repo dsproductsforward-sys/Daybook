@@ -1,0 +1,199 @@
+
+# v1.0.0 · Two timelines, validity intervals, bounded days, three-valued answers and a leak guard.
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix obo: <http://purl.obolibrary.org/obo/> .
+@prefix dct: <http://purl.org/dc/terms/> .
+
+# Where a day stands against the selected day: on or before it, after it, or unplaced.
+# Answers that depend on an unplaced day are unknown.
+:later a owl:ObjectProperty ; owl:inverseOf :earlier ; rdfs:label "later than" .
+:AfterCutoff a owl:Class ; rdfs:label "Day after the selected day" ; owl:disjointWith :InPeriod ;
+  rdfs:comment "Proven later than the selected day. Disjoint from InPeriod, so an order that loops through the selected day is inconsistent." .
+[ a owl:Restriction ; owl:onProperty :later ; owl:someValuesFrom :Cutoff ] rdfs:subClassOf :AfterCutoff .
+
+# A day known only within limits, such as a month. No ISO day is asserted for it.
+:notBefore a owl:ObjectProperty ; rdfs:domain :Day ; rdfs:range :Day ; rdfs:label "not before" ;
+  rdfs:comment "Earliest possible day of a day known only within limits." .
+:notAfter a owl:ObjectProperty ; rdfs:domain :Day ; rdfs:range :Day ; rdfs:label "not after" ;
+  rdfs:comment "Latest possible day of a day known only within limits." .
+[ a owl:Restriction ; owl:onProperty :notAfter ; owl:someValuesFrom :InPeriod ] rdfs:subClassOf :InPeriod .
+[ a owl:Restriction ; owl:onProperty :notBefore ; owl:someValuesFrom :AfterCutoff ] rdfs:subClassOf :AfterCutoff .
+
+# One day of each kind per record. Two different days of one kind make the file inconsistent.
+:publicOn a owl:FunctionalProperty . :effectiveOn a owl:FunctionalProperty . :entryOn a owl:FunctionalProperty .
+:recordedOn a owl:ObjectProperty, owl:FunctionalProperty ; rdfs:range :Day ; rdfs:label "recorded on" ;
+  rdfs:comment "Record time: the day this record entered the file, or the day a source database first showed it. Kept apart from the public day and the effective day." .
+:publicOn rdfs:label "public on" . :effectiveOn rdfs:label "effective on" . :entryOn rdfs:label "opened on" .
+
+:PublicByCutoff a owl:Class ; rdfs:label "Public by the selected day" ;
+  owl:equivalentClass [ a owl:Restriction ; owl:onProperty :publicOn ; owl:someValuesFrom :InPeriod ] .
+:NotYetPublic a owl:Class ; rdfs:label "Proven not public until after the selected day" ;
+  rdfs:comment "What a dated export has to leave out." ;
+  owl:equivalentClass [ a owl:Restriction ; owl:onProperty :publicOn ; owl:someValuesFrom :AfterCutoff ] .
+:RecordedByCutoff a owl:Class ; rdfs:label "Recorded by the selected day" ;
+  owl:equivalentClass [ a owl:Restriction ; owl:onProperty :recordedOn ; owl:someValuesFrom :InPeriod ] .
+
+# A correction keeps both records. The earlier one counts until the day its correction was recorded.
+:corrects a owl:ObjectProperty ; rdfs:domain :Change ; rdfs:range :Change ; rdfs:label "corrects" ;
+  rdfs:subPropertyOf prov:wasRevisionOf ;
+  rdfs:comment "A later record of the same notice that replaces an earlier, mistaken record. Different from revises, where the regulator changed its view." .
+:correctedBy a owl:ObjectProperty ; owl:inverseOf :corrects ; rdfs:label "corrected by" .
+:CurrentRecord a owl:Class ; rdfs:label "Record with no correction in this file" ;
+  rdfs:subClassOf :Change, [ a owl:Restriction ; owl:onProperty :correctedBy ;
+    owl:maxCardinality "0"^^xsd:nonNegativeInteger ] ;
+  rdfs:comment "Closure statement written when the file is built." .
+:StandingChange a owl:Class ; rdfs:label "Notice that counts on the selected day" ;
+  owl:equivalentClass [ a owl:Class ; owl:intersectionOf ( :Change
+    [ a owl:Restriction ; owl:onProperty :publicOn ; owl:someValuesFrom :InPeriod ]
+    [ a owl:Restriction ; owl:onProperty :recordedOn ; owl:someValuesFrom :InPeriod ]
+    [ a owl:Class ; owl:unionOf ( :CurrentRecord
+      [ a owl:Restriction ; owl:onProperty :correctedBy ; owl:someValuesFrom
+        [ a owl:Restriction ; owl:onProperty :recordedOn ; owl:someValuesFrom :AfterCutoff ] ] ) ] ) ] .
+:ExcludedChange a owl:Class ; rdfs:label "Notice proven not to count on the selected day" ;
+  owl:disjointWith :StandingChange ;
+  rdfs:comment "Public later, recorded later, or already replaced by a correction." ;
+  owl:equivalentClass [ a owl:Class ; owl:intersectionOf ( :Change [ a owl:Class ; owl:unionOf (
+    [ a owl:Restriction ; owl:onProperty :publicOn ; owl:someValuesFrom :AfterCutoff ]
+    [ a owl:Restriction ; owl:onProperty :recordedOn ; owl:someValuesFrom :AfterCutoff ]
+    [ a owl:Restriction ; owl:onProperty :correctedBy ; owl:someValuesFrom :RecordedByCutoff ] ) ] ) ] .
+
+# Three answers for an entry: review triggered, no counted notice, or neither can be proven.
+:NoTriggerByCutoff a owl:Class ; rdfs:label "No counted notice against this entry by the selected day" ;
+  rdfs:comment "Proven from the closure statements below. It says the file holds no counted notice. It does not clear an entry clinically." ;
+  owl:equivalentClass [ a owl:Class ; owl:intersectionOf ( :Entry [ a owl:Class ; owl:unionOf (
+    [ a owl:Restriction ; owl:onProperty :entryOn ; owl:someValuesFrom :AfterCutoff ]
+    [ a owl:Restriction ; owl:onProperty :triggeredBy ; owl:allValuesFrom :ExcludedChange ] ) ] ) ] .
+
+# Leak guard. An entry already open cannot rest on a finding that is not public yet.
+:OpenEntry a owl:Class ; rdfs:label "Entry open by the selected day" ;
+  owl:equivalentClass [ a owl:Class ; owl:intersectionOf ( :Entry
+    [ a owl:Restriction ; owl:onProperty :entryOn ; owl:someValuesFrom :InPeriod ] ) ] .
+:RestsOnFuture a owl:Class ; rdfs:label "Rests on a finding not yet public" ; owl:disjointWith :OpenEntry ;
+  owl:equivalentClass [ a owl:Restriction ; owl:onProperty :reliesOn ; owl:someValuesFrom :NotYetPublic ] .
+
+# Validity intervals, with OWL-Time. A state holds from its first day up to, not including, its end day.
+time:ProperInterval a owl:Class .
+time:hasBeginning a owl:ObjectProperty . time:hasEnd a owl:ObjectProperty .
+:State a owl:Class ; rdfs:label "Regulatory state" ;
+  rdfs:subClassOf time:ProperInterval,
+    [ a owl:Restriction ; owl:onProperty time:hasBeginning ; owl:maxCardinality "1"^^xsd:nonNegativeInteger ],
+    [ a owl:Restriction ; owl:onProperty time:hasEnd ; owl:maxCardinality "1"^^xsd:nonNegativeInteger ] ;
+  rdfs:comment "A status with a validity interval. The end day is the first day the status no longer holds." .
+:OpenEnded a owl:Class ; rdfs:label "State with no end in this file" ;
+  rdfs:subClassOf :State, [ a owl:Restriction ; owl:onProperty time:hasEnd ;
+    owl:maxCardinality "0"^^xsd:nonNegativeInteger ] ;
+  rdfs:comment "Closure statement written when the file is built." .
+:status a owl:DatatypeProperty ; rdfs:domain :State ; rdfs:range xsd:string ; rdfs:label "status" .
+:beganWith a owl:ObjectProperty ; rdfs:domain :State ; rdfs:range :Approval ; rdfs:label "began with" .
+:endedWith a owl:ObjectProperty ; rdfs:domain :State ; rdfs:range :Approval ; rdfs:label "ended with" .
+:HoldsAtCutoff a owl:Class ; rdfs:label "State in force on the selected day" ;
+  owl:equivalentClass [ a owl:Class ; owl:intersectionOf ( :State
+    [ a owl:Restriction ; owl:onProperty time:hasBeginning ; owl:someValuesFrom :InPeriod ]
+    [ a owl:Class ; owl:unionOf ( :OpenEnded
+      [ a owl:Restriction ; owl:onProperty time:hasEnd ; owl:someValuesFrom :AfterCutoff ] ) ] ) ] .
+:ExpiredByCutoff a owl:Class ; rdfs:label "State ended by the selected day" ;
+  owl:equivalentClass [ a owl:Class ; owl:intersectionOf ( :State
+    [ a owl:Restriction ; owl:onProperty time:hasEnd ; owl:someValuesFrom :InPeriod ] ) ] .
+:NotYetBegun a owl:Class ; rdfs:label "State not begun by the selected day" ;
+  owl:equivalentClass [ a owl:Class ; owl:intersectionOf ( :State
+    [ a owl:Restriction ; owl:onProperty time:hasBeginning ; owl:someValuesFrom :AfterCutoff ] ) ] .
+[] a owl:AllDisjointClasses ; owl:members ( :HoldsAtCutoff :ExpiredByCutoff :NotYetBegun ) .
+[] a owl:AllDisjointClasses ; owl:members ( :State :Change :Drug :Trial :Endpoint :Finding :Entry :Approval :Day ) .
+
+# Two timelines for an approval: the day it took effect and the day the source showed it.
+:EffectiveUnrecorded a owl:Class ; rdfs:label "In effect, not yet shown by the source" ;
+  owl:equivalentClass [ a owl:Class ; owl:intersectionOf ( :Approval
+    [ a owl:Restriction ; owl:onProperty :effectiveOn ; owl:someValuesFrom :InPeriod ]
+    [ a owl:Restriction ; owl:onProperty :recordedOn ; owl:someValuesFrom :AfterCutoff ] ) ] .
+:NotYetEffective a owl:Class ; rdfs:label "Approval not in effect by the selected day" ;
+  owl:equivalentClass [ a owl:Class ; owl:intersectionOf ( :Approval
+    [ a owl:Restriction ; owl:onProperty :effectiveOn ; owl:someValuesFrom :AfterCutoff ] ) ] .
+# A duration, with a rule on its length.
+:daysToListing a owl:DatatypeProperty, owl:FunctionalProperty ; rdfs:domain :Approval ; rdfs:range xsd:integer ;
+  rdfs:label "days from signature to listing" ;
+  rdfs:comment "Whole days from the effective day to the recorded day. Written by the importer from the two ISO days and checked against them." .
+:SlowListing a owl:Class ; rdfs:label "Listed 30 days or more after signature" ;
+  owl:equivalentClass [ a owl:Class ; owl:intersectionOf ( :Approval
+    [ a owl:Restriction ; owl:onProperty :daysToListing ; owl:someValuesFrom
+      [ a rdfs:Datatype ; owl:onDatatype xsd:integer ; owl:withRestrictions ( [ xsd:minInclusive 30 ] ) ] ] ) ] .
+
+# Independent support. Two reports of one trial are not two bodies of evidence.
+:independentOf a owl:ObjectProperty, owl:SymmetricProperty, owl:IrreflexiveProperty ;
+  rdfs:domain :Finding ; rdfs:range :Finding ; rdfs:label "independent of" ;
+  rdfs:comment "Curated statement that two findings come from separate studies. One rule per trial, written when the file is built, makes the statement inconsistent for two findings of the same trial." .
+:UnrevisedByCutoff a owl:Class ; rdfs:label "Finding public and untouched by any counted notice" ;
+  owl:equivalentClass [ a owl:Class ; owl:intersectionOf ( :Finding
+    [ a owl:Restriction ; owl:onProperty :publicOn ; owl:someValuesFrom :InPeriod ]
+    [ a owl:Restriction ; owl:onProperty :revisedBy ; owl:allValuesFrom :ExcludedChange ] ) ] .
+:StillSupported a owl:Class ; rdfs:label "Review triggered, with an independent basis left untouched" ;
+  owl:equivalentClass [ a owl:Class ; owl:intersectionOf ( :ReviewByCutoff
+    [ a owl:Restriction ; owl:onProperty :reliesOn ; owl:someValuesFrom [ a owl:Class ; owl:intersectionOf (
+      :UnrevisedByCutoff
+      [ a owl:Restriction ; owl:onProperty :independentOf ; owl:someValuesFrom :RevisedByCutoff ] ) ] ] ) ] .
+
+# Provenance and evidence vocabularies. Terms are declared here, with no remote import.
+# Checked in the source files: PROV-O; IAO 2026-03-30; SEPIO 2023-06-13; ECO 2026-12-15; HP 2026-12-09; Biolink 4.6.0.
+prov:wasRevisionOf a owl:ObjectProperty . prov:Entity a owl:Class .
+:revisionOf rdfs:subPropertyOf prov:wasRevisionOf .
+:Finding rdfs:subClassOf prov:Entity . :Entry rdfs:subClassOf prov:Entity .
+obo:IAO_0000030 a owl:Class ; rdfs:label "information content entity" .
+obo:IAO_0000310 a owl:Class ; rdfs:label "document" .
+:Finding rdfs:subClassOf obo:IAO_0000030 . :Entry rdfs:subClassOf obo:IAO_0000030 .
+:ReportAppearance rdfs:subClassOf obo:IAO_0000310 .
+:Entry skos:closeMatch obo:SEPIO_0000001 . :reliesOn skos:closeMatch obo:SEPIO_0000440 .
+:evidenceType a owl:AnnotationProperty ; rdfs:label "evidence type" ;
+  rdfs:comment "Evidence and Conclusion Ontology class for a finding. ECO has no term for a pooled analysis or a regulatory determination, so only two types are used." .
+:quote a owl:AnnotationProperty ; rdfs:label "supporting passage" ;
+  rdfs:comment "Words copied from the cited document that justify one link." .
+:keyed a owl:AnnotationProperty ; rdfs:label "expected answer" ;
+  rdfs:comment "An answer this file expects of a reasoner: a day, a question and yes, no or unknown. Select the day (make it the one :Cutoff) and classify. review: yes is :ReviewByCutoff, no is :NoTriggerByCutoff. holds: yes is :HoldsAtCutoff, no is :ExpiredByCutoff or :NotYetBegun. unlisted: yes is :EffectiveUnrecorded, no is :NotYetEffective or :RecordedByCutoff. unknown means the reasoner proves neither. The build re-derives every one under HermiT." .
+:dataKind a owl:AnnotationProperty ; rdfs:label "kind of record" ;
+  rdfs:comment "Where a record came from. Records without this mark were curated by AI agents from the cited public sources and are not independently validated, except where the paper says so." .
+bl:agent_type a owl:AnnotationProperty . bl:knowledge_level a owl:AnnotationProperty .
+:miReview :evidenceType obo:ECO_0000180 . :hfReport :evidenceType obo:ECO_0006151 .
+:boxBasis :evidenceType obo:ECO_0006151 . :placementBasis :evidenceType obo:ECO_0006151 .
+:riskBasis :evidenceType obo:ECO_0006151 . :labelHF :evidenceType obo:ECO_0006151 .
+:labelIschemia :evidenceType obo:ECO_0006151 .
+# ChEBI and RxNorm identifiers read from the Drug Ontology ingredient table of December 29, 2026.
+:rosiglitazone skos:exactMatch obo:CHEBI_50122, <https://bioregistry.io/rxnorm:84108> .
+:canagliflozin skos:exactMatch obo:CHEBI_73274, <https://bioregistry.io/rxnorm:1373458> .
+:mi skos:closeMatch obo:HP_0001658 . :hf skos:closeMatch obo:HP_0001635 .
+:publicOn skos:closeMatch bl:creation_date . :recordedOn skos:closeMatch bl:update_date .
+
+# The two curated links that decide the worked examples, each with the passage that supports it.
+[] a owl:Axiom ; owl:annotatedSource :notice ; owl:annotatedProperty :revises ; owl:annotatedTarget :accessBasis ;
+  dct:source <https://fda.report/media/94871/Drug-Safety-Communication--Rosiglitazone-%2528PDF%2529.pdf> ;
+  bl:agent_type "automated_agent" ; bl:knowledge_level "knowledge_assertion" ;
+  :quote "In 2013, we required removal of the prescribing and dispensing restrictions for rosiglitazone medicines after determining that data did not demonstrate an increased risk of heart attack with rosiglitazone medicines compared to the standard type 2 diabetes medicines metformin and sulfonylurea." .
+[] a owl:Axiom ; owl:annotatedSource :invBulletin ; owl:annotatedProperty :revises ; owl:annotatedTarget :placementBasis ;
+  dct:source <https://www.fda.gov/drugs/drug-safety-and-availability/fda-removes-boxed-warning-about-risk-leg-and-foot-amputations-diabetes-medicine-canagliflozin> ;
+  bl:agent_type "automated_agent" ; bl:knowledge_level "knowledge_assertion" ;
+  :quote "we have removed the Boxed Warning about amputation risk from the diabetes medicine canagliflozin (Invokana, Invokamet, Invokamet XR) prescribing information" .
+
+# Record time for the two notices. Each was taken from its public source, so the two days coincide.
+:notice :recordedOn :d13 ; a :CurrentRecord .
+:invBulletin :recordedOn :bulletin20 ; a :CurrentRecord .
+
+# The regulatory states behind the two histories.
+:remsRestricted a owl:NamedIndividual, :State ; :aboutDrug :rosiglitazone ; :status "restricted program approved" ;
+  time:hasBeginning :d11 ; time:hasEnd :d14 ; :beganWith :initial ; :endedWith :modified .
+:remsModified a owl:NamedIndividual, :State ; :aboutDrug :rosiglitazone ; :status "modified program approved" ;
+  time:hasBeginning :d14 ; time:hasEnd :d15 ; :beganWith :modified ; :endedWith :ended .
+:remsEnded a owl:NamedIndividual, :State, :OpenEnded ; :aboutDrug :rosiglitazone ; :status "program ended" ;
+  time:hasBeginning :d15 ; :beganWith :ended .
+:boxPresent a owl:NamedIndividual, :State ; :aboutDrug :canagliflozin ; :status "boxed warning present" ;
+  time:hasBeginning :day17 ; time:hasEnd :letter20 ; :beganWith :originalBox ; :endedWith :removeBox .
+:boxRemoved a owl:NamedIndividual, :State, :OpenEnded ; :aboutDrug :canagliflozin ; :status "boxed warning removed" ;
+  time:hasBeginning :letter20 ; :beganWith :removeBox .
+
+# Expected answers for the two real histories. The build checks each one under HermiT.
+:access :keyed "2013-11-24 review no", "2013-11-25 review yes", "2020-08-26 review yes" .
+:warning :keyed "2013-11-25 review no", "2020-08-26 review no" .
+:boxPlacement :keyed "2020-08-25 review no", "2020-08-26 review yes" .
+:riskMention :keyed "2020-08-26 review no" .
+:remsRestricted :keyed "2010-09-23 holds no", "2011-12-01 holds yes", "2014-05-07 holds no" .
+:remsEnded :keyed "2015-12-16 holds yes" .
+:boxPresent :keyed "2020-08-17 holds yes", "2020-08-18 holds no" .
+:boxRemoved :keyed "2020-08-17 holds no", "2020-08-18 holds yes" .
+# The day FDA's site first showed the August 18, 2020 letter is not in our sources, so this answer is 'unknown'.
+:removeBox :keyed "2020-08-17 unlisted no", "2020-08-18 unlisted unknown" .

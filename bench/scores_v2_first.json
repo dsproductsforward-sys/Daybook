@@ -1,0 +1,520 @@
+{
+ "owl": {
+  "label": "The ontology under HermiT",
+  "right": 4360,
+  "of": 4360,
+  "by_category": {
+   "future-information leakage": 240,
+   "delayed publication": 288,
+   "retrospective corrections": 252,
+   "contradictory records": 264,
+   "missing information": 264,
+   "ambiguous dates": 308,
+   "independent corroboration": 288,
+   "duplicate evidence": 216,
+   "expired validity": 714,
+   "regulatory reversals": 798,
+   "cut copy": 728
+  },
+  "by_ask": {
+   "file": 1008,
+   "review": 1748,
+   "unlisted": 174,
+   "holds": 578,
+   "stale": 188,
+   "ahead": 188,
+   "silent": 188,
+   "supported": 288
+  },
+  "unknown_right": 155,
+  "unknown_of": 155,
+  "reject_right": 528,
+  "reject_of": 528,
+  "first_misses": [],
+  "miss_kinds": {}
+ },
+ "sqlstrong": {
+  "label": "Strong SQL, written blind (351 lines)",
+  "right": 4360,
+  "of": 4360,
+  "by_category": {
+   "future-information leakage": 240,
+   "delayed publication": 288,
+   "retrospective corrections": 252,
+   "contradictory records": 264,
+   "missing information": 264,
+   "ambiguous dates": 308,
+   "independent corroboration": 288,
+   "duplicate evidence": 216,
+   "expired validity": 714,
+   "regulatory reversals": 798,
+   "cut copy": 728
+  },
+  "by_ask": {
+   "file": 1008,
+   "review": 1748,
+   "unlisted": 174,
+   "holds": 578,
+   "stale": 188,
+   "ahead": 188,
+   "silent": 188,
+   "supported": 288
+  },
+  "unknown_right": 155,
+  "unknown_of": 155,
+  "reject_right": 528,
+  "reject_of": 528,
+  "first_misses": [],
+  "miss_kinds": {}
+ },
+ "valid": {
+  "label": "Graph with effective dates only",
+  "right": 3517,
+  "of": 4360,
+  "by_category": {
+   "future-information leakage": 144,
+   "delayed publication": 213,
+   "retrospective corrections": 197,
+   "contradictory records": 20,
+   "missing information": 200,
+   "ambiguous dates": 215,
+   "independent corroboration": 280,
+   "duplicate evidence": 144,
+   "expired validity": 714,
+   "regulatory reversals": 768,
+   "cut copy": 622
+  },
+  "by_ask": {
+   "file": 855,
+   "review": 1244,
+   "unlisted": 122,
+   "holds": 523,
+   "ahead": 173,
+   "silent": 180,
+   "stale": 177,
+   "supported": 243
+  },
+  "unknown_right": 0,
+  "unknown_of": 155,
+  "reject_right": 0,
+  "reject_of": 528,
+  "first_misses": [
+   [
+    "futu-003-q01",
+    "file",
+    "reject",
+    "accept"
+   ],
+   [
+    "futu-003-q02",
+    "review",
+    "reject",
+    "no"
+   ],
+   [
+    "futu-003-q03",
+    "review",
+    "reject",
+    "no"
+   ],
+   [
+    "futu-003-q04",
+    "review",
+    "reject",
+    "no"
+   ],
+   [
+    "futu-003-q05",
+    "file",
+    "reject",
+    "accept"
+   ],
+   [
+    "futu-003-q06",
+    "review",
+    "reject",
+    "no"
+   ],
+   [
+    "futu-003-q07",
+    "review",
+    "reject",
+    "no"
+   ],
+   [
+    "futu-003-q08",
+    "review",
+    "reject",
+    "no"
+   ],
+   [
+    "futu-003-q09",
+    "file",
+    "reject",
+    "accept"
+   ],
+   [
+    "futu-003-q10",
+    "review",
+    "reject",
+    "no"
+   ],
+   [
+    "futu-003-q11",
+    "review",
+    "reject",
+    "no"
+   ],
+   [
+    "futu-003-q12",
+    "review",
+    "reject",
+    "no"
+   ],
+   [
+    "futu-003-q13",
+    "file",
+    "reject",
+    "accept"
+   ],
+   [
+    "futu-003-q14",
+    "review",
+    "reject",
+    "no"
+   ],
+   [
+    "futu-003-q15",
+    "review",
+    "reject",
+    "no"
+   ],
+   [
+    "futu-003-q16",
+    "review",
+    "reject",
+    "no"
+   ],
+   [
+    "futu-003-q17",
+    "file",
+    "reject",
+    "accept"
+   ],
+   [
+    "futu-003-q18",
+    "review",
+    "reject",
+    "yes"
+   ],
+   [
+    "futu-003-q19",
+    "review",
+    "reject",
+    "no"
+   ],
+   [
+    "futu-003-q20",
+    "review",
+    "reject",
+    "no"
+   ],
+   [
+    "futu-003-q21",
+    "file",
+    "reject",
+    "accept"
+   ],
+   [
+    "futu-003-q22",
+    "review",
+    "reject",
+    "yes"
+   ],
+   [
+    "futu-003-q23",
+    "review",
+    "reject",
+    "yes"
+   ],
+   [
+    "futu-003-q24",
+    "review",
+    "reject",
+    "no"
+   ],
+   [
+    "futu-006-q01",
+    "file",
+    "reject",
+    "accept"
+   ]
+  ],
+  "miss_kinds": {
+   "file: key reject, got accept": 153,
+   "review: key reject, got no": 180,
+   "review: key reject, got yes": 123,
+   "unlisted: key yes, got no": 36,
+   "review: key no, got yes": 91,
+   "review: key yes, got no": 21,
+   "holds: key reject, got yes": 10,
+   "holds: key reject, got no": 24,
+   "unlisted: key reject, got no": 6,
+   "review: key unknown, got no": 30,
+   "review: key unknown, got yes": 59,
+   "holds: key unknown, got yes": 16,
+   "unlisted: key unknown, got no": 10,
+   "stale: key unknown, got no": 6,
+   "silent: key unknown, got no": 2,
+   "ahead: key unknown, got yes": 4,
+   "holds: key unknown, got no": 5,
+   "stale: key unknown, got yes": 5,
+   "ahead: key unknown, got no": 5,
+   "supported: key unknown, got no": 13,
+   "supported: key reject, got no": 16,
+   "supported: key reject, got yes": 16,
+   "silent: key yes, got no": 6,
+   "ahead: key yes, got no": 6
+  }
+ },
+ "static": {
+  "label": "Graph with no dates",
+  "right": 2955,
+  "of": 4360,
+  "by_category": {
+   "future-information leakage": 113,
+   "delayed publication": 188,
+   "retrospective corrections": 178,
+   "contradictory records": 17,
+   "missing information": 170,
+   "ambiguous dates": 197,
+   "independent corroboration": 228,
+   "duplicate evidence": 114,
+   "expired validity": 506,
+   "regulatory reversals": 624,
+   "cut copy": 620
+  },
+  "by_ask": {
+   "file": 855,
+   "review": 1007,
+   "unlisted": 122,
+   "holds": 302,
+   "silent": 171,
+   "ahead": 167,
+   "stale": 108,
+   "supported": 223
+  },
+  "unknown_right": 0,
+  "unknown_of": 155,
+  "reject_right": 0,
+  "reject_of": 528,
+  "first_misses": [
+   [
+    "futu-001-q02",
+    "review",
+    "no",
+    "yes"
+   ],
+   [
+    "futu-001-q03",
+    "review",
+    "no",
+    "yes"
+   ],
+   [
+    "futu-001-q05",
+    "review",
+    "no",
+    "yes"
+   ],
+   [
+    "futu-001-q06",
+    "review",
+    "no",
+    "yes"
+   ],
+   [
+    "futu-001-q08",
+    "review",
+    "no",
+    "yes"
+   ],
+   [
+    "futu-001-q09",
+    "review",
+    "no",
+    "yes"
+   ],
+   [
+    "futu-001-q12",
+    "review",
+    "no",
+    "yes"
+   ],
+   [
+    "futu-002-q02",
+    "review",
+    "no",
+    "yes"
+   ],
+   [
+    "futu-002-q05",
+    "review",
+    "no",
+    "yes"
+   ],
+   [
+    "futu-002-q08",
+    "review",
+    "no",
+    "yes"
+   ],
+   [
+    "futu-002-q11",
+    "review",
+    "no",
+    "yes"
+   ],
+   [
+    "futu-003-q01",
+    "file",
+    "reject",
+    "accept"
+   ],
+   [
+    "futu-003-q02",
+    "review",
+    "reject",
+    "yes"
+   ],
+   [
+    "futu-003-q03",
+    "review",
+    "reject",
+    "yes"
+   ],
+   [
+    "futu-003-q04",
+    "review",
+    "reject",
+    "no"
+   ],
+   [
+    "futu-003-q05",
+    "file",
+    "reject",
+    "accept"
+   ],
+   [
+    "futu-003-q06",
+    "review",
+    "reject",
+    "yes"
+   ],
+   [
+    "futu-003-q07",
+    "review",
+    "reject",
+    "yes"
+   ],
+   [
+    "futu-003-q08",
+    "review",
+    "reject",
+    "no"
+   ],
+   [
+    "futu-003-q09",
+    "file",
+    "reject",
+    "accept"
+   ],
+   [
+    "futu-003-q10",
+    "review",
+    "reject",
+    "yes"
+   ],
+   [
+    "futu-003-q11",
+    "review",
+    "reject",
+    "yes"
+   ],
+   [
+    "futu-003-q12",
+    "review",
+    "reject",
+    "no"
+   ],
+   [
+    "futu-003-q13",
+    "file",
+    "reject",
+    "accept"
+   ],
+   [
+    "futu-003-q14",
+    "review",
+    "reject",
+    "yes"
+   ]
+  ],
+  "miss_kinds": {
+   "review: key no, got yes": 337,
+   "file: key reject, got accept": 153,
+   "review: key reject, got yes": 198,
+   "review: key reject, got no": 105,
+   "unlisted: key yes, got no": 36,
+   "review: key yes, got no": 12,
+   "holds: key reject, got no": 32,
+   "unlisted: key reject, got no": 6,
+   "holds: key yes, got no": 105,
+   "holds: key no, got yes": 116,
+   "holds: key reject, got yes": 2,
+   "review: key unknown, got yes": 89,
+   "holds: key unknown, got yes": 16,
+   "unlisted: key unknown, got no": 10,
+   "stale: key unknown, got no": 6,
+   "ahead: key no, got yes": 2,
+   "silent: key unknown, got no": 2,
+   "ahead: key unknown, got yes": 4,
+   "stale: key no, got yes": 69,
+   "holds: key unknown, got no": 5,
+   "stale: key unknown, got yes": 5,
+   "ahead: key unknown, got no": 5,
+   "ahead: key yes, got no": 10,
+   "supported: key no, got yes": 13,
+   "supported: key yes, got no": 7,
+   "supported: key unknown, got no": 13,
+   "supported: key reject, got yes": 29,
+   "silent: key yes, got no": 15,
+   "supported: key reject, got no": 3
+  }
+ },
+ "totals": {
+  "by_category": {
+   "future-information leakage": 240,
+   "delayed publication": 288,
+   "retrospective corrections": 252,
+   "contradictory records": 264,
+   "missing information": 264,
+   "ambiguous dates": 308,
+   "independent corroboration": 288,
+   "duplicate evidence": 216,
+   "expired validity": 714,
+   "regulatory reversals": 798,
+   "cut copy": 728
+  },
+  "by_ask": {
+   "file": 1008,
+   "review": 1748,
+   "unlisted": 174,
+   "holds": 578,
+   "stale": 188,
+   "ahead": 188,
+   "silent": 188,
+   "supported": 288
+  }
+ }
+}

@@ -1,0 +1,130 @@
+{
+ "ingredient": {
+  "products_with_a_sibling": 1749,
+  "flags": 6953,
+  "scored_flags": 5981,
+  "open_not_scored": 972,
+  "sibling_already_changed": 31488,
+  "hits": 800,
+  "precision_pct": 13.4,
+  "base_rate_primary_pct": 12.9,
+  "base_rate_all_products_pct": 13.0,
+  "lift": 1.03,
+  "changes_eligible_for_coverage": 13999,
+  "changes_covered": 874,
+  "coverage_pct": 6.2,
+  "lead_days_q1": 87,
+  "lead_days_median": 178,
+  "lead_days_q3": 267,
+  "by_section": {
+   "AR": {
+    "flags": 1063,
+    "hits": 167,
+    "precision_pct": 15.7,
+    "base_pct": 15.9
+   },
+   "BW": {
+    "flags": 292,
+    "hits": 8,
+    "precision_pct": 2.7,
+    "base_pct": 1.9
+   },
+   "C": {
+    "flags": 465,
+    "hits": 41,
+    "precision_pct": 8.8,
+    "base_pct": 3.5
+   },
+   "DI": {
+    "flags": 610,
+    "hits": 36,
+    "precision_pct": 5.9,
+    "base_pct": 7.0
+   },
+   "MG": {
+    "flags": 1238,
+    "hits": 179,
+    "precision_pct": 14.5,
+    "base_pct": 16.2
+   },
+   "USP": {
+    "flags": 1163,
+    "hits": 148,
+    "precision_pct": 12.7,
+    "base_pct": 12.1
+   },
+   "WP": {
+    "flags": 1150,
+    "hits": 221,
+    "precision_pct": 19.2,
+    "base_pct": 17.3
+   }
+  },
+  "last_signed_day": "2026-12-22"
+ },
+ "class": {
+  "products_with_a_sibling": 2062,
+  "flags": 57953,
+  "scored_flags": 50298,
+  "open_not_scored": 7655,
+  "sibling_already_changed": 300002,
+  "hits": 5561,
+  "precision_pct": 11.1,
+  "base_rate_primary_pct": 12.4,
+  "base_rate_all_products_pct": 12.5,
+  "lift": 0.89,
+  "changes_eligible_for_coverage": 16364,
+  "changes_covered": 6240,
+  "coverage_pct": 38.1,
+  "lead_days_q1": 93,
+  "lead_days_median": 178,
+  "lead_days_q3": 271,
+  "by_section": {
+   "AR": {
+    "flags": 8495,
+    "hits": 1156,
+    "precision_pct": 13.6,
+    "base_pct": 18.5
+   },
+   "BW": {
+    "flags": 4015,
+    "hits": 105,
+    "precision_pct": 2.6,
+    "base_pct": 2.3
+   },
+   "C": {
+    "flags": 5790,
+    "hits": 246,
+    "precision_pct": 4.2,
+    "base_pct": 3.3
+   },
+   "DI": {
+    "flags": 6523,
+    "hits": 432,
+    "precision_pct": 6.6,
+    "base_pct": 6.6
+   },
+   "MG": {
+    "flags": 8539,
+    "hits": 1232,
+    "precision_pct": 14.4,
+    "base_pct": 17.3
+   },
+   "USP": {
+    "flags": 8684,
+    "hits": 971,
+    "precision_pct": 11.2,
+    "base_pct": 11.3
+   },
+   "WP": {
+    "flags": 8252,
+    "hits": 1419,
+    "precision_pct": 17.2,
+    "base_pct": 18.0
+   }
+  },
+  "last_signed_day": "2026-12-22",
+  "actions_used": 350,
+  "actions_too_broad": 15
+ }
+}
